@@ -33,3 +33,7 @@
 - Mars, Incorporated is private: no published revenue; platform decisions are global (Google Gemini Enterprise).
 - Woolworths runs Google Gemini for Olive: target internal workflows, not the customer assistant.
 - CSL's new CEO starts 1 Feb 2027; the signal is stored with its future date so the engine times the window.
+- AIG Australia publishes no ANZ technology head or CISO: the group EVP & CIO (Roshan Navagamuwa) is used for the CIO/CTO card; AIG's ANZ CFO and CRO names come from 2019–2020 trade press and are marked verify.
+- CSL lists no Chief Risk Officer: the EVP Legal & Group General Counsel fills the risk card. CSL's 2026 annual report confirms a CISO role but not the name.
+- CBA's CISO equivalent is the Chief Information Risk Officer (Martijn Verbree, per Allens, Mar 2026).
+- Mars ANZ publishes no CFO: the Mars Wrigley Australia CFO (2020 trade press) is used and marked verify; the CISO is global (Andrew Stanley).

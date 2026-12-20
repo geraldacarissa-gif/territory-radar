@@ -163,7 +163,7 @@ What the engine does with it:
 Example: with `anthropic` active, every account gets a **CISO** persona whose lead product is Claude Security and
 whose proof points are ISO/IEC 27001, ISO/IEC 42001, SOC 2 Type II and audit logs. With `openai` active, the same
 CISO is shown ChatGPT Enterprise with ISO/IEC 27001/27017/27018/27701, ISO/IEC 42001, SOC 2 and Australian data
-residency. CISO names haven't been researched yet, so the card says "name to research".
+residency. CISOs are named where public (CBA, Woolworths, Mars); AIG and CSL don't publish one, so those cards say so.
 
 The relationship also changes per seller: AIG's global parent works with Anthropic, so it's a *competing vendor*
 account for OpenAI and an *expansion through the group* account for Anthropic.

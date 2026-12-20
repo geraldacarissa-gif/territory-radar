@@ -3,7 +3,7 @@
 ROI inputs come from the time-saved model in `docs/data.json` (illustrative department sizes).
 Dollar values assume A$120k fully loaded cost per FTE. That is an assumption; replace it with the buyer's own number.
 
-## Head of technology · name not found (assumption) · technical champion
+## Technology · Roshan Navagamuwa, AIG group EVP & CIO (verify; no ANZ technology head published) · find the local technical champion through him
 - **Measured on:** delivery alongside group platforms, security, legacy integration cost.
 - **Teach:** group underwriting AI covers the *submission* side. The local cost sits in the *after-sale* work:
   complaints, IDR letters, broker queries and finance packs. That work is unstructured email and documents, which is
