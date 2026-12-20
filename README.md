@@ -177,7 +177,7 @@ What the engine does with it:
 
 | Layer | What you see | How it's worked out |
 |---|---|---|
-| **1. Organisational fit** | Each account's best-fit products, with a score and the reasons | 40 × share of the account's modelled hours in functions the product serves + 20 industry match + 20 × how strongly recent signals favour it + 20 × AI maturity − 10 for workspace products where a competing AI vendor is already in the account |
+| **1. Organisational fit** | Each account's best-fit products, with a score and the reasons | 40 × share of the account's modelled hours in functions the product serves + 20 industry match + 20 × how strongly recent signals favour it + 20 × AI maturity − 10 for workspace products where the account already uses another AI vendor |
 | **2. Stakeholder fit** | On every executive card: the product to lead with, the benefit, what they care about, and the proof to bring | The role's own priority list, taking the first product that fits the organisation (score ≥ 40) |
 
 Example: with `anthropic` active, every account gets a **CISO** persona whose lead product is Claude Security and
