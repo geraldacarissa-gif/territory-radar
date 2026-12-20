@@ -18,5 +18,5 @@ Department headcounts are assumptions; A$120k loaded cost per FTE is an assumpti
 ## GM, Mars Wrigley Australia · Andrew Leakey (named in trade press; verify current)
 - Secondary sponsor for confectionery; same angle as above.
 
-## CFO, Mars ANZ · name not found (assumption)
+## CFO · Duncan Webster, CFO Mars Wrigley Australia (2020 trade press; verify)
 - Lead with integration reconciliations: finance & shared services ≈ 38,250 hours/yr modelled.

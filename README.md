@@ -2,11 +2,15 @@
 
 **When to start the conversation, not just who to call.**
 
-A working beta of a territory-planning tool for selling OpenAI into ANZ Large
-Enterprise (financial services, life sciences, retail). It profiles each
+A working beta of a territory-planning tool for enterprise sales teams, using
+OpenAI as an example: the demo territory shows how an account team could sell
+OpenAI into ANZ Large Enterprise (financial services, life sciences, retail).
+The product, verticals and accounts can be swapped for any seller (a Claude example is included). It profiles each
 account and its C-suite, routes fresh company signals to the right executive,
 drafts outreach for each executive, and predicts each account's **entry
 point**: the first date it is likely to be ready for an executive conversation.
+It also **learns from the team's daily interactions** (replies, meetings,
+silence, "not now") and re-ranks accounts and the day's suggested tasks.
 
 **Live dashboard:** `https://geraldacarissa-gif.github.io/territory-radar/`
 
@@ -44,9 +48,12 @@ flowchart LR
   A[Layer 1: Core context<br/>context/*.md] --> B[Layer 1b: Company profile<br/>accounts/slug/company.md<br/>stakeholders/*.md]
   B --> C[Layer 2: Persona triggers<br/>Challenger ROI, drafts]
   C --> D[Engine<br/>engine/radar.py]
-  E[Layer 3: Connectors<br/>web search, Slack, CRM] --> B
-  F[Layer 4: Skills<br/>skills/01–08] --> B & C
-  D --> G[Dashboard<br/>docs/index.html]
+  E[Layer 3: Connectors<br/>web search, email, Slack, CRM] --> B
+  F[Layer 4: Skills<br/>skills/00–09] --> B & C
+  H[Interaction log<br/>private/interactions.csv] --> L[Learning loop<br/>engine/learning.py] --> D
+  E --> H
+  D --> G[Public dashboard<br/>docs/index.html]
+  D --> P[Private dashboard<br/>private/index.html]
 ```
 
 | Folder | What's in it |
@@ -54,7 +61,13 @@ flowchart LR
 | `CLAUDE.md` / `AGENTS.md` | Operating instructions for Claude Code or Codex |
 | `context/` | Brief, target verticals (from OpenAI's Sydney job descriptions), signal taxonomy, scoring, offering, a tone-of-voice template, rules, stack, account index |
 | `accounts/<slug>/` | Company profile (ABN, employees, AU/regional/global HQ), C-suite personas, Challenger triggers and ROI per role, drafts, log |
-| `skills/` | 00 import territory · 01 profile · 02 scan signals · 03 map C-suite · 04 persona triggers · 05 draft outreach · 06 mock interaction · 07 score and time · 08 daily radar |
+| `skills/` | 00 import territory · 01 profile · 02 scan signals · 03 map C-suite · 04 persona triggers · 05 draft outreach · 06 mock interaction · 07 score and time · 08 daily radar · 09 log interactions · 10 build or switch seller |
+| `engine/learning.py` | The learning loop: turns logged interactions into engagement, timing shifts, learned stakeholder interest, learned signal weights and follow-up tasks |
+| `engine/connectors/email_imap.py` | Email connector: imports sent and received sales emails as interaction outcomes (no content stored) |
+| `seller/` | What's being sold: one catalog file per seller (`openai.json`, `anthropic.json`), picked by `seller/config.json` |
+| `engine/seller.py` | Fits the seller's products to each organisation (layer 1) and each executive (layer 2) |
+| `engine/build_seller.py` | Researches any seller's public catalog into a new `seller/<id>.json` |
+| `interactions/TEMPLATE.csv` | Column layout for the interaction log (the real log lives in git-ignored `private/`) |
 | `engine/radar.py` | Scores, phases, entry points, time-saved model; builds the dashboard (Python standard library only) |
 | `engine/import_territory.py` | Researches every new company in a territory CSV and adds it to the radar |
 | `engine/refresh.py` | Daily web scan for new company signals via the OpenAI Responses API |
@@ -119,6 +132,130 @@ but can't research new companies.
 - Terminal: `python engine/import_territory.py --csv territory/my_territory.csv` (`--dry-run` to preview, `--refresh` to re-research).
 - Claude Code or Codex: open the folder and say `import territory`; the agent uses its own web search, no API key needed.
 
+## Sell any product: swap the seller
+
+OpenAI is the example seller. Everything product-specific lives in one file per seller in `seller/`:
+
+- **Product catalog:** every product or service, its primary use case, the functions it serves, its benefits, and
+  the company events that make it timely (each with a public source).
+- **Proof points:** certifications and data residency, e.g. ISO/IEC 27001, ISO/IEC 42001, SOC 2, Australian residency.
+- **What each executive cares about:** CEO, CFO, CIO/CTO, Chief Digital Officer, Chief Risk Officer and CISO,
+  with the metric they're judged on, the proof to bring and the products to lead with.
+- **Known relationships** with accounts (existing customer, parent company is a customer), with sources.
+
+Two sellers are included: `openai` (ChatGPT Enterprise, ChatGPT Business, Codex, API Platform, Frontier) and
+`anthropic` (Claude Enterprise, Claude Team, Claude Code, Claude Platform, Claude Security, and the financial
+services and life sciences packages). Both were compiled from public pages on 20 Dec 2026; verify before quoting.
+
+**Switch:** set `seller/config.json` to `{"active": "anthropic"}` (on GitHub: **Settings → Secrets and variables →
+Actions → Variables → New variable** `SELLER` = `anthropic`), or run `python engine/radar.py --seller anthropic`.
+
+**Add your own:** `python engine/build_seller.py "Salesforce" --focus "Agentforce"` (needs the OpenAI key), or in
+Claude Code / Codex say `build seller Salesforce`. Review the draft file, then switch to it.
+
+What the engine does with it:
+
+| Layer | What you see | How it's worked out |
+|---|---|---|
+| **1. Organisational fit** | Each account's best-fit products, with a score and the reasons | 40 × share of the account's modelled hours in functions the product serves + 20 industry match + 20 × how strongly recent signals favour it + 20 × AI maturity − 10 for workspace products where a competing AI vendor is already in the account |
+| **2. Stakeholder fit** | On every executive card: the product to lead with, the benefit, what they care about, and the proof to bring | The role's own priority list, taking the first product that fits the organisation (score ≥ 40) |
+
+Example: with `anthropic` active, every account gets a **CISO** persona whose lead product is Claude Security and
+whose proof points are ISO/IEC 27001, ISO/IEC 42001, SOC 2 Type II and audit logs. With `openai` active, the same
+CISO is shown ChatGPT Enterprise with ISO/IEC 27001/27017/27018/27701, ISO/IEC 42001, SOC 2 and Australian data
+residency. CISOs are named where public (CBA, Woolworths, Mars); AIG and CSL don't publish one, so those cards say so.
+
+The relationship also changes per seller: AIG's global parent works with Anthropic, so it's a *competing vendor*
+account for OpenAI and an *expansion through the group* account for Anthropic.
+
+## Daily refresh
+
+The **Territory radar** GitHub Action runs **every day at 07:17 Sydney time**:
+
+1. Researches any company in `territory/*.csv` that isn't profiled yet.
+2. Scans the web for new company signals from the last two days (earnings, M&A, new executives, regulator
+   action, AI announcements).
+3. Re-scores every account for today's date with the active seller, rebuilds the dashboard and commits it, so the
+   public page is fresh each morning.
+
+Steps 1 and 2 need the `OPENAI_API_KEY` secret; without it, step 3 still runs daily (timing still moves as signals
+age and windows open). Run it any time from **Actions → Territory radar → Run workflow**. Locally, run
+`python engine/refresh.py --days 2 && python engine/radar.py` each morning, or schedule it with cron / Task Scheduler.
+
+## See the organisations in your territory
+
+The dashboard has an **Organisations in the territory** table listing every company in every CSV in `territory/`,
+with a search box. **Profiled** companies are scored and open their account page when clicked. **Queued** companies
+are waiting for the research job (they need the `OPENAI_API_KEY` secret, or run `import territory` in Claude Code
+or Codex). `territory/anz-enterprise-watchlist.csv` is a starter list of 15 more ANZ enterprises; delete it or
+replace it with your own.
+
+## The learning loop: daily interactions change the priority
+
+Public signals say when a company *could* be ready. What the AE or SDR hears every day says whether it *is*.
+Each touch goes in the interaction log as one row: date, account, role, channel, outcome.
+
+| What happened | Outcome | What the radar does next morning |
+|---|---|---|
+| You reached out | `outreach_sent` | Starts a 7-day clock |
+| No reply after 7 days | `no_response` (inferred) | Small timing drop; follow-up task on a channel you haven't tried. After 3 unanswered touches: "switch to the warmest other executive" |
+| They replied positively / referred you | `positive_reply`, `referral` | Engagement and timing up; "reply and propose a time" or "contact the person they referred you to" |
+| Meeting booked or held | `meeting_booked`, `meeting_held` | Big timing boost, and the account can reach **Engage now** even while "busy" (they're making time for you); prep brief or recap task |
+| "Not now, come back in March" | `not_now` + `revisit_on` | Account goes to **Hold** until that date, then a re-engagement task appears 14 days before |
+| "We already use X" / "no budget" / "not interested" | `objection_*`, `not_interested` | Timing and engagement drop |
+| "Don't contact me" | `do_not_contact` | That person is removed from every queue |
+
+The engine also learns across the territory:
+- **Stakeholder interest** moves from the starting estimate towards what each executive's own responses show.
+- **Signal weights** shift: signal types that came before positive replies count for more on every account,
+  types that came before silence count for less (between 0.6× and 1.5×, moving slowly so one reply can't swing it).
+- **Today's suggested tasks** ranks everything across accounts: `0.5 × task urgency + 0.3 × timing + 0.2 × buy likelihood`.
+
+**Privacy by design.** Interactions are customer information, so the log lives in `private/interactions.csv`, which is
+git-ignored. When `python engine/radar.py` finds a log, it writes a **private** dashboard to `private/index.html` and
+leaves the public page in `docs/` untouched. The public page explains the loop but never shows interactions.
+
+**Logging a touch:** add a row to `private/interactions.csv` (copy `interactions/TEMPLATE.csv`), or in Claude Code /
+Codex say `log csl-limited CFO positive_reply`, or let the email connector do it.
+
+## Connect your email
+
+Two ways, both store only the outcome (date, account, role, outcome), never subjects, bodies or addresses:
+
+1. **Claude or Codex with a Gmail or Outlook connector (recommended).** Connect your mailbox in the app, open this
+   folder and say `sync email`. The agent follows `skills/09-log-interactions.md`.
+2. **Terminal, any IMAP mailbox** (Gmail with an app password, Outlook.com, iCloud):
+   ```bash
+   export EMAIL_USER=you@example.com EMAIL_APP_PASSWORD=...   # in your shell only, never in a file here
+   python engine/connectors/email_imap.py --days 14 --dry-run  # preview
+   python engine/connectors/email_imap.py --days 14            # append to private/interactions.csv
+   python engine/radar.py                                      # re-score; opens private/index.html
+   ```
+   It matches emails to accounts by the `website` domain in your territory CSV. Add `private/contacts.csv`
+   (`email,account,role`) to attribute emails to a specific executive. Microsoft 365 work mailboxes usually block
+   IMAP passwords, so use option 1 there.
+
+Replies are classified by simple phrase rules (calendar invite → meeting booked, "next quarter" → not now with a
+revisit date, "we already use" → incumbent objection, auto-replies ignored). You can correct any row by hand.
+
+**Roadmap connectors:** CRM (Salesforce or HubSpot) to read activities instead of email, LinkedIn activity via
+Sales Navigator exports, and Slack to post the morning task list to the team.
+
+## Make it functional: checklist
+
+| Step | Where | What it unlocks |
+|---|---|---|
+| Turn on GitHub Pages (main, `/docs`) | Repository **Settings → Pages** | The public dashboard link |
+| Workflow permissions: Read and write | **Settings → Actions → General** | The daily job can save its results |
+| Add `OPENAI_API_KEY` secret | **Settings → Secrets and variables → Actions** | Research for queued companies and the daily news scan |
+| Optional: add a `SELLER` variable (e.g. `anthropic`) | **Settings → Secrets and variables → Actions → Variables** | Sell a different product without editing files |
+| Run **Actions → Territory radar → Run workflow** | **Actions** tab | First research run; queued organisations become profiled |
+| Download the repository and run `python engine/radar.py` | Your computer (Python 3.10+) | The private dashboard with your interaction log |
+| Connect your email (above) | Claude / Codex connector, or terminal | Interactions logged automatically |
+
+For a real team (not a portfolio), make a **private** copy of this repository so the interaction log can be
+committed and the daily job can learn from it in the cloud.
+
 ## Publish it on GitHub (no coding needed)
 
 1. **Create the repository.** Sign in at github.com → **+** (top right) → **New repository** → name it
@@ -161,3 +298,8 @@ In Claude Code or Codex, open the folder and ask: `import territory`, `scan all`
 ## Limits of the beta
 Scores are heuristics with stated weights, not a trained model. Departmental headcounts are illustrative.
 Engagement starts at a neutral baseline until real interactions are logged (mock role-plays stay in the git-ignored `private/` folder).
+The learning loop uses transparent rules and slow-moving weights, not a trained model; with a few weeks of real
+outcomes the weights become meaningful. Email classification uses phrase rules and can be wrong, so check new rows.
+Seller catalogs are compiled from public pages and dated; product names and certifications change, so verify before
+quoting. Product fit uses keyword matching between product functions and the modelled departments. The hand-written
+`triggers.md` files and account plays were written for the OpenAI example; other sellers get generated plays.

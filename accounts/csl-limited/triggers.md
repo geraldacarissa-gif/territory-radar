@@ -22,5 +22,5 @@ Department headcounts are assumptions; A$120k loaded cost per FTE is an assumpti
 - **Tailor:** regulatory & medical affairs ≈ 267,750 hours/yr modelled.
 - **Take control:** model payback against the FY28 savings target.
 
-## Risk · no CRO listed (assumption)
+## Risk · Greg Boss, EVP Legal & Group General Counsel (no CRO listed; confirmed on csl.com)
 - Risk sits with the Audit & Risk Management Committee and the CISO. Prepare a GxP/data-integrity controls pack before any pilot.

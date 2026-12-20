@@ -130,7 +130,7 @@
         },
         {
           "role": "CFO",
-          "title": "CFO, Australia",
+          "title": "CFO, Australia (appointed Oct 2019; check still current)",
           "name": "Tibor Nagy",
           "name_status": "verify",
           "source": "https://www.insurancenews.com.au/corporate/aig-announces-new-cfo-australia",
@@ -145,10 +145,10 @@
         },
         {
           "role": "CIO / CTO",
-          "title": "Head of technology, Australia",
-          "name": null,
-          "name_status": "assumption",
-          "source": null,
+          "title": "EVP & Chief Information Officer, AIG group (no ANZ technology head published)",
+          "name": "Roshan Navagamuwa",
+          "name_status": "verify",
+          "source": "https://www.securitymagazine.com/articles/100155-roshan-navagamuwa-hired-as-evp-and-chief-information-officer-at-aig",
           "interest": 0.7,
           "activity": {
             "linkedin": "unknown",
@@ -160,7 +160,7 @@
         },
         {
           "role": "Chief Risk Officer",
-          "title": "Chief Risk Officer, Australia",
+          "title": "Chief Risk Officer, Australia (appointed May 2020; check still current)",
           "name": "Antony Jarvis",
           "name_status": "verify",
           "source": "https://insurancenews.com.au/the-professional/aig-names-new-risk-chief",
@@ -169,6 +169,21 @@
             "linkedin": "low",
             "company_news": "low",
             "talks_podcasts": "low",
+            "newsletter_blog": "unknown",
+            "github": "n/a"
+          }
+        },
+        {
+          "role": "CISO",
+          "title": "Chief Information Security Officer (no ANZ or group CISO name published)",
+          "name": null,
+          "name_status": "assumption",
+          "source": null,
+          "interest": 0.5,
+          "activity": {
+            "linkedin": "unknown",
+            "company_news": "low",
+            "talks_podcasts": "unknown",
             "newsletter_blog": "unknown",
             "github": "n/a"
           }
@@ -346,13 +361,28 @@
           "role": "Chief Risk Officer",
           "title": "Group Chief Risk Officer",
           "name": "Andrew Hinchliff",
-          "name_status": "verify",
-          "source": "https://commbank.com.au/articles/newsroom/2024/10/elt-update.html",
+          "name_status": "confirmed",
+          "source": "https://www.commbank.com.au/about-us/our-company/management/andrew-hinchliff.html",
           "interest": 0.55,
           "activity": {
             "linkedin": "low",
             "company_news": "medium",
             "talks_podcasts": "low",
+            "newsletter_blog": "unknown",
+            "github": "n/a"
+          }
+        },
+        {
+          "role": "CISO",
+          "title": "Chief Information Risk Officer (the bank's CISO role)",
+          "name": "Martijn Verbree",
+          "name_status": "verify",
+          "source": "https://www.allens.com.au/insights-news/insights/2026/03/the-cyber-brief-inside-cyber-defence-at-Australias-largest-bank/",
+          "interest": 0.6,
+          "activity": {
+            "linkedin": "unknown",
+            "company_news": "low",
+            "talks_podcasts": "medium",
             "newsletter_blog": "unknown",
             "github": "n/a"
           }
@@ -479,10 +509,10 @@
         },
         {
           "role": "CFO",
-          "title": "CFO, Mars ANZ",
-          "name": null,
-          "name_status": "assumption",
-          "source": null,
+          "title": "CFO, Mars Wrigley Australia (appointed Oct 2020; check still current)",
+          "name": "Duncan Webster",
+          "name_status": "verify",
+          "source": "https://www.foodanddrinkbusiness.com.au/news/new-cfo-at-mars-wrigley-australia",
           "interest": 0.4,
           "activity": {
             "linkedin": "unknown",
@@ -505,6 +535,21 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "unknown",
             "github": "low"
+          }
+        },
+        {
+          "role": "CISO",
+          "title": "CISO & VP Global Digital Operations, Mars, Incorporated",
+          "name": "Andrew Stanley",
+          "name_status": "verify",
+          "source": "https://www.conference-board.org/bio/Andrew-Stanley",
+          "interest": 0.45,
+          "activity": {
+            "linkedin": "unknown",
+            "company_news": "low",
+            "talks_podcasts": "medium",
+            "newsletter_blog": "unknown",
+            "github": "n/a"
           }
         }
       ],
@@ -657,14 +702,29 @@
         },
         {
           "role": "Chief Risk Officer",
-          "title": "Risk is overseen by the Audit & Risk Management Committee; no CRO listed on the leadership page",
-          "name": null,
-          "name_status": "assumption",
-          "source": null,
+          "title": "EVP, Legal & Group General Counsel (CSL lists no Chief Risk Officer; closest risk and compliance executive)",
+          "name": "Greg Boss",
+          "name_status": "confirmed",
+          "source": "https://www.csl.com/we-are-csl/our-leadership",
           "interest": 0.45,
           "activity": {
             "linkedin": "unknown",
             "company_news": "unknown",
+            "talks_podcasts": "unknown",
+            "newsletter_blog": "unknown",
+            "github": "n/a"
+          }
+        },
+        {
+          "role": "CISO",
+          "title": "Chief Information Security Officer (role reports to the Audit & Risk Management Committee; name not published)",
+          "name": null,
+          "name_status": "assumption",
+          "source": "https://investors.csl.com/annualreport/2026/52/",
+          "interest": 0.5,
+          "activity": {
+            "linkedin": "unknown",
+            "company_news": "low",
             "talks_podcasts": "unknown",
             "newsletter_blog": "unknown",
             "github": "n/a"
@@ -858,6 +918,21 @@
             "linkedin": "low",
             "company_news": "low",
             "talks_podcasts": "low",
+            "newsletter_blog": "unknown",
+            "github": "n/a"
+          }
+        },
+        {
+          "role": "CISO",
+          "title": "Chief Information Security Officer (role reinstated Feb 2026)",
+          "name": "Elrich Engel",
+          "name_status": "verify",
+          "source": "https://www.itnews.com.au/news/woolworths-splits-infosec-and-physical-security-again-623532",
+          "interest": 0.55,
+          "activity": {
+            "linkedin": "unknown",
+            "company_news": "low",
+            "talks_podcasts": "unknown",
             "newsletter_blog": "unknown",
             "github": "n/a"
           }

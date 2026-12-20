@@ -6,6 +6,6 @@ As of 2026-12-20
 |---|---|---|---|---|---|
 | Woolworths Group | Accumulate | 53.0 | 48.8 | 2027-02-03 | accounts/woolworths-group/ |
 | CSL Limited | Nurture | 46.9 | 53.1 | 2027-03-29 | accounts/csl-limited/ |
-| Commonwealth Bank of Australia | Accumulate | 41.0 | 57.9 | 2027-02-03 | accounts/commonwealth-bank-of-australia/ |
+| Commonwealth Bank of Australia | Accumulate | 41.0 | 67.9 | 2027-02-03 | accounts/commonwealth-bank-of-australia/ |
 | AIG Australia Limited | Accumulate | 39.0 | 57.5 | 2027-01-22 | accounts/aig-australia/ |
 | Mars Australia (Mars, Incorporated) | Accumulate | 36.5 | 38.2 | — | accounts/mars-australia/ |

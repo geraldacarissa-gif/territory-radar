@@ -1,0 +1,376 @@
+{
+  "id": "anthropic",
+  "name": "Anthropic Claude (example seller)",
+  "seller_company": "Anthropic",
+  "as_of": "2026-12-20",
+  "tagline": "Claude Enterprise and Team, Claude Code, the Claude Platform and industry solutions",
+  "note": "Example catalog compiled from Anthropic's public pages. Verify current details before quoting to a customer.",
+  "competitors": [
+    "OpenAI",
+    "ChatGPT",
+    "Google",
+    "Gemini",
+    "Copilot",
+    "Microsoft"
+  ],
+  "self_names": [
+    "Anthropic",
+    "Claude"
+  ],
+  "proof": [
+    {
+      "name": "SOC 2 Type I and Type II",
+      "scope": "Commercial products (Claude for Work, API)",
+      "source": "https://support.claude.com/en/articles/10015870-what-certifications-has-anthropic-obtained"
+    },
+    {
+      "name": "ISO/IEC 27001:2022",
+      "scope": "Commercial products",
+      "source": "https://support.claude.com/en/articles/10015870-what-certifications-has-anthropic-obtained"
+    },
+    {
+      "name": "ISO/IEC 42001:2023 (AI management system)",
+      "scope": "Commercial products",
+      "source": "https://support.claude.com/en/articles/10015870-what-certifications-has-anthropic-obtained"
+    },
+    {
+      "name": "HIPAA-ready configuration with BAA",
+      "scope": "Commercial products",
+      "source": "https://support.claude.com/en/articles/10015870-what-certifications-has-anthropic-obtained"
+    },
+    {
+      "name": "Regional data residency including Australia",
+      "scope": "Via AWS Bedrock and Google Vertex (Asia-Pacific)",
+      "source": "https://claude.com/regional-compliance"
+    }
+  ],
+  "products": [
+    {
+      "id": "claude-enterprise",
+      "name": "Claude Enterprise",
+      "category": "workspace",
+      "primary_use_case": "Company-wide Claude for research, writing and analysis, with Cowork background tasks and connectors to Google Drive, Gmail, Slack and Microsoft 365, inside Excel, PowerPoint and Outlook",
+      "functions": [
+        "service",
+        "servicing",
+        "complaints",
+        "claims",
+        "broker",
+        "finance",
+        "actuarial",
+        "legal",
+        "compliance",
+        "marketing",
+        "brand",
+        "sales",
+        "support office",
+        "corporate",
+        "people",
+        "payroll",
+        "merchandising",
+        "supplier",
+        "regulatory",
+        "medical",
+        "commercial",
+        "shared services",
+        "risk"
+      ],
+      "verticals": [
+        "all"
+      ],
+      "benefits": [
+        "Hours back across knowledge work, inside the tools staff already use",
+        "SSO, SCIM, audit logs, compliance API and custom retention",
+        "Up to 1M-token context for long documents"
+      ],
+      "signal_affinity": [
+        "efficiency_target",
+        "earnings_up",
+        "new_exec",
+        "ai_strategy",
+        "regulator_action"
+      ],
+      "source": "https://claude.com/enterprise"
+    },
+    {
+      "id": "claude-team",
+      "name": "Claude Team",
+      "category": "workspace",
+      "primary_use_case": "Workspace for 2\u2013150 seats: a quick team or division pilot",
+      "functions": [
+        "marketing",
+        "brand",
+        "sales",
+        "commercial",
+        "merchandising"
+      ],
+      "verticals": [
+        "all"
+      ],
+      "benefits": [
+        "Pilot in days with SSO",
+        "Claude Code included"
+      ],
+      "signal_affinity": [
+        "hiring",
+        "growth_guidance"
+      ],
+      "source": "https://claude.com/pricing"
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code",
+      "category": "coding",
+      "primary_use_case": "Agentic coding in terminal, desktop or web: build features, fix bugs, review code",
+      "functions": [
+        "technology",
+        "engineering",
+        "r&d",
+        "woolie",
+        "data"
+      ],
+      "verticals": [
+        "all"
+      ],
+      "benefits": [
+        "Engineering throughput without adding headcount",
+        "Code Review on every pull request"
+      ],
+      "signal_affinity": [
+        "hiring",
+        "ai_strategy",
+        "ma_integration",
+        "incident"
+      ],
+      "source": "https://claude.com/enterprise"
+    },
+    {
+      "id": "claude-platform",
+      "name": "Claude Platform (API, Agent SDK, Managed Agents)",
+      "category": "platform",
+      "primary_use_case": "Build customer-facing and internal agents on Claude models, directly or through AWS Bedrock and Google Vertex",
+      "functions": [
+        "contact",
+        "servicing",
+        "claims",
+        "underwriting",
+        "financial crime",
+        "scams",
+        "pharmacovigilance",
+        "donor",
+        "supply chain",
+        "planning"
+      ],
+      "verticals": [
+        "all"
+      ],
+      "benefits": [
+        "Automate document-heavy processes",
+        "Deploy in the customer's own cloud with Australian residency"
+      ],
+      "signal_affinity": [
+        "ai_strategy",
+        "ma_integration",
+        "efficiency_target",
+        "incident"
+      ],
+      "source": "https://claude.com/enterprise"
+    },
+    {
+      "id": "claude-security",
+      "name": "Claude Security (beta)",
+      "category": "security",
+      "primary_use_case": "Scan codebases, validate findings and recommend patches",
+      "functions": [
+        "technology",
+        "security",
+        "risk"
+      ],
+      "verticals": [
+        "all"
+      ],
+      "benefits": [
+        "Fewer open vulnerabilities, faster remediation",
+        "Security review that scales with AI-written code"
+      ],
+      "signal_affinity": [
+        "incident",
+        "regulator_action",
+        "hiring"
+      ],
+      "source": "https://claude.com/enterprise"
+    },
+    {
+      "id": "claude-financial-services",
+      "name": "Claude for Financial Services",
+      "category": "industry",
+      "primary_use_case": "Claude packaged for banking, insurance and advisory work",
+      "functions": [
+        "underwriting",
+        "finance",
+        "actuarial",
+        "banking",
+        "broker",
+        "risk",
+        "compliance",
+        "financial crime"
+      ],
+      "verticals": [
+        "financial",
+        "insurance",
+        "bank"
+      ],
+      "benefits": [
+        "Industry workflows out of the box",
+        "Built for regulated environments"
+      ],
+      "signal_affinity": [
+        "regulator_action",
+        "efficiency_target",
+        "earnings_up"
+      ],
+      "source": "https://claude.com/enterprise"
+    },
+    {
+      "id": "claude-life-sciences",
+      "name": "Claude for Life Sciences",
+      "category": "industry",
+      "primary_use_case": "Claude packaged for research, regulatory and medical work",
+      "functions": [
+        "r&d",
+        "regulatory",
+        "medical",
+        "pharmacovigilance",
+        "quality"
+      ],
+      "verticals": [
+        "life sciences",
+        "health",
+        "pharma"
+      ],
+      "benefits": [
+        "Faster regulatory and research document work",
+        "HIPAA-ready configuration"
+      ],
+      "signal_affinity": [
+        "new_exec",
+        "efficiency_target",
+        "ai_strategy"
+      ],
+      "source": "https://claude.com/enterprise"
+    }
+  ],
+  "accounts": {
+    "aig-australia": {
+      "relationship": "parent_customer",
+      "note": "Group scales its AIG Assist underwriting tool with Palantir and Anthropic: expand into ANZ use cases through the group relationship",
+      "source": "https://www.marketbeat.com/instant-alerts/american-international-group-q1-earnings-call-highlights-2026-05-01/"
+    },
+    "commonwealth-bank-of-australia": {
+      "relationship": "existing_customer",
+      "note": "CBA expanded its Anthropic partnership in Aug 2026 (alongside OpenAI and AWS)",
+      "source": "https://www.cyberdaily.au/digital-transformation/14041-cba-bolsters-ai-investment-as-business-lending-sees-major-growth"
+    }
+  },
+  "roles": {
+    "CEO": {
+      "cares_about": [
+        "Visible wins in the first 100 days",
+        "Growth without adding headcount",
+        "Customer and regulator experience"
+      ],
+      "metric": "Revenue growth, cost-to-serve, customer outcomes",
+      "proof_points": [
+        "Public enterprise customer references",
+        "Industry solutions where they apply (e.g. financial services, life sciences)"
+      ],
+      "lead_products": [
+        "claude-financial-services",
+        "claude-life-sciences",
+        "claude-enterprise"
+      ]
+    },
+    "CFO": {
+      "cares_about": [
+        "Cost-to-serve and expense ratio",
+        "Measurable payback inside the financial year",
+        "Avoiding remediation headcount"
+      ],
+      "metric": "Opex, payback period, FTE capacity released",
+      "proof_points": [
+        "Enterprise: seat fee plus usage at API rates, with admin spend limits"
+      ],
+      "lead_products": [
+        "claude-enterprise",
+        "claude-platform"
+      ]
+    },
+    "CIO / CTO": {
+      "cares_about": [
+        "Fits the existing stack and identity provider",
+        "Engineering throughput and legacy modernisation",
+        "No new shadow-AI sprawl"
+      ],
+      "metric": "Delivery velocity, platform consolidation, security posture",
+      "proof_points": [
+        "SSO, SCIM, role-based access, IP allowlisting",
+        "Runs in AWS Bedrock or Google Vertex",
+        "Claude Code and Code Review"
+      ],
+      "lead_products": [
+        "claude-code",
+        "claude-platform"
+      ]
+    },
+    "Chief Digital Officer": {
+      "cares_about": [
+        "Customer and colleague experience",
+        "Speed from idea to production",
+        "Reusable AI building blocks"
+      ],
+      "metric": "Digital adoption, time-to-launch",
+      "proof_points": [
+        "Claude Platform, Agent SDK and Managed Agents"
+      ],
+      "lead_products": [
+        "claude-platform"
+      ]
+    },
+    "Chief Risk Officer": {
+      "cares_about": [
+        "Regulatory obligations and evidence for the regulator",
+        "Model risk and auditability",
+        "Remediation programs that actually close"
+      ],
+      "metric": "Open findings, complaint resolution times, control effectiveness",
+      "proof_points": [
+        "ISO/IEC 42001:2023",
+        "Audit logs and compliance API",
+        "Custom data retention"
+      ],
+      "lead_products": [
+        "claude-enterprise",
+        "claude-financial-services"
+      ]
+    },
+    "CISO": {
+      "cares_about": [
+        "Certified controls: ISO 27001, ISO 42001, SOC 2",
+        "Data residency and no training on company data",
+        "Identity (SSO/SCIM), audit logs and governing shadow AI",
+        "Faster security operations and code review"
+      ],
+      "metric": "Risk accepted vs mitigated, audit findings, time to remediate",
+      "proof_points": [
+        "ISO/IEC 27001:2022 and ISO/IEC 42001:2023",
+        "SOC 2 Type II",
+        "Audit logs, compliance API, IP allowlisting",
+        "Claude Security for code scanning"
+      ],
+      "lead_products": [
+        "claude-security",
+        "claude-enterprise"
+      ]
+    }
+  }
+}

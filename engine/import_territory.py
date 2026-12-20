@@ -35,10 +35,10 @@ FIELDS = """{
  "fit": {"vertical": 0-25, "size": 0-25, "ai_maturity": 0-25, "regulatory_complexity": 0-25},
  "existing_openai_customer": true/false (only true with a public source),
  "incumbent_ai": "named AI vendors/platforms already chosen, or null",
- "play": "one or two sentences: how OpenAI should approach this account",
+ "play": "one or two sentences: how the seller should approach this account",
  "signals": [{"date": "YYYY-MM-DD (event date; future dates allowed for announced start dates)", "type": one of TYPES,
               "headline": "<= 25 words, your own words", "source": "URL"}],
- "stakeholders": [{"role": "CEO | CFO | CIO / CTO | Chief Digital Officer | Chief Risk Officer", "title": "exact title",
+ "stakeholders": [{"role": "CEO | CFO | CIO / CTO | Chief Digital Officer | Chief Risk Officer | CISO", "title": "exact title",
                    "name": "full name or null", "name_status": "confirmed | verify | assumption", "source": "URL or null",
                    "interest": 0-1, "activity": {"linkedin": "high|medium|low|unknown", "company_news": "...",
                    "talks_podcasts": "...", "newsletter_blog": "...", "github": "high|medium|low|unknown|n/a"}}],
@@ -53,7 +53,11 @@ def slug(s):
 def prompt(row):
     ctx = "\n\n".join((ROOT / "context" / f).read_text() for f in ("verticals.md", "signals.md", "rules.md"))
     hint = ", ".join(f"{k}: {row[k]}" for k in ("website", "vertical", "country") if row.get(k))
+    import seller as sellers
+    sell = sellers.load()
     return f"""Today is {date.today().isoformat()}. Build a territory profile for: {row['company']} ({hint or 'no extra details'}).
+The seller is {sell['seller_company']} ({sell.get('tagline', '')}); set existing_openai_customer to true only if there is a public
+source that this company is already a {sell['seller_company']} customer, and name competing AI vendors in incumbent_ai.
 Focus on the Australian / ANZ entity and note the global parent where relevant.
 
 Follow these house rules:
@@ -63,7 +67,7 @@ Research with web search. Requirements:
 - ABN from the ABR (abr.business.gov.au) or the company's own filings.
 - Revenue and employees from the latest annual report / ASX release where the company is listed. If private, say so and leave null.
 - 3-8 company-level signals from the last 12 months, each with a real source URL. Allowed types: {', '.join(SIGNALS)}.
-- C-suite (CEO, CFO, CIO/CTO, plus Chief Digital Officer or CRO if relevant). name_status "confirmed" only when the name is on the
+- C-suite (CEO, CFO, CIO/CTO, CISO, plus Chief Digital Officer or CRO if relevant). name_status "confirmed" only when the name is on the
   company's own website or announcement; "verify" if only in trade press; "assumption" with name null if not found.
   Never use data-broker profiles. Activity levels describe public professional channels only; never personal accounts.
 - interest, activity, fit and departments are estimates; departments are illustrative splits.
@@ -81,7 +85,7 @@ def clean(raw, row):
         "fit": {k: max(0, min(25, int((raw.get("fit") or {}).get(k, 0) or 0)))
                 for k in ("vertical", "size", "ai_maturity", "regulatory_complexity")},
         "existing_openai_customer": bool(raw.get("existing_openai_customer")),
-        "interactions": [], "imported": date.today().isoformat(),
+        "interactions": [], "imported": date.today().isoformat(), "researched_for": __import__("seller").load()["id"],
     }
     for k in ("abn", "abn_source", "employees_anz", "employees_source", "revenue_aud", "revenue_note", "revenue_source",
               "hq_australia", "hq_region", "hq_global", "incumbent_ai", "play"):
