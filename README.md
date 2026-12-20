@@ -2,8 +2,10 @@
 
 **When to start the conversation, not just who to call.**
 
-A working beta of a territory-planning tool for selling OpenAI into ANZ Large
-Enterprise (financial services, life sciences, retail). It profiles each
+A working beta of a territory-planning tool for enterprise sales teams, using
+OpenAI as an example: the demo territory shows how an account team could sell
+OpenAI into ANZ Large Enterprise (financial services, life sciences, retail).
+The product, verticals and accounts can be swapped for any seller. It profiles each
 account and its C-suite, routes fresh company signals to the right executive,
 drafts outreach for each executive, and predicts each account's **entry
 point**: the first date it is likely to be ready for an executive conversation.
