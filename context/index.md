@@ -4,8 +4,23 @@ As of 2026-12-20
 
 | Account | Phase | Timing | Buy | Entry point | Profile |
 |---|---|---|---|---|---|
-| Woolworths Group | Accumulate | 53.0 | 48.8 | 2027-02-03 | accounts/woolworths-group/ |
-| CSL Limited | Nurture | 46.9 | 53.1 | 2027-03-29 | accounts/csl-limited/ |
-| Commonwealth Bank of Australia | Accumulate | 41.0 | 67.9 | 2027-02-03 | accounts/commonwealth-bank-of-australia/ |
-| AIG Australia Limited | Accumulate | 39.0 | 57.5 | 2027-01-22 | accounts/aig-australia/ |
-| Mars Australia (Mars, Incorporated) | Accumulate | 36.5 | 38.2 | — | accounts/mars-australia/ |
+| Medibank Private Limited | Engage now | 81.6 | 70.5 | 2026-12-20 | accounts/medibank-private/ |
+| Insurance Australia Group Limited | Engage now | 78.5 | 78.2 | 2026-12-20 | accounts/insurance-australia-group/ |
+| Macquarie Group Limited | Accumulate | 73.6 | 87.9 | 2027-03-23 | accounts/macquarie-group/ |
+| Suncorp Group Limited | Engage now | 71.4 | 81.1 | 2026-12-20 | accounts/suncorp-group/ |
+| Cochlear Limited | Accumulate | 68.6 | 71.9 | 2027-01-31 | accounts/cochlear/ |
+| Telstra Group Limited | Accumulate | 65.9 | 61.9 | 2027-01-01 | accounts/telstra-group/ |
+| Ramsay Health Care Limited | Accumulate | 57.2 | 80.2 | 2027-02-06 | accounts/ramsay-health-care/ |
+| ANZ Group Holdings Limited | Hold | 54.0 | 82.5 | 2027-04-10 | accounts/anz-group/ |
+| Westpac Banking Corporation | Hold | 49.4 | 71.6 | 2027-04-16 | accounts/westpac-banking-corporation/ |
+| Fonterra Co-operative Group Limited | Accumulate | 48.9 | 75.6 | 2027-02-06 | accounts/fonterra/ |
+| Mars Australia (Mars, Incorporated) | Accumulate | 48.7 | 44.6 | — | accounts/mars-australia/ |
+| AIG Australia Limited | Accumulate | 46.4 | 61.5 | 2027-01-22 | accounts/aig-australia/ |
+| National Australia Bank Limited | Hold | 46.0 | 82.6 | 2027-03-02 | accounts/national-australia-bank/ |
+| QBE Insurance Group Limited | Accumulate | 45.5 | 73.3 | — | accounts/qbe-insurance-group/ |
+| Coles Group Limited | Hold | 42.0 | 77.6 | 2027-02-15 | accounts/coles-group/ |
+| Sonic Healthcare Limited | Accumulate | 42.0 | 59.9 | 2027-02-03 | accounts/sonic-healthcare/ |
+| Commonwealth Bank of Australia | Hold | 40.8 | 76.2 | 2027-02-18 | accounts/commonwealth-bank-of-australia/ |
+| Wesfarmers Limited | Hold | 38.3 | 75.9 | — | accounts/wesfarmers/ |
+| Woolworths Group | Hold | 38.0 | 56.1 | 2027-02-06 | accounts/woolworths-group/ |
+| CSL Limited | Accumulate | 37.6 | 59.8 | 2027-03-26 | accounts/csl-limited/ |
