@@ -13,8 +13,8 @@ The same file is used by Claude Code (`CLAUDE.md`) and Codex (`AGENTS.md`).
 |---|---|---|
 | **1. Core context** | `context/*.md` (9 short files) | Every session |
 | **1b. Company profile** | `data/accounts.json` (source of truth) → generated `accounts/<slug>/company.md` and `stakeholders.md` | Only when a task names that account |
-| **2. Persona & interaction layer** | `accounts/<slug>/triggers.md`, `interactions/`, `drafts/` | When drafting, scoring or role-playing |
-| **3. Connectors** | Web search; optionally Slack, CRM | Only when a skill calls for it |
+| **2. Persona & interaction layer** | `accounts/<slug>/triggers.md`, `private/interactions.csv`, `drafts/` | When drafting, scoring or role-playing |
+| **3. Connectors** | Web search; email (Gmail/Outlook connector or `engine/connectors/email_imap.py`); optionally Slack, CRM | Only when a skill calls for it |
 | **4. Skills** | `skills/*.md` | Run the skill that matches the request |
 
 ## Commands → skills
@@ -30,6 +30,8 @@ The same file is used by Claude Code (`CLAUDE.md`) and Codex (`AGENTS.md`).
 | `mock <company> <role>` | `skills/06-mock-interaction.md` |
 | `score` | `skills/07-score-and-time.md` → runs `python engine/radar.py` |
 | `daily radar` | `skills/08-daily-radar.md` (the scheduled, proactive run) |
+| `log <company> <role> <outcome>` or `sync email` | `skills/09-log-interactions.md` |
+| `tasks` | run `python engine/radar.py` and list the top suggested tasks |
 
 ## Non-negotiables (see `context/rules.md`)
 1. Every fact has a source URL and date. No source → mark it `assumption`.
@@ -39,5 +41,6 @@ The same file is used by Claude Code (`CLAUDE.md`) and Codex (`AGENTS.md`).
    Never personal social accounts, family, home location or private contact data.
    Monitoring is **company-level**; people are refreshed only when you draft.
 3. Drafts only. A human approves every message. Nothing is sent from here.
-4. Exceptions you hit (odd data, a rule that did not fit) get written to
+4. Interactions are customer information: they live only in `private/` and never go in `data/`, `docs/` or a commit.
+5. Exceptions you hit (odd data, a rule that did not fit) get written to
    `context/rules.md` under "Learned exceptions" so the next run remembers them.

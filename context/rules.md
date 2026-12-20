@@ -19,6 +19,11 @@
 - Drafts only; a human approves and sends.
 - Every draft cites the signal that triggered it and the date.
 - No draft goes to an account in **Hold** phase.
+- Never contact a stakeholder logged as `do_not_contact`.
+
+## Interactions
+- Logged in `private/interactions.csv` only (git-ignored). Store the outcome, not the content: no subjects, bodies or email addresses.
+- A radar run that reads the log writes its dashboard to `private/`; the public page in `docs/` is built without it.
 
 ## Learned exceptions
 - AIG Australia: the ANZ entity is small (~341 staff) but the global parent is

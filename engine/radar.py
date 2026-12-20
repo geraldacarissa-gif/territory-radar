@@ -6,13 +6,19 @@ Reads data/accounts.json, scores every account and writes:
   docs/index.html    – the public dashboard (GitHub Pages)
   context/index.md   – the lightweight account index (Layer 1)
 
-Usage: python engine/radar.py [--as-of YYYY-MM-DD]
+With an interaction log (private/interactions.csv, see engine/learning.py) the
+scores also learn from the team's daily touches. Because that log is customer
+information, a run that uses it writes to private/ only and never touches docs/.
+
+Usage: python engine/radar.py [--as-of YYYY-MM-DD] [--interactions PATH | --no-interactions]
 """
-import argparse, json, math
+import argparse, csv, json, math, sys
 from datetime import date, timedelta
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "engine"))
+import learning  # noqa: E402
 
 # effect on (momentum, pain, disruption), half-life in days — mirrors context/signals.md
 SIGNALS = {
@@ -62,10 +68,12 @@ def budget_bonus(day, calendar):
     return 0, f"next budget window {nxt.isoformat()}"
 
 
-def dials(acc, day):
+def dials(acc, day, weights=None):
     m = p = d = 0.0
     for s in acc["signals"]:
         (em, ep, ed), hl = SIGNALS[s["type"]]
+        w = (weights or {}).get(s["type"], {}).get("weight", 1.0)  # learned from interaction outcomes
+        em, ep = em * w, ep * w
         age = (day - date.fromisoformat(s["date"])).days
         if age < 0:
             continue
@@ -77,39 +85,48 @@ def dials(acc, day):
     return saturate(m), saturate(p), saturate(d)
 
 
-def phase_for(acc, day):
-    mom, pain, dis = dials(acc, day)
+def phase_for(acc, day, weights=None, rows=()):
+    mom, pain, dis = dials(acc, day, weights)
+    view = learning.account_view(acc, rows, day) if rows else None
     bonus, bnote = budget_bonus(day, acc.get("fiscal_calendar", "anz"))
     remediation = 10 if any(x["type"] == "regulator_action" and 30 <= (day - date.fromisoformat(x["date"])).days <= 180
                             for x in acc["signals"]) else 0  # remediation budgets are funded outside the normal cycle
     if remediation:
         bnote += "; regulator remediation window open"
-    timing = max(0, min(100, round(0.55 * mom + 0.5 * pain - 0.6 * dis + bonus + remediation, 1)))
-    if dis >= 65 or (dis > mom and dis > 40):
+    adj = view["timing_adj"] if view else 0.0
+    timing = max(0, min(100, round(0.55 * mom + 0.5 * pain - 0.6 * dis + bonus + remediation + adj, 1)))
+    if adj:
+        bnote += f"; interactions {'+' if adj > 0 else ''}{adj} timing"
+    if view and view["snooze_until"]:
         ph = "Hold"
-    elif timing >= 55 and dis < 40:
+        bnote += f"; customer asked to revisit on {view['snooze_until'].isoformat()}"
+    elif dis >= 65 or (dis > mom and dis > 40):
+        ph = "Hold"
+    elif timing >= 55 and (dis < 40 or (adj >= 10 and dis < 65)):  # they're making time for you: "too busy" is disproved
         ph = "Engage now"
     elif mom >= 45 or pain >= 45:
         ph = "Accumulate"
     else:
         ph = "Nurture"
-    return dict(momentum=mom, pain=pain, disruption=dis, timing=timing, phase=ph, budget=bnote)
+    return dict(momentum=mom, pain=pain, disruption=dis, timing=timing, phase=ph, budget=bnote, timing_adj=adj)
 
 
-def entry_point(acc, day, horizon=240):
+def entry_point(acc, day, weights=None, rows=(), horizon=240):
     """First future day the account reaches 'Engage now' if signals stay as they are."""
     for i in range(0, horizon + 1, 3):
         f = day + timedelta(days=i)
-        if phase_for(acc, f)["phase"] == "Engage now":
+        if phase_for(acc, f, weights, rows)["phase"] == "Engage now":
             return f.isoformat()
     return None
 
 
-def score(acc, day):
+def score(acc, day, weights=None, rows=()):
     fit = sum(acc["fit"].values())
-    now = phase_for(acc, day)
+    now = phase_for(acc, day, weights, rows)
+    view = learning.account_view(acc, rows, day)
     sents = [i["sentiment"] for i in acc.get("interactions", [])]
-    engagement = round(50 + 50 * (sum(sents) / len(sents)), 1) if sents else 30.0
+    engagement = view["engagement"] if view["engagement"] is not None else (
+        round(50 + 50 * (sum(sents) / len(sents)), 1) if sents else 30.0)
     buy = 0.35 * fit + 0.35 * now["momentum"] + 0.20 * now["pain"] + 0.10 * engagement
     if acc.get("incumbent_ai"):
         buy -= 10
@@ -125,19 +142,24 @@ def score(acc, day):
         if best and LEVEL.get(act[best], 0) == 0:
             best = None
         trig = [s for s in fresh if s["type"] in ROLE_SIGNALS.get(st["role"], set())]
-        people.append({**st, "activity_score": round(sum(LEVEL.get(v, 0) for v in act.values()) / (3 * max(len(act), 1)) * 100),
+        pv = view["people"].get(st["role"])
+        learned = round(max(0.05, min(0.95, st["interest"] + 0.05 * pv["points"])), 2) if pv else None
+        people.append({**st, "learned_interest": learned, "do_not_contact": bool(pv and pv["dnc"]),
+                       "touches": pv["touches"] if pv else 0, "activity_score": round(sum(LEVEL.get(v, 0) for v in act.values()) / (3 * max(len(act), 1)) * 100),
                        "best_channel": best, "triggers": trig})
     queue = [{"role": pp["role"], "signal": t["headline"], "date": t["date"]}
-             for pp in people for t in pp["triggers"]] if now["phase"] != "Hold" else []
+             for pp in people for t in pp["triggers"] if not pp["do_not_contact"]] if now["phase"] != "Hold" else []
     action = {
         "Engage now": "Outreach to the economic sponsor this week; book a value workshop.",
         "Accumulate": "Warm up the technical champion and line up a referral. Re-check weekly.",
         "Hold": "Pause outbound. Monitor only; the company is absorbing a disruption.",
         "Nurture": "Low-touch content; scan monthly.",
     }[now["phase"]]
-    ep = entry_point(acc, day)
+    ep = entry_point(acc, day, weights, rows)
     if now["phase"] != "Engage now" and ep:
         action = f"Window predicted to open {ep}: prepare the business case and warm introductions before then. " + action.replace("Low-touch content; scan monthly.", "Scan weekly until then.")
+    if view["snooze_until"]:
+        action = f"The customer asked you to come back on {view['snooze_until'].isoformat()}. Pause outreach until then. "
     if acc.get("existing_openai_customer"):
         action = "Existing OpenAI customer: route through the Account Director as an expansion play. " + action
     return {
@@ -148,8 +170,56 @@ def score(acc, day):
         "entry_point": ep, "action": action,
         "signals": sorted(({**s_, "upcoming": s_["date"] > day.isoformat()} for s_ in acc["signals"]), key=lambda s: s["date"], reverse=True),
         "departments": depts, "hours_saved_total": sum(d["hours_saved"] for d in depts),
-        "stakeholders": people, "draft_queue": queue, "interactions": acc.get("interactions", []),
+        "stakeholders": people, "draft_queue": queue,
+        "interactions": acc.get("interactions", []) + [
+            {"date": r["date"].isoformat(), "type": r["outcome"].replace("_", " ") + (" (inferred)" if r.get("inferred") else ""),
+             "with": r["role"] or "account", "channel": r.get("channel"), "summary": r.get("note") or ""} for r in reversed(view["log"])],
+        "_view": view,
     }
+
+
+def build_tasks(results, day):
+    """Rank next-best tasks across the territory: 0.5 × task urgency + 0.3 × timing + 0.2 × buy likelihood."""
+    tasks = []
+    for r in results:
+        view = r.pop("_view")
+        own = learning.tasks_for(r, view, day)
+        if not view["snooze_until"]:
+            busy_roles = {t["role"] for t in own}
+            if r["phase"] in ("Engage now", "Accumulate"):
+                for q in r["draft_queue"]:
+                    if q["role"] not in busy_roles:
+                        own.append({"account": r["name"], "slug": r["slug"], "role": q["role"], "urgency": 75 if r["phase"] == "Engage now" else 55,
+                                    "task": f"Draft a trigger email to the {q['role']}", "why": f"Fresh signal {q['date']}: {q['signal']}"})
+                        busy_roles.add(q["role"])
+            if r["entry_point"] and r["phase"] != "Engage now" and (date.fromisoformat(r["entry_point"]) - day).days <= 30:
+                own.append({"account": r["name"], "slug": r["slug"], "role": None, "urgency": 60,
+                            "task": "Line up a warm introduction and the business case",
+                            "why": f"Window predicted to open {r['entry_point']}."})
+        for t in own:
+            t["priority"] = round(0.5 * t["urgency"] + 0.3 * r["timing"] + 0.2 * r["buy_likelihood"], 1)
+        r["tasks"] = sorted(own, key=lambda t: -t["priority"])
+        tasks += own
+    return sorted(tasks, key=lambda t: -t["priority"])
+
+
+def territory_list(accounts):
+    """Every organisation named in territory/*.csv, with whether it has been researched yet."""
+    seen, out = set(), []
+    for f in sorted((ROOT / "territory").glob("*.csv")):
+        if f.name.upper() == "TEMPLATE.CSV":
+            continue
+        with f.open(newline="", encoding="utf-8-sig") as fh:
+            for row in csv.DictReader(fh):
+                name = (row.get("company") or "").strip()
+                if not name or name.lower() in seen:
+                    continue
+                seen.add(name.lower())
+                a = learning.match_account(name, accounts)
+                out.append({"company": name, "website": (row.get("website") or "").strip(), "vertical": (row.get("vertical") or "").strip(),
+                            "country": (row.get("country") or "").strip(), "list": f.name,
+                            "status": "Profiled" if a else "Queued for research", "slug": a["slug"] if a else None})
+    return sorted(out, key=lambda o: o["status"] != "Profiled")
 
 
 def write_profile(r):
@@ -179,21 +249,40 @@ def write_profile(r):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--as-of")
+    ap.add_argument("--interactions", default=str(ROOT / "private" / "interactions.csv"),
+                    help="interaction log CSV (default private/interactions.csv, git-ignored)")
+    ap.add_argument("--no-interactions", action="store_true", help="ignore the log and build the public dashboard")
     a = ap.parse_args()
     data = json.loads((ROOT / "data" / "accounts.json").read_text())
     day = date.fromisoformat(a.as_of or data.get("as_of") or date.today().isoformat())
-    results = sorted((score(x, day) for x in data["accounts"]), key=lambda r: (-r["timing"], -r["buy_likelihood"]))
-    out = {"as_of": day.isoformat(), "accounts": results}
-    (ROOT / "docs").mkdir(exist_ok=True)
-    (ROOT / "docs" / "data.json").write_text(json.dumps(out, indent=2))
+    rows, warnings = ([], []) if a.no_interactions else learning.load(a.interactions, data["accounts"])
+    for w in warnings:
+        print("interaction log:", w)
+    rows = learning.infer_silence(rows, day)
+    weights = learning.learn_signal_weights(rows, data["accounts"], day)
+    results = sorted((score(x, day, weights, rows) for x in data["accounts"]), key=lambda r: (-r["timing"], -r["buy_likelihood"]))
+    tasks = build_tasks(results, day)
+    public = not rows
+    out = {"as_of": day.isoformat(), "accounts": results, "tasks": tasks, "learned_weights": weights,
+           "territory": territory_list(data["accounts"]),
+           "interactions": {"mode": "public" if public else "private", "rows": len(rows)}}
+    # A run that used the private log writes to private/ only, so customer interactions never reach GitHub Pages.
+    dest = ROOT / ("docs" if public else "private")
+    dest.mkdir(exist_ok=True)
+    (dest / "data.json").write_text(json.dumps(out, indent=2))
     tpl = (ROOT / "engine" / "template.html").read_text()
-    (ROOT / "docs" / "index.html").write_text(tpl.replace("/*__DATA__*/null", json.dumps(out)))
+    (dest / "index.html").write_text(tpl.replace("/*__DATA__*/null", json.dumps(out)))
+    if not public:
+        print(f"Used {len(rows)} logged interactions. Private dashboard: {dest / 'index.html'} (docs/ left untouched).")
     lines = ["# Account index (generated by engine/radar.py — do not edit by hand)", "",
              f"As of {day.isoformat()}", "", "| Account | Phase | Timing | Buy | Entry point | Profile |", "|---|---|---|---|---|---|"]
     lines += [f"| {r['name']} | {r['phase']} | {r['timing']} | {r['buy_likelihood']} | {r['entry_point'] or '—'} | accounts/{r['slug']}/ |" for r in results]
-    (ROOT / "context" / "index.md").write_text("\n".join(lines) + "\n")
-    for r in results:
-        write_profile(r)
+    if public:
+        (ROOT / "context" / "index.md").write_text("\n".join(lines) + "\n")
+        for r in results:
+            write_profile(r)
+    else:
+        (dest / "index.md").write_text("\n".join(lines) + "\n")
     for r in results:
         print(f"{r['name'][:38]:38}  {r['phase']:11} timing {r['timing']:5}  buy {r['buy_likelihood']:5}  "
               f"M{r['momentum']:5} P{r['pain']:5} D{r['disruption']:5}  entry {r['entry_point']}")

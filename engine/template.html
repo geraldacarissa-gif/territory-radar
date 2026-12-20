@@ -56,6 +56,9 @@ a{color:var(--series-1)}
 .phases p{margin:8px 0 0;font-size:13px}
 @media(max-width:960px){.phases{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.phases{grid-template-columns:1fr}}
+.pri{font-variant-numeric:tabular-nums;font-weight:600}
+input[type=search]{font:inherit;font-size:13px;padding:5px 10px;border:1px solid var(--border);border-radius:8px;background:var(--surface-1);color:var(--text-primary);width:260px;max-width:100%}
+.note{border:1px dashed var(--border);border-radius:8px;padding:8px 12px;font-size:13px;margin-top:10px}
 code{font-size:12px;background:var(--grid);padding:1px 5px;border-radius:4px}
 .toolbar{display:flex;justify-content:flex-end;margin-bottom:8px}
 button{font:inherit;font-size:12px;background:var(--surface-1);color:var(--text-primary);border:1px solid var(--border);border-radius:8px;padding:4px 10px;cursor:pointer}
@@ -67,6 +70,15 @@ button{font:inherit;font-size:12px;background:var(--surface-1);color:var(--text-
   <div class="toolbar"><button id="theme">Toggle dark mode</button></div>
   <h1>Territory Radar</h1>
   <p class="sub">When to start the conversation, not just who to call. Each ANZ Large Enterprise account is scored on public growth, budget, pain and disruption signals, and the engine predicts its next <b>entry point</b>: the first date it should reach <i>Engage now</i>. <span id="asof"></span></p>
+
+  <div class="card">
+    <h2>Today's suggested tasks <span class="muted">· ranked across the territory</span></h2>
+    <table>
+      <thead><tr><th>Priority</th><th>Account</th><th>Who</th><th>Task</th><th>Why</th></tr></thead>
+      <tbody id="tasks"></tbody>
+    </table>
+    <p class="muted" style="margin:10px 0 0">Priority = 0.5 × task urgency + 0.3 × timing index + 0.2 × buy likelihood. Tasks come from fresh signals, predicted windows and, once you log them, your own interactions (overdue follow-ups, meeting recaps, "switch stakeholder", revisit dates).</p>
+  </div>
 
   <div class="card">
     <h2>Territory overview</h2>
@@ -86,6 +98,39 @@ button{font:inherit;font-size:12px;background:var(--surface-1);color:var(--text-
       <div><div data-badge="Hold"></div><p><b>Too busy right now.</b> A disruption (outage, integration, layoffs) outweighs everything else.</p><p class="muted"><b>Do:</b> pause outbound; monitor only. No drafts are generated.<br><b>Rule:</b> Disruption ≥ 65, or Disruption above Momentum and above 40.</p></div>
     </div>
     <p class="muted" style="margin:12px 0 0"><b>Accumulate vs Nurture in one line:</b> Accumulate means "the move is coming, build your position now"; Nurture means "nothing is moving yet, keep it light". Like a trader: you accumulate a position before the price moves, and you just keep watching a stock that's going nowhere.</p>
+  </div>
+
+  <div class="card">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:8px">
+      <h2 style="margin:0">Organisations in the territory <span class="muted" id="orgcount"></span></h2>
+      <input type="search" id="orgq" placeholder="Search organisations" aria-label="Search organisations">
+    </div>
+    <table>
+      <thead><tr><th>Organisation</th><th>Website</th><th>Vertical</th><th>Country</th><th>Status</th><th>List</th></tr></thead>
+      <tbody id="orgs"></tbody>
+    </table>
+    <p class="muted" style="margin:10px 0 0">Every company in the CSV files in <code>territory/</code>. <b>Profiled</b> companies are scored above (select one to open it). <b>Queued</b> companies get researched the next time the research job runs with an OpenAI key.</p>
+  </div>
+
+  <div class="card">
+    <h2>How the radar learns from your day</h2>
+    <div class="grid2">
+      <div>
+        <p style="margin:0 0 8px">Each touch the AE or SDR logs (or the email connector imports) changes the scores the next morning:</p>
+        <ul style="margin:0;padding-left:18px;font-size:13px">
+          <li><b>Replies, meetings, referrals</b> raise engagement and the timing index. A customer who's making time for you overrides "too busy".</li>
+          <li><b>Silence</b> (no reply 7 days after outreach) lowers it slightly and queues a follow-up on a channel you haven't tried. After 3 unanswered touches it suggests switching to the warmest other executive.</li>
+          <li><b>"Not now, come back in March"</b> puts the account in Hold until that date, then queues a re-engagement task.</li>
+          <li><b>Objections</b> (incumbent, budget, not interested) lower timing; <b>do not contact</b> removes that person from every queue.</li>
+          <li><b>Signal weights learn:</b> signal types that came before positive replies count for more on every account; types that came before silence count for less (0.6× to 1.5×, moving slowly).</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Learned signal weights</h3>
+        <div id="weights"></div>
+        <div class="note" id="imode"></div>
+      </div>
+    </div>
   </div>
 
   <div class="card">
@@ -110,6 +155,39 @@ const tip = document.getElementById("tip");
 function showTip(e, html){tip.innerHTML = html; tip.style.display = "block"; tip.style.left = (e.clientX + 14) + "px"; tip.style.top = (e.clientY + 14) + "px";}
 function hideTip(){tip.style.display = "none";}
 
+const tbody = document.getElementById("tasks");
+(DATA.tasks || []).slice(0, 12).forEach(t => {
+  const tr = document.createElement("tr");
+  tr.innerHTML = `<td class="pri">${Math.round(t.priority)}</td><td>${esc(t.account)}</td><td>${esc(t.role || "Account")}</td><td><b>${esc(t.task)}</b></td><td class="muted">${esc(t.why)}</td>`;
+  tr.onclick = () => select(DATA.accounts.findIndex(a => a.slug === t.slug));
+  tbody.appendChild(tr);
+});
+if (!(DATA.tasks || []).length) tbody.innerHTML = '<tr><td colspan="5" class="muted">No tasks today.</td></tr>';
+
+const orgs = DATA.territory || [];
+document.getElementById("orgcount").textContent = `· ${orgs.length} organisations, ${orgs.filter(o => o.status === "Profiled").length} profiled`;
+function drawOrgs(q){
+  const body = document.getElementById("orgs");
+  body.innerHTML = "";
+  orgs.filter(o => !q || [o.company, o.vertical, o.website].join(" ").toLowerCase().includes(q.toLowerCase())).forEach(o => {
+    const tr = document.createElement("tr");
+    tr.innerHTML = `<td><b>${esc(o.company)}</b></td><td class="muted">${esc(o.website)}</td><td>${esc(o.vertical)}</td><td>${esc(o.country)}</td><td><span class="chip ${o.status === "Profiled" ? "h" : ""}">${esc(o.status)}</span></td><td class="muted">${esc(o.list)}</td>`;
+    if (o.slug) tr.onclick = () => select(DATA.accounts.findIndex(a => a.slug === o.slug)); else tr.style.cursor = "default";
+    body.appendChild(tr);
+  });
+}
+drawOrgs("");
+document.getElementById("orgq").oninput = e => drawOrgs(e.target.value);
+
+const W = Object.entries(DATA.learned_weights || {}).sort((a, b) => b[1].weight - a[1].weight);
+document.getElementById("weights").innerHTML = W.length
+  ? `<div class="bars">${W.map(([k, v]) => `<div class="row" style="grid-template-columns:150px 1fr 70px"><span>${esc(k.replace(/_/g, " "))}</span><div class="bar" style="width:${v.weight / 1.5 * 100}%"></div><span class="num">${v.weight.toFixed(2)}×</span></div>`).join("")}</div>`
+  : '<p class="muted" style="margin:0">All signal types at 1.00×. Weights start moving once interactions are logged.</p>';
+const IM = DATA.interactions || {mode: "public", rows: 0};
+document.getElementById("imode").innerHTML = IM.mode === "private"
+  ? `<b>Private view.</b> Scores include ${IM.rows} logged interactions. This file lives in <code>private/</code> and is never published.`
+  : `<b>Public view.</b> Interactions are customer information, so this published page never includes them. The team's log lives in <code>private/interactions.csv</code> (git-ignored), and running the radar locally produces a private dashboard with the learning applied.`;
+
 document.querySelectorAll("[data-badge]").forEach(el => el.innerHTML = badge(el.dataset.badge));
 document.getElementById("asof").textContent = "Data as of " + DATA.as_of + ".";
 const rows = document.getElementById("rows");
@@ -121,6 +199,7 @@ DATA.accounts.forEach((a, i) => {
 });
 
 function select(i){
+  if (i < 0) return;
   [...rows.children].forEach((r, j) => r.classList.toggle("sel", i === j));
   const a = DATA.accounts[i];
   const maxH = Math.max(...a.departments.map(d => d.hours_saved));
@@ -160,8 +239,10 @@ function select(i){
     <div class="card">
       <h2>Draft queue <span class="muted">(fresh signals routed to the right executive)</span></h2>
       ${a.draft_queue.length ? `<ul class="sig">${a.draft_queue.map(q => `<li><span>${esc(q.role)}</span><span>${esc(q.signal)} <span class="muted">· ${q.date}</span></span></li>`).join("")}</ul>` : `<p class="muted">${a.phase === "Hold" ? "Account is in Hold, so no drafts are queued." : "No fresh signals in the last 45 days."}</p>`}
-      <h3 style="margin-top:16px">Logged interactions</h3>
-      ${a.interactions.length ? `<ul class="sig">${a.interactions.map(x => `<li><span>${x.date}</span><span><span class="type">${esc(x.type)} · ${esc(x.with)} · sentiment ${x.sentiment}</span>${esc(x.summary)}</span></li>`).join("")}</ul>` : '<p class="muted">None yet.</p>'}
+      <h3 style="margin-top:16px">Next tasks for this account</h3>
+      ${(a.tasks || []).length ? `<ul class="sig">${a.tasks.map(t => `<li><span class="pri">${Math.round(t.priority)}</span><span><span class="type">${esc(t.role || "Account")}</span><b>${esc(t.task)}</b> <span class="muted">· ${esc(t.why)}</span></span></li>`).join("")}</ul>` : '<p class="muted">Nothing queued.</p>'}
+      <h3 style="margin-top:16px">Logged interactions <span class="muted">· engagement ${Math.round(a.engagement)}/100</span></h3>
+      ${a.interactions.length ? `<ul class="sig">${a.interactions.map(x => `<li><span>${x.date}</span><span><span class="type">${esc(x.type)} · ${esc(x.with)}${x.channel ? " · " + esc(x.channel) : ""}</span>${esc(x.summary || "")}</span></li>`).join("")}</ul>` : `<p class="muted">${IM.mode === "public" ? "Not shown on the public page. Logs stay private." : "None yet."}</p>`}
     </div>
   </div>
 
@@ -171,7 +252,8 @@ function select(i){
       <div class="person">
         <b>${esc(p.name || "Name not found")}</b> <span class="chip ${p.name_status === "confirmed" ? "h" : "warn"}">${esc(p.name_status || "")}</span>
         <div class="muted">${esc(p.title || p.role)} ${p.source ? `· <a href="${esc(p.source)}" target="_blank" rel="noopener">source</a>` : ""}</div>
-        <div class="dial"><div class="lbl"><span>Interest probability <span class="muted">(estimate)</span></span><span class="num">${Math.round(p.interest * 100)}%</span></div><div class="track"><div class="fill" style="width:${p.interest * 100}%"></div></div></div>
+        ${p.do_not_contact ? '<div><span class="chip warn">do not contact</span></div>' : ""}
+        <div class="dial"><div class="lbl"><span>Interest probability <span class="muted">(${p.learned_interest != null ? "learned from " + p.touches + " touches" : "estimate"})</span></span><span class="num">${Math.round((p.learned_interest ?? p.interest) * 100)}%${p.learned_interest != null && p.learned_interest !== p.interest ? ` <span class="muted">was ${Math.round(p.interest * 100)}%</span>` : ""}</span></div><div class="track"><div class="fill" style="width:${(p.learned_interest ?? p.interest) * 100}%"></div></div></div>
         <div class="chips">${Object.entries(p.activity).map(([k, v]) => `<span class="chip ${v === "high" ? "h" : ""}">${k.replace(/_/g, " ")}: ${v}</span>`).join("")}</div>
         <div class="muted">Best channel: <b>${esc((p.best_channel || "—").replace(/_/g, " "))}</b> · public activity ${p.activity_score}/100 <span class="muted">(estimate)</span></div>
         ${p.triggers.length ? `<div class="muted" style="margin-top:6px">Trigger: ${esc(p.triggers[0].headline)}</div>` : ""}

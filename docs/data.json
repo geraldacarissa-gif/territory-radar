@@ -32,6 +32,7 @@
       "timing": 53.0,
       "phase": "Accumulate",
       "budget": "budget window opens 2027-02-01",
+      "timing_adj": 0.0,
       "entry_point": "2027-02-03",
       "action": "Window predicted to open 2027-02-03: prepare the business case and warm introductions before then. Warm up the technical champion and line up a referral. Re-check weekly.",
       "signals": [
@@ -132,6 +133,9 @@
             "newsletter_blog": "unknown",
             "github": "n/a"
           },
+          "learned_interest": null,
+          "do_not_contact": false,
+          "touches": 0,
           "activity_score": 47,
           "best_channel": "company_news",
           "triggers": []
@@ -150,6 +154,9 @@
             "newsletter_blog": "unknown",
             "github": "n/a"
           },
+          "learned_interest": null,
+          "do_not_contact": false,
+          "touches": 0,
           "activity_score": 40,
           "best_channel": "company_news",
           "triggers": []
@@ -168,6 +175,9 @@
             "newsletter_blog": "unknown",
             "github": "low"
           },
+          "learned_interest": null,
+          "do_not_contact": false,
+          "touches": 0,
           "activity_score": 33,
           "best_channel": "talks_podcasts",
           "triggers": []
@@ -186,6 +196,9 @@
             "newsletter_blog": "unknown",
             "github": "low"
           },
+          "learned_interest": null,
+          "do_not_contact": false,
+          "touches": 0,
           "activity_score": 47,
           "best_channel": "linkedin",
           "triggers": []
@@ -204,6 +217,9 @@
             "newsletter_blog": "unknown",
             "github": "n/a"
           },
+          "learned_interest": null,
+          "do_not_contact": false,
+          "touches": 0,
           "activity_score": 40,
           "best_channel": "linkedin",
           "triggers": []
@@ -222,13 +238,17 @@
             "newsletter_blog": "unknown",
             "github": "n/a"
           },
+          "learned_interest": null,
+          "do_not_contact": false,
+          "touches": 0,
           "activity_score": 20,
           "best_channel": "linkedin",
           "triggers": []
         }
       ],
       "draft_queue": [],
-      "interactions": []
+      "interactions": [],
+      "tasks": []
     },
     {
       "slug": "csl-limited",
@@ -262,6 +282,7 @@
       "timing": 46.9,
       "phase": "Nurture",
       "budget": "budget window opens 2027-02-01",
+      "timing_adj": 0.0,
       "entry_point": "2027-03-29",
       "action": "Window predicted to open 2027-03-29: prepare the business case and warm introductions before then. Scan weekly until then.",
       "signals": [
@@ -364,6 +385,9 @@
             "newsletter_blog": "unknown",
             "github": "n/a"
           },
+          "learned_interest": null,
+          "do_not_contact": false,
+          "touches": 0,
           "activity_score": 40,
           "best_channel": "company_news",
           "triggers": []
@@ -382,6 +406,9 @@
             "newsletter_blog": "unknown",
             "github": "n/a"
           },
+          "learned_interest": null,
+          "do_not_contact": false,
+          "touches": 0,
           "activity_score": 40,
           "best_channel": "company_news",
           "triggers": []
@@ -400,6 +427,9 @@
             "newsletter_blog": "unknown",
             "github": "low"
           },
+          "learned_interest": null,
+          "do_not_contact": false,
+          "touches": 0,
           "activity_score": 40,
           "best_channel": "linkedin",
           "triggers": []
@@ -418,13 +448,17 @@
             "newsletter_blog": "unknown",
             "github": "n/a"
           },
+          "learned_interest": null,
+          "do_not_contact": false,
+          "touches": 0,
           "activity_score": 0,
           "best_channel": null,
           "triggers": []
         }
       ],
       "draft_queue": [],
-      "interactions": []
+      "interactions": [],
+      "tasks": []
     },
     {
       "slug": "commonwealth-bank-of-australia",
@@ -458,6 +492,7 @@
       "timing": 41.0,
       "phase": "Accumulate",
       "budget": "budget window opens 2027-02-01",
+      "timing_adj": 0.0,
       "entry_point": "2027-02-03",
       "action": "Existing OpenAI customer: route through the Account Director as an expansion play. Window predicted to open 2027-02-03: prepare the business case and warm introductions before then. Warm up the technical champion and line up a referral. Re-check weekly.",
       "signals": [
@@ -567,6 +602,9 @@
             "newsletter_blog": "unknown",
             "github": "n/a"
           },
+          "learned_interest": null,
+          "do_not_contact": false,
+          "touches": 0,
           "activity_score": 53,
           "best_channel": "company_news",
           "triggers": [
@@ -592,6 +630,9 @@
             "newsletter_blog": "unknown",
             "github": "n/a"
           },
+          "learned_interest": null,
+          "do_not_contact": false,
+          "touches": 0,
           "activity_score": 40,
           "best_channel": "company_news",
           "triggers": []
@@ -610,6 +651,9 @@
             "newsletter_blog": "unknown",
             "github": "low"
           },
+          "learned_interest": null,
+          "do_not_contact": false,
+          "touches": 0,
           "activity_score": 47,
           "best_channel": "linkedin",
           "triggers": []
@@ -628,6 +672,9 @@
             "newsletter_blog": "unknown",
             "github": "medium"
           },
+          "learned_interest": null,
+          "do_not_contact": false,
+          "touches": 0,
           "activity_score": 60,
           "best_channel": "talks_podcasts",
           "triggers": []
@@ -646,6 +693,9 @@
             "newsletter_blog": "unknown",
             "github": "n/a"
           },
+          "learned_interest": null,
+          "do_not_contact": false,
+          "touches": 0,
           "activity_score": 27,
           "best_channel": "company_news",
           "triggers": []
@@ -658,7 +708,18 @@
           "date": "2026-12-09"
         }
       ],
-      "interactions": []
+      "interactions": [],
+      "tasks": [
+        {
+          "account": "Commonwealth Bank of Australia",
+          "slug": "commonwealth-bank-of-australia",
+          "role": "CEO",
+          "urgency": 55,
+          "task": "Draft a trigger email to the CEO",
+          "why": "Fresh signal 2026-12-09: Executive reshuffle: Pablo Roa named CFO and Alan Docherty to lead Institutional Banking & Markets, both from 1 Mar 2027",
+          "priority": 51.4
+        }
+      ]
     },
     {
       "slug": "aig-australia",
@@ -691,6 +752,7 @@
       "timing": 39.0,
       "phase": "Accumulate",
       "budget": "next budget window 2027-09-01",
+      "timing_adj": 0.0,
       "entry_point": "2027-01-22",
       "action": "Window predicted to open 2027-01-22: prepare the business case and warm introductions before then. Warm up the technical champion and line up a referral. Re-check weekly.",
       "signals": [
@@ -816,6 +878,9 @@
             "newsletter_blog": "unknown",
             "github": "n/a"
           },
+          "learned_interest": null,
+          "do_not_contact": false,
+          "touches": 0,
           "activity_score": 40,
           "best_channel": "company_news",
           "triggers": [
@@ -853,6 +918,9 @@
             "newsletter_blog": "unknown",
             "github": "n/a"
           },
+          "learned_interest": null,
+          "do_not_contact": false,
+          "touches": 0,
           "activity_score": 20,
           "best_channel": "linkedin",
           "triggers": [
@@ -878,6 +946,9 @@
             "newsletter_blog": "unknown",
             "github": "unknown"
           },
+          "learned_interest": null,
+          "do_not_contact": false,
+          "touches": 0,
           "activity_score": 0,
           "best_channel": null,
           "triggers": []
@@ -896,6 +967,9 @@
             "newsletter_blog": "unknown",
             "github": "n/a"
           },
+          "learned_interest": null,
+          "do_not_contact": false,
+          "touches": 0,
           "activity_score": 20,
           "best_channel": "linkedin",
           "triggers": [
@@ -935,7 +1009,36 @@
           "date": "2026-11-26"
         }
       ],
-      "interactions": []
+      "interactions": [],
+      "tasks": [
+        {
+          "account": "AIG Australia Limited",
+          "slug": "aig-australia",
+          "role": "CEO",
+          "urgency": 55,
+          "task": "Draft a trigger email to the CEO",
+          "why": "Fresh signal 2026-12-02: Rob Hands appointed CEO of AIG Australia (fourth Australian CEO in two years)",
+          "priority": 50.7
+        },
+        {
+          "account": "AIG Australia Limited",
+          "slug": "aig-australia",
+          "role": "CFO",
+          "urgency": 55,
+          "task": "Draft a trigger email to the CFO",
+          "why": "Fresh signal 2026-11-05: Parent Q3 2026 net income up 63% year on year to US$844m",
+          "priority": 50.7
+        },
+        {
+          "account": "AIG Australia Limited",
+          "slug": "aig-australia",
+          "role": "Chief Risk Officer",
+          "urgency": 55,
+          "task": "Draft a trigger email to the Chief Risk Officer",
+          "why": "Fresh signal 2026-11-26: ASIC starts civil penalty proceedings over alleged complaints-handling failures",
+          "priority": 50.7
+        }
+      ]
     },
     {
       "slug": "mars-australia",
@@ -970,6 +1073,7 @@
       "timing": 36.5,
       "phase": "Accumulate",
       "budget": "next budget window 2027-09-01",
+      "timing_adj": 0.0,
       "entry_point": null,
       "action": "Warm up the technical champion and line up a referral. Re-check weekly.",
       "signals": [
@@ -1056,6 +1160,9 @@
             "newsletter_blog": "unknown",
             "github": "n/a"
           },
+          "learned_interest": null,
+          "do_not_contact": false,
+          "touches": 0,
           "activity_score": 33,
           "best_channel": "linkedin",
           "triggers": []
@@ -1074,6 +1181,9 @@
             "newsletter_blog": "unknown",
             "github": "n/a"
           },
+          "learned_interest": null,
+          "do_not_contact": false,
+          "touches": 0,
           "activity_score": 20,
           "best_channel": "linkedin",
           "triggers": []
@@ -1092,6 +1202,9 @@
             "newsletter_blog": "unknown",
             "github": "n/a"
           },
+          "learned_interest": null,
+          "do_not_contact": false,
+          "touches": 0,
           "activity_score": 0,
           "best_channel": null,
           "triggers": []
@@ -1110,6 +1223,9 @@
             "newsletter_blog": "unknown",
             "github": "low"
           },
+          "learned_interest": null,
+          "do_not_contact": false,
+          "touches": 0,
           "activity_score": 47,
           "best_channel": "linkedin",
           "triggers": [
@@ -1129,7 +1245,252 @@
           "date": "2026-12-16"
         }
       ],
-      "interactions": []
+      "interactions": [],
+      "tasks": [
+        {
+          "account": "Mars Australia (Mars, Incorporated)",
+          "slug": "mars-australia",
+          "role": "CIO / CTO",
+          "urgency": 55,
+          "task": "Draft a trigger email to the CIO / CTO",
+          "why": "Fresh signal 2026-12-16: Mars ANZ appoints a Petcare marketing operations & transformation director (starts Jan 2027) to build content, shopper and digital capability",
+          "priority": 46.1
+        }
+      ]
     }
-  ]
+  ],
+  "tasks": [
+    {
+      "account": "Commonwealth Bank of Australia",
+      "slug": "commonwealth-bank-of-australia",
+      "role": "CEO",
+      "urgency": 55,
+      "task": "Draft a trigger email to the CEO",
+      "why": "Fresh signal 2026-12-09: Executive reshuffle: Pablo Roa named CFO and Alan Docherty to lead Institutional Banking & Markets, both from 1 Mar 2027",
+      "priority": 51.4
+    },
+    {
+      "account": "AIG Australia Limited",
+      "slug": "aig-australia",
+      "role": "CEO",
+      "urgency": 55,
+      "task": "Draft a trigger email to the CEO",
+      "why": "Fresh signal 2026-12-02: Rob Hands appointed CEO of AIG Australia (fourth Australian CEO in two years)",
+      "priority": 50.7
+    },
+    {
+      "account": "AIG Australia Limited",
+      "slug": "aig-australia",
+      "role": "CFO",
+      "urgency": 55,
+      "task": "Draft a trigger email to the CFO",
+      "why": "Fresh signal 2026-11-05: Parent Q3 2026 net income up 63% year on year to US$844m",
+      "priority": 50.7
+    },
+    {
+      "account": "AIG Australia Limited",
+      "slug": "aig-australia",
+      "role": "Chief Risk Officer",
+      "urgency": 55,
+      "task": "Draft a trigger email to the Chief Risk Officer",
+      "why": "Fresh signal 2026-11-26: ASIC starts civil penalty proceedings over alleged complaints-handling failures",
+      "priority": 50.7
+    },
+    {
+      "account": "Mars Australia (Mars, Incorporated)",
+      "slug": "mars-australia",
+      "role": "CIO / CTO",
+      "urgency": 55,
+      "task": "Draft a trigger email to the CIO / CTO",
+      "why": "Fresh signal 2026-12-16: Mars ANZ appoints a Petcare marketing operations & transformation director (starts Jan 2027) to build content, shopper and digital capability",
+      "priority": 46.1
+    }
+  ],
+  "learned_weights": {},
+  "territory": [
+    {
+      "company": "AIG Australia",
+      "website": "aig.com.au",
+      "vertical": "Financial services & insurance",
+      "country": "AU",
+      "list": "territory.csv",
+      "status": "Profiled",
+      "slug": "aig-australia"
+    },
+    {
+      "company": "Commonwealth Bank of Australia",
+      "website": "commbank.com.au",
+      "vertical": "Financial services & insurance",
+      "country": "AU",
+      "list": "territory.csv",
+      "status": "Profiled",
+      "slug": "commonwealth-bank-of-australia"
+    },
+    {
+      "company": "Mars Australia",
+      "website": "mars.com.au",
+      "vertical": "Retail & consumer goods",
+      "country": "AU",
+      "list": "territory.csv",
+      "status": "Profiled",
+      "slug": "mars-australia"
+    },
+    {
+      "company": "CSL Limited",
+      "website": "csl.com",
+      "vertical": "Life sciences",
+      "country": "AU",
+      "list": "territory.csv",
+      "status": "Profiled",
+      "slug": "csl-limited"
+    },
+    {
+      "company": "Woolworths Group",
+      "website": "woolworthsgroup.com.au",
+      "vertical": "Retail",
+      "country": "AU",
+      "list": "territory.csv",
+      "status": "Profiled",
+      "slug": "woolworths-group"
+    },
+    {
+      "company": "Suncorp Group",
+      "website": "suncorpgroup.com.au",
+      "vertical": "Financial services & insurance",
+      "country": "AU",
+      "list": "anz-enterprise-watchlist.csv",
+      "status": "Queued for research",
+      "slug": null
+    },
+    {
+      "company": "Insurance Australia Group",
+      "website": "iag.com.au",
+      "vertical": "Financial services & insurance",
+      "country": "AU",
+      "list": "anz-enterprise-watchlist.csv",
+      "status": "Queued for research",
+      "slug": null
+    },
+    {
+      "company": "QBE Insurance Group",
+      "website": "qbe.com",
+      "vertical": "Financial services & insurance",
+      "country": "AU",
+      "list": "anz-enterprise-watchlist.csv",
+      "status": "Queued for research",
+      "slug": null
+    },
+    {
+      "company": "Medibank Private",
+      "website": "medibank.com.au",
+      "vertical": "Financial services & insurance",
+      "country": "AU",
+      "list": "anz-enterprise-watchlist.csv",
+      "status": "Queued for research",
+      "slug": null
+    },
+    {
+      "company": "Westpac Banking Corporation",
+      "website": "westpac.com.au",
+      "vertical": "Financial services & insurance",
+      "country": "AU",
+      "list": "anz-enterprise-watchlist.csv",
+      "status": "Queued for research",
+      "slug": null
+    },
+    {
+      "company": "National Australia Bank",
+      "website": "nab.com.au",
+      "vertical": "Financial services & insurance",
+      "country": "AU",
+      "list": "anz-enterprise-watchlist.csv",
+      "status": "Queued for research",
+      "slug": null
+    },
+    {
+      "company": "ANZ Group",
+      "website": "anz.com.au",
+      "vertical": "Financial services & insurance",
+      "country": "AU",
+      "list": "anz-enterprise-watchlist.csv",
+      "status": "Queued for research",
+      "slug": null
+    },
+    {
+      "company": "Macquarie Group",
+      "website": "macquarie.com",
+      "vertical": "Financial services & insurance",
+      "country": "AU",
+      "list": "anz-enterprise-watchlist.csv",
+      "status": "Queued for research",
+      "slug": null
+    },
+    {
+      "company": "Telstra Group",
+      "website": "telstra.com.au",
+      "vertical": "Telecommunications",
+      "country": "AU",
+      "list": "anz-enterprise-watchlist.csv",
+      "status": "Queued for research",
+      "slug": null
+    },
+    {
+      "company": "Wesfarmers",
+      "website": "wesfarmers.com.au",
+      "vertical": "Retail",
+      "country": "AU",
+      "list": "anz-enterprise-watchlist.csv",
+      "status": "Queued for research",
+      "slug": null
+    },
+    {
+      "company": "Coles Group",
+      "website": "colesgroup.com.au",
+      "vertical": "Retail",
+      "country": "AU",
+      "list": "anz-enterprise-watchlist.csv",
+      "status": "Queued for research",
+      "slug": null
+    },
+    {
+      "company": "Ramsay Health Care",
+      "website": "ramsayhealth.com",
+      "vertical": "Life sciences & healthcare",
+      "country": "AU",
+      "list": "anz-enterprise-watchlist.csv",
+      "status": "Queued for research",
+      "slug": null
+    },
+    {
+      "company": "Sonic Healthcare",
+      "website": "sonichealthcare.com",
+      "vertical": "Life sciences & healthcare",
+      "country": "AU",
+      "list": "anz-enterprise-watchlist.csv",
+      "status": "Queued for research",
+      "slug": null
+    },
+    {
+      "company": "Cochlear",
+      "website": "cochlear.com",
+      "vertical": "Life sciences & healthcare",
+      "country": "AU",
+      "list": "anz-enterprise-watchlist.csv",
+      "status": "Queued for research",
+      "slug": null
+    },
+    {
+      "company": "Fonterra",
+      "website": "fonterra.com",
+      "vertical": "Retail & consumer goods",
+      "country": "NZ",
+      "list": "anz-enterprise-watchlist.csv",
+      "status": "Queued for research",
+      "slug": null
+    }
+  ],
+  "interactions": {
+    "mode": "public",
+    "rows": 0
+  }
 }
