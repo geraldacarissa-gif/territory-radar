@@ -2,7 +2,14 @@
 
 **When to start the conversation, not just who to call.**
 
-A working beta of a territory-planning tool for enterprise sales teams, using
+A working territory-management tool for Account Executives, SDRs and SDR managers: monitor a territory, spot
+the accounts most likely to buy and when, keep every open opportunity moving, and share what's working with the
+team. It is built as a portfolio project to show three things together: **using AI well** (layered context,
+automated research with sources, a learning loop), **sales craft** (timing, Challenger-style triggers,
+per-executive value, account plans) and **territory and team leadership** (pipeline ownership, task routing
+between SDR and AE, a weekly enablement brief and coaching notes).
+
+It is a working beta, using
 OpenAI as an example: the demo territory shows how an account team could sell
 OpenAI into ANZ Large Enterprise (financial services, life sciences, retail).
 The product, verticals and accounts can be swapped for any seller (a Claude example is included). It profiles each
@@ -38,25 +45,43 @@ first date each account reaches **Engage now**.
 
 See **[What the phases mean](#what-the-phases-mean)** below.
 
-## Two dashboards: public and private
+## One dashboard: public research and internal inputs, clearly labelled
 
-The radar builds two versions of the same dashboard, on purpose:
+Everything sits on one page, and every card, task and number says where it came from:
 
-| | Public dashboard | Private dashboard |
+| | <span>Public research</span> (blue tag) | <span>Internal input</span> (purple tag) |
 |---|---|---|
-| **Where** | `docs/index.html` (what GitHub Pages publishes) | `private/index.html` (only on your computer) |
-| **Built from** | Public research only: company profiles, news signals, named executives, product fit, timing scores | Everything in the public one, **plus** your interaction log and email-connector outcomes |
-| **Shows** | Phases, entry points and tasks driven by public signals | Phases and tasks re-ranked by what actually happened: replies, meetings, silence, "not now", learned stakeholder interest and signal weights |
-| **Who sees it** | Anyone with the link (when the repository is public) | Only you; the `private/` folder is git-ignored and never committed |
+| **What** | Company facts, news and earnings signals, named executives, the seller's public catalog | CRM records (stage, amount, owners, next step), email outcomes, call and meeting notes |
+| **Proof** | Every fact links its source, with the source's publication date and the date it was checked | Comes from your own systems; nothing here is guessed |
+| **Drives** | Timing dials, phases, entry points, trigger emails, product and stakeholder fit | Priority adjustments (replies raise it, silence and objections lower it), task owners, pipeline view, SDR coaching |
+| **On the dashboard** | Shown as the first timing number, e.g. `53 → 68` | Shown as the change, e.g. `+15`, and in the Pipeline, Internal inputs and Enablement cards |
 
-**Why the split:** the repository is designed to be shareable as a portfolio, but your outreach activity is customer
-information (who you contacted, who replied, who said "not now"). Keeping it in a separate, git-ignored dashboard
-means you can publish the tool without ever publishing your pipeline. The engine enforces it: a run that reads
-`private/interactions.csv` writes only to `private/` and never touches `docs/`, and the daily GitHub job builds the
-public page with `--no-interactions`.
+**Sample internal data on the published page.** The companies, signals and executives are real and sourced.
+The internal inputs on the published page are **fictional sample data** (`samples/internal/`), so a reviewer can
+see the full workflow: a CRM pipeline, logged replies and objections, SDR/AE owners and coaching. Sample rows use
+roles, never names, every note starts with `[SAMPLE]`, dates are relative so the demo never goes stale, and sample
+interactions are never applied to a named person's relevance.
 
-**How to open each:** the public one is your GitHub Pages link (or `docs/index.html`). For the private one, download
-the repository, add your log to `private/interactions.csv`, run `python engine/radar.py`, and open `private/index.html`.
+**Your real internal data stays private.** Put your CRM export in `private/crm.csv` and your interaction log in
+`private/interactions.csv` (or let the email connector fill it with outcomes only). `private/` is git-ignored. When
+those files exist, `python engine/radar.py` builds the same dashboard with your data and writes it to
+`private/index.html` only, never to `docs/`, so the published page can never contain your pipeline.
+
+| Run | Internal inputs used | Dashboard written to |
+|---|---|---|
+| Daily GitHub job (`--internal sample`) | Fictional sample | `docs/index.html` (published) |
+| `python engine/radar.py` on your computer with files in `private/` | Your real CRM, email outcomes and notes | `private/index.html` (never committed) |
+| `python engine/radar.py --internal none` | None | `docs/index.html` |
+
+## Built for the whole team: AE, SDR and SDR manager
+
+| Who | What they use |
+|---|---|
+| **Account Executive** | Territory overview and phases, pipeline with next steps, meeting prep and pilot tasks routed to them, account plans with best-fit products and executive talking points |
+| **SDR** | A ranked daily task list with their name on it: trigger emails when a fresh signal lands, follow-ups on an untried channel, "switch stakeholder" after three unanswered touches |
+| **SDR manager / enablement** | Team enablement card: a weekly brief per account (why now, who, what to lead with, proof to bring, all sourced), coaching notes learned from outcomes, reply rates by executive and channel, the objection log, and a one-click Markdown copy of the brief (also saved as `docs/sdr-brief.md`) |
+
+![Team enablement card](docs/screenshot-enablement.png)
 
 ## Architecture: four context layers
 
@@ -70,10 +95,10 @@ flowchart LR
   C --> D[Engine<br/>engine/radar.py]
   E[Layer 3: Connectors<br/>web search, email, Slack, CRM] --> B
   F[Layer 4: Skills<br/>skills/00–09] --> B & C
-  H[Interaction log<br/>private/interactions.csv] --> L[Learning loop<br/>engine/learning.py] --> D
+  H[Internal inputs<br/>private/ CRM + interactions<br/>or samples/internal/] --> L[Learning loop<br/>engine/learning.py] --> D
   E --> H
-  D --> G[Public dashboard<br/>docs/index.html]
-  D --> P[Private dashboard<br/>private/index.html]
+  D --> G[Dashboard with sample internal data<br/>docs/index.html, published]
+  D --> P[Same dashboard with your real data<br/>private/index.html, never committed]
 ```
 
 | Folder | What's in it |
@@ -231,9 +256,9 @@ The engine also learns across the territory:
   types that came before silence count for less (between 0.6× and 1.5×, moving slowly so one reply can't swing it).
 - **Today's suggested tasks** ranks everything across accounts: `0.5 × task urgency + 0.3 × timing + 0.2 × buy likelihood`.
 
-**Privacy by design.** Interactions are customer information, so the log lives in `private/interactions.csv`, which is
-git-ignored. When `python engine/radar.py` finds a log, it writes a **private** dashboard to `private/index.html` and
-leaves the public page in `docs/` untouched. The public page explains the loop but never shows interactions.
+**Privacy by design.** Interactions are customer information, so the real log lives in `private/interactions.csv`, which is
+git-ignored. When `python engine/radar.py` finds it (or `private/crm.csv`), it writes the dashboard to `private/index.html`
+and leaves `docs/` untouched. The published page runs the same loop on fictional sample data from `samples/internal/`.
 
 **Logging a touch:** add a row to `private/interactions.csv` (copy `interactions/TEMPLATE.csv`), or in Claude Code /
 Codex say `log csl-limited CFO positive_reply`, or let the email connector do it.
@@ -270,7 +295,7 @@ Sales Navigator exports, and Slack to post the morning task list to the team.
 | Add `OPENAI_API_KEY` secret | **Settings → Secrets and variables → Actions** | Research for queued companies and the daily news scan |
 | Optional: add a `SELLER` variable (e.g. `anthropic`) | **Settings → Secrets and variables → Actions → Variables** | Sell a different product without editing files |
 | Run **Actions → Territory radar → Run workflow** | **Actions** tab | First research run; queued organisations become profiled |
-| Download the repository and run `python engine/radar.py` | Your computer (Python 3.10+) | The private dashboard with your interaction log |
+| Add `private/crm.csv` and `private/interactions.csv`, run `python engine/radar.py` | Your computer (Python 3.10+) | The dashboard with your real pipeline and interactions, in `private/index.html` |
 | Connect your email (above) | Claude / Codex connector, or terminal | Interactions logged automatically |
 
 For a real team (not a portfolio), make a **private** copy of this repository so the interaction log can be

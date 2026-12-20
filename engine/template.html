@@ -352,7 +352,7 @@ function select(i, scroll){
         <h3>Timing dials</h3>
         ${["momentum","pain","disruption","timing"].map(k => `<div class="dial"><div class="lbl"><span>${{momentum:"Momentum (growth & budget)",pain:"Pain (urgency)",disruption:"Disruption (too busy)",timing:"Timing index"}[k]}</span><span class="num">${Math.round(a[k])}</span></div><div class="track"><div class="fill" style="width:${a[k]}%"></div></div></div>`).join("")}
         <div style="margin-top:10px">${badge(a.phase)} <span class="muted">${esc(a.budget)}</span></div>
-        ${a.public_view && (a.public_view.phase !== a.phase || a.public_view.timing !== a.timing) ? `<div class="note">Public research alone: <b>${esc(a.public_view.phase)}</b>, timing ${Math.round(a.public_view.timing)}. Internal inputs move it to <b>${esc(a.phase)}</b>, timing ${Math.round(a.timing)} <span class="tag int">internal</span></div>` : ""}
+        ${a.public_view && (a.public_view.phase !== a.phase || Math.round(a.public_view.timing) !== Math.round(a.timing)) ? `<div class="note">Public research alone: <b>${esc(a.public_view.phase)}</b>, timing ${Math.round(a.public_view.timing)}. Internal inputs move it to <b>${esc(a.phase)}</b>, timing ${Math.round(a.timing)} <span class="tag int">internal</span></div>` : ""}
         <div class="action"><b>Next step:</b> ${esc(a.action)}<br><b>Predicted entry point:</b> ${a.entry_point ?? "none within 240 days at current signals"}</div>
       </div>
     </div>

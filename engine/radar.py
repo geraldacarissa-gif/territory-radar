@@ -14,7 +14,7 @@ A run that used real private data writes to private/ only and never touches docs
 
 Usage: python engine/radar.py [--as-of YYYY-MM-DD] [--internal auto|private|sample|none]
 """
-import argparse, csv, json, math, sys
+import argparse, csv, json, math, re, sys
 from datetime import date, timedelta
 from pathlib import Path
 
@@ -147,9 +147,12 @@ def score(acc, day, weights=None, rows=(), sell=None):
             stakeholders.append({"role": role, "title": "Chief Information Security Officer", "name": None, "name_status": "to research",
                                  "source": None, "interest": 0.5, "activity": {}, "persona_only": True})
     fresh = [s for s in acc["signals"] if 0 <= (day - date.fromisoformat(s["date"])).days <= 45]
+    seen = acc.get("checked") or acc.get("imported")  # when this account's facts were last checked or researched
     people = []
     for st in stakeholders:
-        act = st.get("activity", {})
+        # researched activity can read "high; frequent results commentary": keep the level, drop the prose
+        act = {k: str(v).split(";")[0].strip().lower() for k, v in st.get("activity", {}).items()}
+        st = {**st, "activity": act, "checked": st.get("checked") or seen}
         best = max(act, key=lambda k: LEVEL.get(act[k], 0)) if act else None
         if best and LEVEL.get(act[best], 0) == 0:
             best = None
@@ -185,14 +188,18 @@ def score(acc, day, weights=None, rows=(), sell=None):
     play = (sell.get("accounts", {}).get(acc["slug"], {}).get("play")
             or (acc.get("play") if sell["id"] == "openai" else None)  # hand-written plays in accounts.json are for the OpenAI example
             or sellers.default_play(acc, fits, rel, sell))
+    sources = acc.get("sources") or {  # accounts added by the research job: derive from the per-field source links
+        k: {"url": re.search(r"https?://\S+", str(u)).group(0).rstrip(").,"), "published": None, "checked": seen}
+        for k, u in (("abn", acc.get("abn_source")), ("employees", acc.get("employees_source")), ("revenue", acc.get("revenue_source")))
+        if u and re.search(r"https?://\S+", str(u))}
     return {
         **{k: acc.get(k) for k in ("slug", "name", "demo", "vertical", "abn", "abn_source", "employees_anz",
                                     "employees_source", "revenue_aud", "revenue_note", "hq_australia", "hq_region",
-                                    "hq_global", "incumbent_ai", "departments_note", "revenue_source", "assumed", "sources", "play_source")},
+                                    "hq_global", "incumbent_ai", "departments_note", "revenue_source", "assumed", "play_source")}, "sources": sources,
         "play": play, "existing_customer": existing, "relationship": rel, "product_fit": fits[:4],
         "fit": fit, "buy_likelihood": round(max(0, min(100, buy)), 1), "engagement": engagement, **now,
         "entry_point": ep, "action": action, "public_view": public_view,
-        "signals": sorted(({**s_, "upcoming": s_["date"] > day.isoformat()} for s_ in acc["signals"]), key=lambda s: s["date"], reverse=True),
+        "signals": sorted(({**s_, "checked": s_.get("checked") or seen, "upcoming": s_["date"] > day.isoformat()} for s_ in acc["signals"]), key=lambda s: s["date"], reverse=True),
         "departments": depts, "hours_saved_total": sum(d["hours_saved"] for d in depts),
         "stakeholders": people, "draft_queue": queue,
         "interactions": acc.get("interactions", []) + [

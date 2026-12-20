@@ -25,7 +25,9 @@
 
 ## Interactions
 - Logged in `private/interactions.csv` only (git-ignored). Store the outcome, not the content: no subjects, bodies or email addresses.
-- A radar run that reads the log writes its dashboard to `private/`; the public page in `docs/` is built without it.
+- A radar run that reads the real log or `private/crm.csv` writes its dashboard to `private/`; the published page in `docs/` uses only the fictional sample in `samples/internal/`.
+- Sample internal data uses roles, never names, starts every note with `[SAMPLE]`, and is never applied to a named person's relevance.
+- On the dashboard, every item is tagged **public** (sourced research) or **internal** (CRM, email, notes).
 
 ## Learned exceptions
 - AIG Australia: the ANZ entity is small (~341 staff) but the global parent is
