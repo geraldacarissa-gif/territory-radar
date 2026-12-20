@@ -101,15 +101,15 @@
       "vertical": "Retail",
       "abn": "88 000 014 675",
       "abn_source": "https://www.woolworthsgroup.com.au/content/dam/wwg/investors/reports/f26/h26/3029540.pdf",
-      "employees_anz": 200000,
-      "employees_source": "~200,000 team members (iTnews, Apr 2026)",
+      "employees_anz": 209000,
+      "employees_source": "209,000 direct team members (Woolworths Group 2026 Impact Report): https://www.woolworthsgroup.com.au/content/dam/wwg/investors/reports/f26/Woolworths%20Group%202026%20Impact%20Report.pdf",
       "revenue_aud": 71500000000,
       "revenue_note": "FY26 sales; EBIT up 12.7% to A$3.1bn",
       "hq_australia": "1 Woolworths Way, Bella Vista NSW 2153",
       "hq_region": "New Zealand (Woolworths NZ)",
       "hq_global": "Bella Vista NSW (ASX: WOW)",
       "incumbent_ai": "Google Cloud Gemini Enterprise powers the Olive assistant (customers and staff); broad Google relationship",
-      "departments_note": "Departmental headcounts are illustrative splits, not reported figures.",
+      "departments_note": "Woolworths reports 209,000 team members and about 10,000 corporate and support-office staff; the split of those 10,000 by function and the time-share inputs are estimates. Store teams are not modelled.",
       "revenue_source": "https://www.sheppnews.com.au/?p=326469",
       "assumed": [
         "departments"
@@ -126,7 +126,7 @@
           "id": "chatgpt-enterprise",
           "name": "ChatGPT Enterprise",
           "category": "workspace",
-          "score": 73.9,
+          "score": 74.1,
           "primary_use_case": "Company-wide AI assistant for research, writing, analysis and agents, connected to company tools through plugins",
           "benefits": [
             "Hours back across every knowledge-work function",
@@ -138,14 +138,14 @@
             "timely: earnings up (2026-08-26)",
             "a competing AI vendor is already in the account: position as complementary"
           ],
-          "hours_in_scope": 1723800,
+          "hours_in_scope": 1188300,
           "source": "https://openai.com/business/why-openai/enterprises/"
         },
         {
           "id": "codex",
           "name": "Codex",
           "category": "coding",
-          "score": 50.7,
+          "score": 50.6,
           "primary_use_case": "Agentic software engineering: build features, fix bugs, modernise legacy code; job plug-ins extend it to analytics and other work",
           "benefits": [
             "Engineering throughput without adding headcount",
@@ -155,7 +155,7 @@
             "serves Technology (WooliesX)",
             "timely: ai strategy (2026-08-26)"
           ],
-          "hours_in_scope": 544000,
+          "hours_in_scope": 367200,
           "source": "https://openai.com/index/next-phase-of-enterprise-ai"
         },
         {
@@ -250,12 +250,15 @@
       "departments": [
         {
           "name": "Support office (corporate functions)",
-          "headcount": 8000,
+          "headcount": 4500,
           "use_case": "Drafting, analysis, policy Q&A",
           "task_share": 0.3,
           "automatable": 0.3,
-          "hours_saved": 1224000,
-          "fte_equiv": 720.0
+          "basis": "estimate",
+          "basis_note": "Split of the ~10,000 corporate and support-office staff reported in June 2026 (ACS Information Age) is an estimate",
+          "basis_source": "https://ia.acs.org.au/article/2026/woolworths-to-move-it-jobs-offshore.html",
+          "hours_saved": 688500,
+          "fte_equiv": 405.0
         },
         {
           "name": "Merchandising & supplier management",
@@ -263,6 +266,9 @@
           "use_case": "Range reviews, supplier negotiation prep",
           "task_share": 0.3,
           "automatable": 0.35,
+          "basis": "estimate",
+          "basis_note": "Split of the ~10,000 corporate and support-office staff reported in June 2026 (ACS Information Age) is an estimate",
+          "basis_source": "https://ia.acs.org.au/article/2026/woolworths-to-move-it-jobs-offshore.html",
           "hours_saved": 357000,
           "fte_equiv": 210.0
         },
@@ -272,20 +278,26 @@
           "use_case": "Award interpretation queries, remediation case handling",
           "task_share": 0.35,
           "automatable": 0.3,
+          "basis": "estimate",
+          "basis_note": "Split of the ~10,000 corporate and support-office staff reported in June 2026 (ACS Information Age) is an estimate",
+          "basis_source": "https://ia.acs.org.au/article/2026/woolworths-to-move-it-jobs-offshore.html",
           "hours_saved": 142800,
           "fte_equiv": 84.0
         },
         {
           "name": "Technology (WooliesX)",
-          "headcount": 4000,
+          "headcount": 2700,
           "use_case": "Codex for engineering productivity",
           "task_share": 0.4,
           "automatable": 0.2,
-          "hours_saved": 544000,
-          "fte_equiv": 320.0
+          "basis": "estimate",
+          "basis_note": "Split of the ~10,000 corporate and support-office staff reported in June 2026 (ACS Information Age) is an estimate",
+          "basis_source": "https://ia.acs.org.au/article/2026/woolworths-to-move-it-jobs-offshore.html",
+          "hours_saved": 367200,
+          "fte_equiv": 216.0
         }
       ],
-      "hours_saved_total": 2267800,
+      "hours_saved_total": 1555500,
       "stakeholders": [
         {
           "role": "CEO",
@@ -553,14 +565,14 @@
       "abn": "99 051 588 348",
       "abn_source": "https://abr.business.gov.au/ABN/View/99051588348",
       "employees_anz": 29000,
-      "employees_source": "29,000+ employees globally (CSL Annual Report 2025); majority in North America; ANZ split not published",
+      "employees_source": "Almost 29,000 employees globally (CSL Annual Report 2026): https://investors.csl.com/annualreport/2026/4/ ; ANZ split not published",
       "revenue_aud": null,
       "revenue_note": "FY26 revenue US$15.797bn (up 2%); statutory net loss US$2.579bn; underlying NPATA US$3.098bn",
       "hq_australia": "655 Elizabeth Street, Melbourne VIC 3000 (global head office)",
       "hq_region": "Major operations in North America (most employees) and Europe; CSL Behring, CSL Seqirus, CSL Vifor",
       "hq_global": "Melbourne VIC (ASX: CSL)",
       "incumbent_ai": null,
-      "departments_note": "Departmental headcounts are illustrative splits, not reported figures.",
+      "departments_note": "Total employees (~29,000) are reported in CSL's 2026 Annual Report; the split by function and the time-share inputs are estimates.",
       "revenue_source": "https://announcements.asx.com.au/asxpdf/20260818/pdf/072vppn8s55bwq.pdf",
       "assumed": [
         "departments",
@@ -700,6 +712,8 @@
           "use_case": "Donor scheduling, engagement messaging, centre FAQs",
           "task_share": 0.15,
           "automatable": 0.35,
+          "basis": "estimate",
+          "basis_note": "Estimate within CSL's reported ~29,000 employees; CSL doesn't publish headcount by function",
           "hours_saved": 714000,
           "fte_equiv": 420.0
         },
@@ -709,6 +723,8 @@
           "use_case": "Regulatory submission drafting, literature review",
           "task_share": 0.35,
           "automatable": 0.3,
+          "basis": "estimate",
+          "basis_note": "Estimate within CSL's reported ~29,000 employees; CSL doesn't publish headcount by function",
           "hours_saved": 267750,
           "fte_equiv": 157.5
         },
@@ -718,6 +734,8 @@
           "use_case": "Case intake, deviation reports",
           "task_share": 0.3,
           "automatable": 0.3,
+          "basis": "estimate",
+          "basis_note": "Estimate within CSL's reported ~29,000 employees; CSL doesn't publish headcount by function",
           "hours_saved": 183600,
           "fte_equiv": 108.0
         },
@@ -727,6 +745,8 @@
           "use_case": "Research assistants, Codex for scientific code",
           "task_share": 0.25,
           "automatable": 0.2,
+          "basis": "estimate",
+          "basis_note": "Estimate within CSL's reported ~29,000 employees; CSL doesn't publish headcount by function",
           "hours_saved": 153000,
           "fte_equiv": 90.0
         },
@@ -736,6 +756,8 @@
           "use_case": "Field-force call prep, market access dossiers",
           "task_share": 0.2,
           "automatable": 0.3,
+          "basis": "estimate",
+          "basis_note": "Estimate within CSL's reported ~29,000 employees; CSL doesn't publish headcount by function",
           "hours_saved": 255000,
           "fte_equiv": 150.0
         }
@@ -937,18 +959,17 @@
       "vertical": "Financial services & insurance",
       "abn": "48 123 123 124",
       "abn_source": "https://www.commbank.com.au/content/dam/commbank-assets/investors/2026/CBA-2026-Full-Year-Results-ASX-Announcement.pdf",
-      "employees_anz": null,
-      "employees_source": "Not found in the sources checked. Assumption: ~50,000 group-wide; verify in the 2026 Annual Report",
+      "employees_anz": 55308,
+      "employees_source": "55,308 headcount (51,714 FTE), CBA Annual Review 2026, pp. 22\u201323: https://www.commbank.com.au/content/dam/commbank-assets/investors/2026/Annual-Review-2026.pdf",
       "revenue_aud": 30153000000,
       "revenue_note": "FY26 revenue from ordinary activities (total net operating income); cash NPAT A$11.0bn, up 7%",
       "hq_australia": "Commonwealth Bank Place South, 11 Harbour Street, Sydney NSW 2000",
       "hq_region": "New Zealand via ASB Bank (wholly owned); San Francisco Technology Hub (opened May 2026)",
       "hq_global": "Sydney NSW (ASX: CBA)",
       "incumbent_ai": "Already OpenAI's strategic banking partner in Australia; also partners with Anthropic and AWS (AI Factory)",
-      "departments_note": "Departmental headcounts are illustrative splits, not reported figures.",
+      "departments_note": "Total headcount (55,308) and customer-facing staff (16,000+) are reported in CBA's Annual Review 2026; other department sizes and all time-share inputs are estimates.",
       "revenue_source": "https://investorpa.com/announcement-pdf/20260812/326684.pdf",
       "assumed": [
-        "employees",
         "departments"
       ],
       "play": "Expansion, not cold outbound: coordinate with the OpenAI Account Director. Angles: the new CFO's first 100 days (from 1 Mar 2027), institutional banking under new leadership, and SMB reach via the 1-million-small-business AI initiative.",
@@ -963,24 +984,24 @@
           "id": "frontier",
           "name": "OpenAI Frontier",
           "category": "agents",
-          "score": 78.2,
+          "score": 84.4,
           "primary_use_case": "Enterprise platform to build, deploy and govern agents across company systems, with forward-deployed engineers (early access)",
           "benefits": [
             "Agents in production on systems of record, not just pilots",
             "OpenAI engineers embedded to reach outcomes"
           ],
           "why": [
-            "serves Contact centres & servicing, Financial crime & scams, Finance & risk",
+            "serves Customer-facing teams (branches, contact centres, servicing), Financial crime & scams, Finance & risk",
             "timely: new exec (2026-12-09)"
           ],
-          "hours_in_scope": 1746750,
+          "hours_in_scope": 3276750,
           "source": "https://www.techtarget.com/searchitoperations/news/366638800/OpenAI-Frontier-AI-agent-platform-targets-enterprises"
         },
         {
           "id": "chatgpt-enterprise",
           "name": "ChatGPT Enterprise",
           "category": "workspace",
-          "score": 73.9,
+          "score": 81.5,
           "primary_use_case": "Company-wide AI assistant for research, writing, analysis and agents, connected to company tools through plugins",
           "benefits": [
             "Hours back across every knowledge-work function",
@@ -988,17 +1009,34 @@
             "One governed tool instead of shadow AI"
           ],
           "why": [
-            "serves Contact centres & servicing, Finance & risk",
+            "serves Customer-facing teams (branches, contact centres, servicing), Finance & risk",
             "timely: new exec (2026-12-09)"
           ],
-          "hours_in_scope": 1300500,
+          "hours_in_scope": 2830500,
+          "source": "https://openai.com/business/why-openai/enterprises/"
+        },
+        {
+          "id": "api-platform",
+          "name": "OpenAI API Platform",
+          "category": "platform",
+          "score": 68.4,
+          "primary_use_case": "Models and agent tooling to build customer-facing and internal applications",
+          "benefits": [
+            "Automate high-volume, document-heavy processes",
+            "Australian data residency for regulated workloads"
+          ],
+          "why": [
+            "serves Customer-facing teams (branches, contact centres, servicing), Financial crime & scams",
+            "timely: ai strategy (2026-08-12)"
+          ],
+          "hours_in_scope": 2894250,
           "source": "https://openai.com/business/why-openai/enterprises/"
         },
         {
           "id": "codex",
           "name": "Codex",
           "category": "coding",
-          "score": 63.8,
+          "score": 59.6,
           "primary_use_case": "Agentic software engineering: build features, fix bugs, modernise legacy code; job plug-ins extend it to analytics and other work",
           "benefits": [
             "Engineering throughput without adding headcount",
@@ -1010,23 +1048,6 @@
           ],
           "hours_in_scope": 1360000,
           "source": "https://openai.com/index/next-phase-of-enterprise-ai"
-        },
-        {
-          "id": "api-platform",
-          "name": "OpenAI API Platform",
-          "category": "platform",
-          "score": 61.1,
-          "primary_use_case": "Models and agent tooling to build customer-facing and internal applications",
-          "benefits": [
-            "Automate high-volume, document-heavy processes",
-            "Australian data residency for regulated workloads"
-          ],
-          "why": [
-            "serves Contact centres & servicing, Financial crime & scams",
-            "timely: ai strategy (2026-08-12)"
-          ],
-          "hours_in_scope": 1364250,
-          "source": "https://openai.com/business/why-openai/enterprises/"
         }
       ],
       "fit": 95,
@@ -1087,13 +1108,16 @@
       ],
       "departments": [
         {
-          "name": "Contact centres & servicing",
-          "headcount": 6000,
+          "name": "Customer-facing teams (branches, contact centres, servicing)",
+          "headcount": 16000,
           "use_case": "Agent assist, after-call summaries, complaint drafting",
           "task_share": 0.3,
           "automatable": 0.3,
-          "hours_saved": 918000,
-          "fte_equiv": 540.0
+          "basis": "reported",
+          "basis_note": "'More than 16,000 of our people serve our customers directly every day' (CBA Annual Review 2026, p. 8)",
+          "basis_source": "https://www.commbank.com.au/content/dam/commbank-assets/investors/2026/Annual-Review-2026.pdf",
+          "hours_saved": 2448000,
+          "fte_equiv": 1440.0
         },
         {
           "name": "Business & institutional banking",
@@ -1101,6 +1125,8 @@
           "use_case": "Credit memo drafting, client research, deal prep",
           "task_share": 0.25,
           "automatable": 0.3,
+          "basis": "estimate",
+          "basis_note": "Estimate within CBA's reported 55,308 headcount; CBA doesn't publish this split",
           "hours_saved": 637500,
           "fte_equiv": 375.0
         },
@@ -1110,6 +1136,8 @@
           "use_case": "Alert triage and case narratives",
           "task_share": 0.35,
           "automatable": 0.3,
+          "basis": "estimate",
+          "basis_note": "Estimate within CBA's reported 55,308 headcount; CBA doesn't publish this split",
           "hours_saved": 446250,
           "fte_equiv": 262.5
         },
@@ -1119,6 +1147,8 @@
           "use_case": "Codex for legacy and card-platform modernisation",
           "task_share": 0.4,
           "automatable": 0.2,
+          "basis": "estimate",
+          "basis_note": "Estimate within CBA's reported 55,308 headcount; CBA doesn't publish this split",
           "hours_saved": 1360000,
           "fte_equiv": 800.0
         },
@@ -1128,11 +1158,13 @@
           "use_case": "Reporting, regulatory returns, variance commentary",
           "task_share": 0.25,
           "automatable": 0.3,
+          "basis": "estimate",
+          "basis_note": "Estimate within CBA's reported 55,308 headcount; CBA doesn't publish this split",
           "hours_saved": 382500,
           "fte_equiv": 225.0
         }
       ],
-      "hours_saved_total": 3744250,
+      "hours_saved_total": 5274250,
       "stakeholders": [
         {
           "role": "CEO",
@@ -1397,7 +1429,7 @@
       "hq_region": "Asia Pacific, led by Regional President Scott Leney (covers AU, NZ, SG, ID, MY, TH, KR, HK, TW, VN, PH)",
       "hq_global": "American International Group, Inc., New York, USA",
       "incumbent_ai": "Parent scales its AIG Assist underwriting tool with Palantir and Anthropic",
-      "departments_note": "Departmental headcounts are illustrative splits of the 341 total, not reported figures.",
+      "departments_note": "Total staff (341) is reported by IBISWorld; the split by department and the time-share inputs are estimates.",
       "revenue_source": null,
       "assumed": [
         "departments"
@@ -1551,6 +1583,8 @@
           "use_case": "Complaint triage, response drafting and IDR tracking",
           "task_share": 0.35,
           "automatable": 0.4,
+          "basis": "estimate",
+          "basis_note": "Split of the reported 341 staff (IBISWorld, 2024) is an estimate",
           "hours_saved": 16660,
           "fte_equiv": 9.8
         },
@@ -1560,6 +1594,8 @@
           "use_case": "Submission intake and broker email summarisation",
           "task_share": 0.3,
           "automatable": 0.35,
+          "basis": "estimate",
+          "basis_note": "Split of the reported 341 staff (IBISWorld, 2024) is an estimate",
           "hours_saved": 16065,
           "fte_equiv": 9.4
         },
@@ -1569,6 +1605,8 @@
           "use_case": "Broker query answers and quote follow-up",
           "task_share": 0.25,
           "automatable": 0.35,
+          "basis": "estimate",
+          "basis_note": "Split of the reported 341 staff (IBISWorld, 2024) is an estimate",
           "hours_saved": 7438,
           "fte_equiv": 4.4
         },
@@ -1578,6 +1616,8 @@
           "use_case": "Reporting packs, reconciliations, variance commentary",
           "task_share": 0.25,
           "automatable": 0.3,
+          "basis": "estimate",
+          "basis_note": "Split of the reported 341 staff (IBISWorld, 2024) is an estimate",
           "hours_saved": 4462,
           "fte_equiv": 2.6
         },
@@ -1587,6 +1627,8 @@
           "use_case": "Regulatory responses, policy Q&A, breach reporting",
           "task_share": 0.3,
           "automatable": 0.3,
+          "basis": "estimate",
+          "basis_note": "Split of the reported 341 staff (IBISWorld, 2024) is an estimate",
           "hours_saved": 4590,
           "fte_equiv": 2.7
         },
@@ -1596,6 +1638,8 @@
           "use_case": "Codex on legacy integrations and test coverage",
           "task_share": 0.4,
           "automatable": 0.25,
+          "basis": "estimate",
+          "basis_note": "Split of the reported 341 staff (IBISWorld, 2024) is an estimate",
           "hours_saved": 6800,
           "fte_equiv": 4.0
         }
@@ -1913,7 +1957,7 @@
       "hq_region": "Australia & New Zealand business unit (Auckland office)",
       "hq_global": "Mars, Incorporated, McLean, Virginia, USA (family-owned)",
       "incumbent_ai": "Selected Google Gemini Enterprise as main AI platform for the global workforce (Apr 2026); internal 'Mars IQ' platform",
-      "departments_note": "Departmental headcounts are illustrative splits of ~3,000 ANZ associates, not reported figures.",
+      "departments_note": "Total ANZ associates (3,000+) are reported by Mars; the split by function and time-share inputs are estimates. Mars does not publish revenue.",
       "revenue_source": null,
       "assumed": [
         "revenue",
@@ -2048,6 +2092,8 @@
           "use_case": "Retailer pitch packs, promo analysis",
           "task_share": 0.25,
           "automatable": 0.35,
+          "basis": "estimate",
+          "basis_note": "Split of the reported 3,000+ ANZ associates is an estimate",
           "hours_saved": 74375,
           "fte_equiv": 43.8
         },
@@ -2057,6 +2103,8 @@
           "use_case": "Content localisation and claims checking",
           "task_share": 0.3,
           "automatable": 0.4,
+          "basis": "estimate",
+          "basis_note": "Split of the reported 3,000+ ANZ associates is an estimate",
           "hours_saved": 51000,
           "fte_equiv": 30.0
         },
@@ -2066,6 +2114,8 @@
           "use_case": "Demand-plan commentary, supplier comms",
           "task_share": 0.2,
           "automatable": 0.3,
+          "basis": "estimate",
+          "basis_note": "Split of the reported 3,000+ ANZ associates is an estimate",
           "hours_saved": 61200,
           "fte_equiv": 36.0
         },
@@ -2075,6 +2125,8 @@
           "use_case": "Reporting, integration reconciliations",
           "task_share": 0.25,
           "automatable": 0.3,
+          "basis": "estimate",
+          "basis_note": "Split of the reported 3,000+ ANZ associates is an estimate",
           "hours_saved": 38250,
           "fte_equiv": 22.5
         }
