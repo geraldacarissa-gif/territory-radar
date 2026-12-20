@@ -1,0 +1,30 @@
+# Operating rules
+
+## Data and people
+- Company data: public sources only (ABR, ASIC, annual reports, investor
+  releases, regulator releases, reputable trade press). Store URL + date.
+- People: C-suite only. Store public business role, tenure, stated
+  priorities and the professional channels where they publish. Score
+  *public professional activity* by channel (LinkedIn posts, company blog,
+  conference talks/podcasts, a professional newsletter, GitHub for technical
+  leaders). Do **not** track personal social accounts (Reddit, personal X,
+  personal Substack), family, location or private contact details.
+- Names come from official company sources (`confirmed`) or reputable trade press (`verify`).
+  Anything not found is left blank and marked `assumption`. Never use data-broker profiles.
+- Interest probabilities, activity levels and departmental headcounts are estimates and are labelled as such.
+- "Talking style" of a stakeholder is inferred only from things they said
+  publicly in a business setting, and is labelled as an inference.
+
+## Outreach
+- Drafts only; a human approves and sends.
+- Every draft cites the signal that triggered it and the date.
+- No draft goes to an account in **Hold** phase.
+
+## Learned exceptions
+- AIG Australia: the ANZ entity is small (~341 staff) but the global parent is
+  a heavy AI investor with an existing AI vendor. Treat it as a regional /
+  complementary-use-case play, not a greenfield platform deal.
+- Commonwealth Bank is already OpenAI's strategic banking partner: expansion via the Account Director, never cold outbound.
+- Mars, Incorporated is private: no published revenue; platform decisions are global (Google Gemini Enterprise).
+- Woolworths runs Google Gemini for Olive: target internal workflows, not the customer assistant.
+- CSL's new CEO starts 1 Feb 2027; the signal is stored with its future date so the engine times the window.

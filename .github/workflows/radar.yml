@@ -1,0 +1,45 @@
+name: Territory radar
+
+on:
+  push:
+    paths:
+      - "territory/**.csv"      # uploading a new territory list triggers research
+  schedule:
+    - cron: "17 20 * * 0-4"     # 07:17 Sydney (AEDT), Monday–Friday
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    env:
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      OPENAI_MODEL: ${{ vars.OPENAI_MODEL || 'gpt-5.5' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: pip install -r requirements.txt
+      - name: Research new companies in the territory file
+        if: ${{ env.OPENAI_API_KEY != '' }}
+        run: |
+          for f in territory/*.csv; do
+            [ "$(basename "$f")" = "TEMPLATE.csv" ] && continue
+            python engine/import_territory.py --csv "$f"
+          done
+      - name: Scan for new signals
+        if: ${{ github.event_name == 'schedule' && env.OPENAI_API_KEY != '' }}
+        run: python engine/refresh.py --days 7
+      - name: Re-score and rebuild the dashboard
+        run: python engine/radar.py --as-of "$(date -u +%F)"
+      - name: Commit changes
+        run: |
+          git config user.name "territory-radar-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data docs context/index.md accounts
+          git diff --cached --quiet || git commit -m "Territory radar $(date -u +%F)"
+          git push

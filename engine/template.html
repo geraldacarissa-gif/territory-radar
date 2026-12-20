@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Territory Radar · ANZ Large Enterprise</title>
+<style>
+.viz-root{color-scheme:light;--bg:#f6f6f4;--surface-1:#ffffff;--border:#e3e3df;--text-primary:#191919;--text-secondary:#666666;--grid:#ececec;
+ --series-1:#257de0;--good:#0aac23;--serious:#f18a59;--neutral:#9a9a9a;--accent-soft:#eaf2fc}
+@media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])) .viz-root{color-scheme:dark;--bg:#111111;--surface-1:#191919;--border:#2c2c2c;--text-primary:#efefef;--text-secondary:#9c9c9c;--grid:#262626;--series-1:#338ced;--accent-soft:#1d2a3a}}
+:root[data-theme="dark"] .viz-root{color-scheme:dark;--bg:#111111;--surface-1:#191919;--border:#2c2c2c;--text-primary:#efefef;--text-secondary:#9c9c9c;--grid:#262626;--series-1:#338ced;--accent-soft:#1d2a3a}
+*{box-sizing:border-box}
+body{margin:0}
+.viz-root{background:var(--bg);color:var(--text-primary);font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;min-height:100vh;padding:28px 20px 60px}
+.wrap{max-width:1180px;margin:0 auto}
+h1{font-size:26px;margin:0 0 4px;letter-spacing:-.01em}
+h2{font-size:17px;margin:0 0 12px}
+h3{font-size:13px;margin:0 0 8px;color:var(--text-secondary);text-transform:uppercase;letter-spacing:.06em;font-weight:600}
+.sub{color:var(--text-secondary);margin:0 0 22px;max-width:820px}
+.card{background:var(--surface-1);border:1px solid var(--border);border-radius:12px;padding:18px 20px;margin-bottom:16px}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--grid);vertical-align:middle}
+th{font-size:12px;color:var(--text-secondary);font-weight:600}
+tbody tr{cursor:pointer}
+tbody tr:hover,tbody tr.sel{background:var(--accent-soft)}
+.badge{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;padding:2px 9px;border-radius:999px;border:1px solid var(--border);white-space:nowrap}
+.dot{width:8px;height:8px;border-radius:50%}
+.meter{display:flex;align-items:center;gap:8px;min-width:140px}
+.track{flex:1;height:8px;background:var(--grid);border-radius:4px;overflow:hidden}
+.fill{height:100%;background:var(--series-1);border-radius:0 4px 4px 0}
+.num{font-variant-numeric:tabular-nums;min-width:34px;text-align:right}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+@media(max-width:860px){.grid2,.grid3{grid-template-columns:1fr}}
+.kv{display:grid;grid-template-columns:150px 1fr;gap:6px 12px;font-size:13px}
+.kv dt{color:var(--text-secondary)}
+.kv dd{margin:0}
+.dial{margin:8px 0}
+.dial .lbl{display:flex;justify-content:space-between;font-size:13px}
+.action{border-left:3px solid var(--series-1);padding:8px 12px;background:var(--accent-soft);border-radius:0 8px 8px 0;margin-top:10px}
+ul.sig{list-style:none;margin:0;padding:0}
+ul.sig li{display:grid;grid-template-columns:92px 1fr;gap:10px;padding:7px 0;border-bottom:1px solid var(--grid);font-size:13px}
+.type{font-size:11px;color:var(--text-secondary);display:block}
+a{color:var(--series-1)}
+.person{border:1px solid var(--border);border-radius:10px;padding:12px}
+.chips{display:flex;flex-wrap:wrap;gap:4px;margin:8px 0}
+.chip{font-size:11px;border:1px solid var(--border);border-radius:6px;padding:1px 6px;color:var(--text-secondary)}
+.chip.h{color:var(--text-primary);border-color:var(--series-1)}
+.chip.warn{color:var(--text-primary);border-color:var(--serious)}
+.bars .row{display:grid;grid-template-columns:200px 1fr 90px;gap:10px;align-items:center;padding:5px 0;position:relative}
+.bars .bar{height:14px;background:var(--series-1);border-radius:0 4px 4px 0;min-width:2px}
+.bars .row:hover{background:var(--accent-soft)}
+.tip{position:fixed;pointer-events:none;background:var(--surface-1);border:1px solid var(--border);border-radius:8px;padding:8px 10px;font-size:12px;box-shadow:0 4px 16px rgba(0,0,0,.12);display:none;max-width:280px;z-index:9}
+.muted{color:var(--text-secondary);font-size:12px}
+.phases{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.phases p{margin:8px 0 0;font-size:13px}
+@media(max-width:960px){.phases{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.phases{grid-template-columns:1fr}}
+code{font-size:12px;background:var(--grid);padding:1px 5px;border-radius:4px}
+.toolbar{display:flex;justify-content:flex-end;margin-bottom:8px}
+button{font:inherit;font-size:12px;background:var(--surface-1);color:var(--text-primary);border:1px solid var(--border);border-radius:8px;padding:4px 10px;cursor:pointer}
+</style>
+</head>
+<body>
+<div class="viz-root">
+<div class="wrap">
+  <div class="toolbar"><button id="theme">Toggle dark mode</button></div>
+  <h1>Territory Radar</h1>
+  <p class="sub">When to start the conversation, not just who to call. Each ANZ Large Enterprise account is scored on public growth, budget, pain and disruption signals, and the engine predicts its next <b>entry point</b>: the first date it should reach <i>Engage now</i>. <span id="asof"></span></p>
+
+  <div class="card">
+    <h2>Territory overview</h2>
+    <table>
+      <thead><tr><th>Account</th><th>Vertical</th><th>Phase</th><th>Timing index</th><th>Buy likelihood</th><th>Entry point</th><th>Hours saved / yr</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <p class="muted" style="margin:10px 0 0">Select a row for the account profile.</p>
+  </div>
+
+  <div class="card">
+    <h2>What the phases mean</h2>
+    <div class="phases">
+      <div><div data-badge="Engage now"></div><p><b>The window is open.</b> Budget signals are strong, there's a clear problem to solve, and the company has the bandwidth to look at something new.</p><p class="muted"><b>Do:</b> contact the economic sponsor this week with the trigger and a specific ask.<br><b>Rule:</b> Timing ≥ 55 and Disruption &lt; 40.</p></div>
+      <div><div data-badge="Accumulate"></div><p><b>A reason to buy is building, but it's not time to pitch the executive.</b> Growth, budget or pain signals are rising, yet the company is busy (a new leader's first weeks, a regulator case) or budget isn't open yet.</p><p class="muted"><b>Do:</b> invest effort now below the executive: technical champion, warm introductions, business case, so you're ready when the window opens.<br><b>Rule:</b> Momentum or Pain ≥ 45, not yet Engage now.</p></div>
+      <div><div data-badge="Nurture"></div><p><b>No strong reason to buy yet.</b> Signals are weak on every dial, so heavy outreach would be early.</p><p class="muted"><b>Do:</b> stay visible with light-touch content and let the radar watch for change. If an entry point is shown (e.g. a new CEO starting), prepare ahead of that date.<br><b>Rule:</b> Momentum and Pain both &lt; 45.</p></div>
+      <div><div data-badge="Hold"></div><p><b>Too busy right now.</b> A disruption (outage, integration, layoffs) outweighs everything else.</p><p class="muted"><b>Do:</b> pause outbound; monitor only. No drafts are generated.<br><b>Rule:</b> Disruption ≥ 65, or Disruption above Momentum and above 40.</p></div>
+    </div>
+    <p class="muted" style="margin:12px 0 0"><b>Accumulate vs Nurture in one line:</b> Accumulate means "the move is coming, build your position now"; Nurture means "nothing is moving yet, keep it light". Like a trader: you accumulate a position before the price moves, and you just keep watching a stock that's going nowhere.</p>
+  </div>
+
+  <div class="card">
+    <h2>Bring your own territory</h2>
+    <p style="margin:0">Upload a CSV with a <code>company</code> column (optional: <code>website</code>, <code>vertical</code>, <code>country</code>) to the <code>territory/</code> folder of this project on GitHub. The research job profiles each new company (ABN, revenue, employees, head offices, signals, named C-suite with sources), scores it and republishes this page. <span class="muted">Template: territory/TEMPLATE.csv · details in the README.</span></p>
+  </div>
+
+  <div id="detail"></div>
+  <p class="muted">Built as a portfolio beta. All five accounts use public sources linked on each signal; departmental splits and time-saved inputs are stated assumptions. Personas use public, professional information only. <b>confirmed</b> = named in an official company source; <b>verify</b> = named in trade press, may have changed; <b>assumption</b> = not found. Interest and activity levels are estimates.</p>
+</div>
+<div class="tip" id="tip"></div>
+</div>
+<script>
+const DATA = /*__DATA__*/null;
+const PH = {"Engage now":"var(--good)","Accumulate":"var(--series-1)","Hold":"var(--serious)","Nurture":"var(--neutral)"};
+const ICON = {"Engage now":"▲","Accumulate":"◆","Hold":"■","Nurture":"●"};
+const fmt = n => n==null ? "—" : Number(n).toLocaleString("en-AU");
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const badge = p => `<span class="badge"><span class="dot" style="background:${PH[p]}"></span>${ICON[p]} ${p}</span>`;
+const meter = v => `<div class="meter"><div class="track"><div class="fill" style="width:${v}%"></div></div><span class="num">${Math.round(v)}</span></div>`;
+const tip = document.getElementById("tip");
+function showTip(e, html){tip.innerHTML = html; tip.style.display = "block"; tip.style.left = (e.clientX + 14) + "px"; tip.style.top = (e.clientY + 14) + "px";}
+function hideTip(){tip.style.display = "none";}
+
+document.querySelectorAll("[data-badge]").forEach(el => el.innerHTML = badge(el.dataset.badge));
+document.getElementById("asof").textContent = "Data as of " + DATA.as_of + ".";
+const rows = document.getElementById("rows");
+DATA.accounts.forEach((a, i) => {
+  const tr = document.createElement("tr");
+  tr.innerHTML = `<td><b>${esc(a.name)}</b>${a.existing_openai_customer ? '<br><span class="muted">existing customer</span>' : ""}</td><td>${esc(a.vertical)}</td><td>${badge(a.phase)}</td><td>${meter(a.timing)}</td><td>${meter(a.buy_likelihood)}</td><td>${a.entry_point ?? "No window in 240 days"}</td><td class="num">${fmt(a.hours_saved_total)}</td>`;
+  tr.onclick = () => select(i);
+  rows.appendChild(tr);
+});
+
+function select(i){
+  [...rows.children].forEach((r, j) => r.classList.toggle("sel", i === j));
+  const a = DATA.accounts[i];
+  const maxH = Math.max(...a.departments.map(d => d.hours_saved));
+  const src = (label, url) => url && url.startsWith("http") ? `${esc(label)} <a href="${esc(url)}" target="_blank" rel="noopener">source</a>` : esc(label ?? "—");
+  document.getElementById("detail").innerHTML = `
+  <div class="card">
+    <h2>${esc(a.name)} ${a.demo ? '<span class="chip">fictional demo</span>' : ''} ${a.existing_openai_customer ? '<span class="chip h">Existing OpenAI customer · expansion</span>' : ''}</h2>
+    ${a.play ? `<p style="margin:-4px 0 14px"><b>Play:</b> ${esc(a.play)}</p>` : ""}
+    <div class="grid2">
+      <div>
+        <h3>Company profile</h3>
+        <dl class="kv">
+          <dt>ABN</dt><dd>${src(a.abn, a.abn_source)}</dd>
+          <dt>Employees</dt><dd>${a.employees_anz ? fmt(a.employees_anz) : '<span class="chip warn">assumption</span>'} <span class="muted">${esc(a.employees_source || "")}</span></dd>
+          <dt>Revenue</dt><dd>${a.revenue_aud ? "A$" + fmt(Math.round(a.revenue_aud / 1e6)) + "m " : ""}<span class="muted">${esc(a.revenue_note || "")}</span> ${a.revenue_source ? `<a href="${esc(a.revenue_source)}" target="_blank" rel="noopener">source</a>` : ""} ${(a.assumed || []).includes("revenue") ? '<span class="chip warn">assumption</span>' : ""}</dd>
+          <dt>Head office (AU)</dt><dd>${esc(a.hq_australia)}</dd>
+          <dt>Regional</dt><dd>${esc(a.hq_region)}</dd>
+          <dt>Global</dt><dd>${esc(a.hq_global)}</dd>
+          <dt>Incumbent AI</dt><dd>${esc(a.incumbent_ai || "None found")}</dd>
+          <dt>Fit score</dt><dd>${a.fit} / 100</dd>
+        </dl>
+      </div>
+      <div>
+        <h3>Timing dials</h3>
+        ${["momentum","pain","disruption","timing"].map(k => `<div class="dial"><div class="lbl"><span>${{momentum:"Momentum (growth & budget)",pain:"Pain (urgency)",disruption:"Disruption (too busy)",timing:"Timing index"}[k]}</span><span class="num">${Math.round(a[k])}</span></div><div class="track"><div class="fill" style="width:${a[k]}%"></div></div></div>`).join("")}
+        <div style="margin-top:10px">${badge(a.phase)} <span class="muted">${esc(a.budget)}</span></div>
+        <div class="action"><b>Next step:</b> ${esc(a.action)}<br><b>Predicted entry point:</b> ${a.entry_point ?? "none within 240 days at current signals"}</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <h2>Signals</h2>
+      <ul class="sig">${a.signals.map(s => `<li><span>${s.date}</span><span><span class="type">${s.type.replace(/_/g, " ")}${s.upcoming ? " · upcoming" : ""}</span>${esc(s.headline)} ${s.source.startsWith("http") ? `<a href="${esc(s.source)}" target="_blank" rel="noopener">source</a>` : ""}</span></li>`).join("")}</ul>
+    </div>
+    <div class="card">
+      <h2>Draft queue <span class="muted">(fresh signals routed to the right executive)</span></h2>
+      ${a.draft_queue.length ? `<ul class="sig">${a.draft_queue.map(q => `<li><span>${esc(q.role)}</span><span>${esc(q.signal)} <span class="muted">· ${q.date}</span></span></li>`).join("")}</ul>` : `<p class="muted">${a.phase === "Hold" ? "Account is in Hold, so no drafts are queued." : "No fresh signals in the last 45 days."}</p>`}
+      <h3 style="margin-top:16px">Logged interactions</h3>
+      ${a.interactions.length ? `<ul class="sig">${a.interactions.map(x => `<li><span>${x.date}</span><span><span class="type">${esc(x.type)} · ${esc(x.with)} · sentiment ${x.sentiment}</span>${esc(x.summary)}</span></li>`).join("")}</ul>` : '<p class="muted">None yet.</p>'}
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>C-suite map</h2>
+    <div class="grid3">${a.stakeholders.map(p => `
+      <div class="person">
+        <b>${esc(p.name || "Name not found")}</b> <span class="chip ${p.name_status === "confirmed" ? "h" : "warn"}">${esc(p.name_status || "")}</span>
+        <div class="muted">${esc(p.title || p.role)} ${p.source ? `· <a href="${esc(p.source)}" target="_blank" rel="noopener">source</a>` : ""}</div>
+        <div class="dial"><div class="lbl"><span>Interest probability <span class="muted">(estimate)</span></span><span class="num">${Math.round(p.interest * 100)}%</span></div><div class="track"><div class="fill" style="width:${p.interest * 100}%"></div></div></div>
+        <div class="chips">${Object.entries(p.activity).map(([k, v]) => `<span class="chip ${v === "high" ? "h" : ""}">${k.replace(/_/g, " ")}: ${v}</span>`).join("")}</div>
+        <div class="muted">Best channel: <b>${esc((p.best_channel || "—").replace(/_/g, " "))}</b> · public activity ${p.activity_score}/100 <span class="muted">(estimate)</span></div>
+        ${p.triggers.length ? `<div class="muted" style="margin-top:6px">Trigger: ${esc(p.triggers[0].headline)}</div>` : ""}
+      </div>`).join("")}</div>
+  </div>
+
+  <div class="card">
+    <h2>Time saved by department <span class="chip warn">assumption</span> <span class="muted">· ${fmt(a.hours_saved_total)} hours a year ≈ ${fmt(Math.round(a.hours_saved_total / 1700))} FTE</span></h2>
+    <div class="bars">${a.departments.map(d => `
+      <div class="row" data-tip="<b>${esc(d.name)}</b><br>${esc(d.use_case)}<br>${fmt(d.headcount)} staff × ${Math.round(d.task_share * 100)}% of time × ${Math.round(d.automatable * 100)}% automatable × 1,700 h<br><b>${fmt(d.hours_saved)} h/yr (${d.fte_equiv} FTE)</b>">
+        <span>${esc(d.name)}<br><span class="muted">${esc(d.use_case)}</span></span>
+        <div class="bar" style="width:${d.hours_saved / maxH * 100}%"></div>
+        <span class="num">${fmt(d.hours_saved)} h</span>
+      </div>`).join("")}</div>
+    <p class="muted">${esc(a.departments_note || "Inputs are stated assumptions, editable in data/accounts.json.")} Hover a bar to see the calculation.</p>
+  </div>`;
+  document.querySelectorAll("[data-tip]").forEach(el => {
+    el.addEventListener("mousemove", e => showTip(e, el.dataset.tip));
+    el.addEventListener("mouseleave", hideTip);
+  });
+}
+select(0);
+document.getElementById("theme").onclick = () => {
+  const r = document.documentElement, dark = r.dataset.theme === "dark" || (!r.dataset.theme && matchMedia("(prefers-color-scheme: dark)").matches);
+  r.dataset.theme = dark ? "light" : "dark";
+};
+</script>
+</body>
+</html>

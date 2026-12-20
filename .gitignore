@@ -1,0 +1,6 @@
+private/*
+!private/README.md
+.env
+__pycache__/
+.venv/
+output/

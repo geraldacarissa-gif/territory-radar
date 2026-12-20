@@ -1,0 +1,873 @@
+{
+  "as_of": "2026-12-20",
+  "accounts": [
+    {
+      "slug": "aig-australia",
+      "name": "AIG Australia Limited",
+      "demo": false,
+      "vertical": "Financial services & insurance",
+      "abn": "93 004 727 753",
+      "abn_source": "https://abr.business.gov.au/ABN/View/93004727753",
+      "employees_anz": 341,
+      "employees_source": "IBISWorld enterprise profile (2024 figure): https://www.ibisworld.com/australia/company/aig-australia-limited/421980/",
+      "revenue_aud": 1205171000,
+      "revenue_note": "2024 total revenue (IBISWorld). AIG Australia is an unlisted subsidiary; group (NYSE: AIG) reports in USD",
+      "hq_australia": "Level 19, 2 Park Street, Sydney NSW 2000 (offices also in Melbourne, Perth, Brisbane)",
+      "hq_region": "Asia Pacific, led by Regional President Scott Leney (covers AU, NZ, SG, ID, MY, TH, KR, HK, TW, VN, PH)",
+      "hq_global": "American International Group, Inc., New York, USA",
+      "fiscal_calendar": "us",
+      "fit": {
+        "vertical": 25,
+        "size": 12,
+        "ai_maturity": 23,
+        "regulatory_complexity": 18
+      },
+      "incumbent_ai": "Parent scales its AIG Assist underwriting tool with Palantir and Anthropic",
+      "signals": [
+        {
+          "date": "2026-12-02",
+          "type": "new_exec",
+          "headline": "Rob Hands appointed CEO of AIG Australia (fourth Australian CEO in two years)",
+          "source": "https://www.reinsurancene.ws/aig-names-rob-hands-as-ceo-of-australia/"
+        },
+        {
+          "date": "2026-11-26",
+          "type": "regulator_action",
+          "headline": "ASIC starts civil penalty proceedings over alleged complaints-handling failures",
+          "source": "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-294mr-asic-sues-aig-over-alleged-complaints-handling-failures-that-left-some-customers-waiting-months-for-answers"
+        },
+        {
+          "date": "2026-11-05",
+          "type": "earnings_up",
+          "headline": "Parent Q3 2026 net income up 63% year on year to US$844m",
+          "source": "https://www.reinsurancene.ws/aig-names-rob-hands-as-ceo-of-australia/"
+        },
+        {
+          "date": "2026-05-01",
+          "type": "ai_vendor_chosen",
+          "headline": "Parent scales AIG Assist with Palantir and Anthropic: ~30% more quotes, 55% faster quoting",
+          "source": "https://www.marketbeat.com/instant-alerts/american-international-group-q1-earnings-call-highlights-2026-05-01/"
+        },
+        {
+          "date": "2026-04-01",
+          "type": "ai_strategy",
+          "headline": "Group CEO letter commits to accelerating AI, including agentic AI",
+          "source": "https://www.reinsurancene.ws/aig-ceo-doubles-down-on-ai-strategy-amid-complex-risk-landscape/"
+        },
+        {
+          "date": "2026-03-03",
+          "type": "efficiency_target",
+          "headline": "Group targets expense ratio below 30% by 2027, using AI agents to cut underwriting cycle times",
+          "source": "https://finviz.com/news/327880/american-international-group-aig-posts-51-income-surge-in-q4-driven-by-strong-underwriting-results"
+        },
+        {
+          "date": "2026-09-03",
+          "type": "hiring",
+          "headline": "Continued senior underwriting hires in Australia (e.g. professional indemnity, Melbourne)",
+          "source": "https://insuranceasianews.com/companies_category/aig/"
+        }
+      ],
+      "departments": [
+        {
+          "name": "Claims & complaints",
+          "headcount": 70,
+          "use_case": "Complaint triage, response drafting and IDR tracking",
+          "task_share": 0.35,
+          "automatable": 0.4
+        },
+        {
+          "name": "Underwriting",
+          "headcount": 90,
+          "use_case": "Submission intake and broker email summarisation",
+          "task_share": 0.3,
+          "automatable": 0.35
+        },
+        {
+          "name": "Distribution & broker service",
+          "headcount": 50,
+          "use_case": "Broker query answers and quote follow-up",
+          "task_share": 0.25,
+          "automatable": 0.35
+        },
+        {
+          "name": "Finance & actuarial",
+          "headcount": 35,
+          "use_case": "Reporting packs, reconciliations, variance commentary",
+          "task_share": 0.25,
+          "automatable": 0.3
+        },
+        {
+          "name": "Risk, compliance & legal",
+          "headcount": 30,
+          "use_case": "Regulatory responses, policy Q&A, breach reporting",
+          "task_share": 0.3,
+          "automatable": 0.3
+        },
+        {
+          "name": "Technology",
+          "headcount": 40,
+          "use_case": "Codex on legacy integrations and test coverage",
+          "task_share": 0.4,
+          "automatable": 0.25
+        }
+      ],
+      "departments_note": "Departmental headcounts are illustrative splits of the 341 total, not reported figures.",
+      "stakeholders": [
+        {
+          "role": "CEO",
+          "title": "Chief Executive Officer, AIG Australia",
+          "name": "Rob Hands",
+          "name_status": "confirmed",
+          "source": "https://www.reinsurancene.ws/aig-names-rob-hands-as-ceo-of-australia/",
+          "interest": 0.6,
+          "activity": {
+            "linkedin": "medium",
+            "company_news": "high",
+            "talks_podcasts": "low",
+            "newsletter_blog": "unknown",
+            "github": "n/a"
+          }
+        },
+        {
+          "role": "CFO",
+          "title": "CFO, Australia",
+          "name": "Tibor Nagy",
+          "name_status": "verify",
+          "source": "https://www.insurancenews.com.au/corporate/aig-announces-new-cfo-australia",
+          "interest": 0.55,
+          "activity": {
+            "linkedin": "low",
+            "company_news": "low",
+            "talks_podcasts": "low",
+            "newsletter_blog": "unknown",
+            "github": "n/a"
+          }
+        },
+        {
+          "role": "CIO / CTO",
+          "title": "Head of technology, Australia",
+          "name": null,
+          "name_status": "assumption",
+          "source": null,
+          "interest": 0.7,
+          "activity": {
+            "linkedin": "unknown",
+            "company_news": "unknown",
+            "talks_podcasts": "unknown",
+            "newsletter_blog": "unknown",
+            "github": "unknown"
+          }
+        },
+        {
+          "role": "Chief Risk Officer",
+          "title": "Chief Risk Officer, Australia",
+          "name": "Antony Jarvis",
+          "name_status": "verify",
+          "source": "https://insurancenews.com.au/the-professional/aig-names-new-risk-chief",
+          "interest": 0.5,
+          "activity": {
+            "linkedin": "low",
+            "company_news": "low",
+            "talks_podcasts": "low",
+            "newsletter_blog": "unknown",
+            "github": "n/a"
+          }
+        }
+      ],
+      "interactions": [],
+      "play": "Complementary local use cases (complaints/IDR, broker service, finance) alongside group underwriting AI; champion-first via CIO/CTO.",
+      "existing_openai_customer": false,
+      "assumed": [
+        "departments"
+      ]
+    },
+    {
+      "slug": "commonwealth-bank-of-australia",
+      "name": "Commonwealth Bank of Australia",
+      "demo": false,
+      "vertical": "Financial services & insurance",
+      "abn": "48 123 123 124",
+      "abn_source": "https://www.commbank.com.au/content/dam/commbank-assets/investors/2026/CBA-2026-Full-Year-Results-ASX-Announcement.pdf",
+      "employees_anz": null,
+      "employees_source": "Not found in the sources checked. Assumption: ~50,000 group-wide; verify in the 2026 Annual Report",
+      "revenue_aud": 30153000000,
+      "revenue_note": "FY26 revenue from ordinary activities (total net operating income); cash NPAT A$11.0bn, up 7%",
+      "hq_australia": "Commonwealth Bank Place South, 11 Harbour Street, Sydney NSW 2000",
+      "hq_region": "New Zealand via ASB Bank (wholly owned); San Francisco Technology Hub (opened May 2026)",
+      "hq_global": "Sydney NSW (ASX: CBA)",
+      "fiscal_calendar": "anz",
+      "fit": {
+        "vertical": 25,
+        "size": 25,
+        "ai_maturity": 25,
+        "regulatory_complexity": 20
+      },
+      "existing_openai_customer": true,
+      "incumbent_ai": "Already OpenAI's strategic banking partner in Australia; also partners with Anthropic and AWS (AI Factory)",
+      "play": "Expansion, not cold outbound: coordinate with the OpenAI Account Director. Angles: the new CFO's first 100 days (from 1 Mar 2027), institutional banking under new leadership, and SMB reach via the 1-million-small-business AI initiative.",
+      "signals": [
+        {
+          "date": "2026-12-09",
+          "type": "new_exec",
+          "headline": "Executive reshuffle: Pablo Roa named CFO and Alan Docherty to lead Institutional Banking & Markets, both from 1 Mar 2027",
+          "source": "https://www.brokernews.com.au/news/breaking-news/commonwealth-bank-names-pablo-roa-chief-financial-officer-in-reshuffle-290454.aspx"
+        },
+        {
+          "date": "2026-07-01",
+          "type": "new_exec",
+          "headline": "Technology leadership split: Victoria Ledda becomes Group CIO and Rodrigo Castillo Group CTO, both reporting to the CEO",
+          "source": "https://www.commbank.com.au/articles/newsroom/2026/06/elt-update.html"
+        },
+        {
+          "date": "2026-08-12",
+          "type": "earnings_up",
+          "headline": "FY26: cash NPAT A$11.0bn (up 7%); business lending up 13% to A$180bn",
+          "source": "https://www.cyberdaily.au/digital-transformation/14041-cba-bolsters-ai-investment-as-business-lending-sees-major-growth"
+        },
+        {
+          "date": "2026-08-12",
+          "type": "ai_strategy",
+          "headline": "Expands AI stack: OpenAI partnership, expanded Anthropic partnership, AWS AI Factory, CommBank.ai and a GenAI Studio",
+          "source": "https://www.cyberdaily.au/digital-transformation/14041-cba-bolsters-ai-investment-as-business-lending-sees-major-growth"
+        },
+        {
+          "date": "2026-05-11",
+          "type": "hiring",
+          "headline": "Opens San Francisco Technology Hub to embed engineers alongside AI labs",
+          "source": "https://www.commbank.com.au/articles/newsroom/2026/05/san-francisco-tech-hub.html"
+        },
+        {
+          "date": "2026-02-24",
+          "type": "ai_strategy",
+          "headline": "A$90m three-year Future Workforce Program; AI learning reached 30,000+ staff",
+          "source": "https://www.commbank.com.au/articles/newsroom/2026/02/commonwealth-bank-90m-plan-for-ai-ready-workforce.html"
+        }
+      ],
+      "departments": [
+        {
+          "name": "Contact centres & servicing",
+          "headcount": 6000,
+          "use_case": "Agent assist, after-call summaries, complaint drafting",
+          "task_share": 0.3,
+          "automatable": 0.3
+        },
+        {
+          "name": "Business & institutional banking",
+          "headcount": 5000,
+          "use_case": "Credit memo drafting, client research, deal prep",
+          "task_share": 0.25,
+          "automatable": 0.3
+        },
+        {
+          "name": "Financial crime & scams",
+          "headcount": 2500,
+          "use_case": "Alert triage and case narratives",
+          "task_share": 0.35,
+          "automatable": 0.3
+        },
+        {
+          "name": "Technology",
+          "headcount": 10000,
+          "use_case": "Codex for legacy and card-platform modernisation",
+          "task_share": 0.4,
+          "automatable": 0.2
+        },
+        {
+          "name": "Finance & risk",
+          "headcount": 3000,
+          "use_case": "Reporting, regulatory returns, variance commentary",
+          "task_share": 0.25,
+          "automatable": 0.3
+        }
+      ],
+      "departments_note": "Departmental headcounts are illustrative splits, not reported figures.",
+      "stakeholders": [
+        {
+          "role": "CEO",
+          "title": "Managing Director & CEO",
+          "name": "Matt Comyn",
+          "name_status": "confirmed",
+          "source": "https://www.commbank.com.au/about-us/our-company/management.html",
+          "interest": 0.75,
+          "activity": {
+            "linkedin": "medium",
+            "company_news": "high",
+            "talks_podcasts": "high",
+            "newsletter_blog": "unknown",
+            "github": "n/a"
+          }
+        },
+        {
+          "role": "CFO",
+          "title": "Group CFO",
+          "name": "Alan Docherty (to 28 Feb 2027), then Pablo Roa from 1 Mar 2027",
+          "name_status": "confirmed",
+          "source": "https://www.commbank.com.au/articles/newsroom/2026/12/cba-executive-leadership-team-update.html",
+          "interest": 0.65,
+          "activity": {
+            "linkedin": "low",
+            "company_news": "high",
+            "talks_podcasts": "medium",
+            "newsletter_blog": "unknown",
+            "github": "n/a"
+          }
+        },
+        {
+          "role": "CIO / CTO",
+          "title": "Group CIO (business technology)",
+          "name": "Victoria Ledda",
+          "name_status": "confirmed",
+          "source": "https://www.commbank.com.au/about-us/our-company/management/victoria-ledda.html",
+          "interest": 0.8,
+          "activity": {
+            "linkedin": "medium",
+            "company_news": "medium",
+            "talks_podcasts": "medium",
+            "newsletter_blog": "unknown",
+            "github": "low"
+          }
+        },
+        {
+          "role": "CIO / CTO",
+          "title": "Group CTO (engineering, security, AI)",
+          "name": "Rodrigo Castillo",
+          "name_status": "confirmed",
+          "source": "https://www.commbank.com.au/about-us/our-company/management/rodrigo-castillo.html",
+          "interest": 0.85,
+          "activity": {
+            "linkedin": "medium",
+            "company_news": "medium",
+            "talks_podcasts": "high",
+            "newsletter_blog": "unknown",
+            "github": "medium"
+          }
+        },
+        {
+          "role": "Chief Risk Officer",
+          "title": "Group Chief Risk Officer",
+          "name": "Andrew Hinchliff",
+          "name_status": "verify",
+          "source": "https://commbank.com.au/articles/newsroom/2024/10/elt-update.html",
+          "interest": 0.55,
+          "activity": {
+            "linkedin": "low",
+            "company_news": "medium",
+            "talks_podcasts": "low",
+            "newsletter_blog": "unknown",
+            "github": "n/a"
+          }
+        }
+      ],
+      "interactions": [],
+      "revenue_source": "https://investorpa.com/announcement-pdf/20260812/326684.pdf",
+      "assumed": [
+        "employees",
+        "departments"
+      ]
+    },
+    {
+      "slug": "mars-australia",
+      "name": "Mars Australia (Mars, Incorporated)",
+      "demo": false,
+      "vertical": "Retail & consumer goods",
+      "abn": "48 008 454 313",
+      "abn_source": "https://abr.business.gov.au/ABN/View/48008454313",
+      "employees_anz": 3000,
+      "employees_source": "'Over 3,000 Associates' in Australia and New Zealand (Mars careers profile); Mars Wrigley Australia had 1,853 in 2024 (IBISWorld)",
+      "revenue_aud": null,
+      "revenue_note": "Not published: Mars, Incorporated is family-owned and unlisted. Last public figure found for Mars Australia Pty Ltd is ~A$1.4bn (2014-15 ATO data), too old to rely on",
+      "hq_australia": "Melbourne VIC (Mars Wrigley Australia HQ); registered office Wodonga VIC; manufacturing at Asquith, Bathurst, Wyong, Ballarat, Wodonga, Wacol",
+      "hq_region": "Australia & New Zealand business unit (Auckland office)",
+      "hq_global": "Mars, Incorporated, McLean, Virginia, USA (family-owned)",
+      "fiscal_calendar": "us",
+      "fit": {
+        "vertical": 18,
+        "size": 15,
+        "ai_maturity": 18,
+        "regulatory_complexity": 6
+      },
+      "existing_openai_customer": false,
+      "incumbent_ai": "Selected Google Gemini Enterprise as main AI platform for the global workforce (Apr 2026); internal 'Mars IQ' platform",
+      "play": "Not a workforce-platform deal. Target specific builds (API/Codex) in Kellanova integration, supply chain and marketing content, ideally through the new global CDIO's agenda.",
+      "signals": [
+        {
+          "date": "2025-12-11",
+          "type": "ma_integration",
+          "headline": "Completes ~US$36bn acquisition of Kellanova (Pringles, Kellogg's international); integration under way",
+          "source": "https://www.foodnavigator-usa.com/Article/2026/01/21/marskellanova-the-36bn-deal-transforming-global-snacking"
+        },
+        {
+          "date": "2026-04-24",
+          "type": "ai_vendor_chosen",
+          "headline": "Selects Google Gemini Enterprise as the main AI platform across Petcare, Snacking and Food & Nutrition",
+          "source": "https://itbrief.news/story/mars-expands-google-cloud-ai-tie-up-with-gemini-enterprise"
+        },
+        {
+          "date": "2026-08-03",
+          "type": "new_exec",
+          "headline": "Kemal Cetin starts as global Chief Digital & Information Officer, tasked with speeding up the Kellanova integration",
+          "source": "https://www.foodnavigator-usa.com/Article/2026/06/16/mars-names-new-digital-executive-as-growth-strategy-ramps-up/"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "hiring",
+          "headline": "Mars ANZ appoints a Petcare marketing operations & transformation director (starts Jan 2027) to build content, shopper and digital capability",
+          "source": "https://www.bandt.com.au/mars-appoints-ange-cameron-to-senior-petcare-marketing-role/"
+        }
+      ],
+      "departments": [
+        {
+          "name": "Sales & customer (retail accounts)",
+          "headcount": 500,
+          "use_case": "Retailer pitch packs, promo analysis",
+          "task_share": 0.25,
+          "automatable": 0.35
+        },
+        {
+          "name": "Marketing & brand",
+          "headcount": 250,
+          "use_case": "Content localisation and claims checking",
+          "task_share": 0.3,
+          "automatable": 0.4
+        },
+        {
+          "name": "Supply chain & planning",
+          "headcount": 600,
+          "use_case": "Demand-plan commentary, supplier comms",
+          "task_share": 0.2,
+          "automatable": 0.3
+        },
+        {
+          "name": "Finance & shared services",
+          "headcount": 300,
+          "use_case": "Reporting, integration reconciliations",
+          "task_share": 0.25,
+          "automatable": 0.3
+        }
+      ],
+      "departments_note": "Departmental headcounts are illustrative splits of ~3,000 ANZ associates, not reported figures.",
+      "stakeholders": [
+        {
+          "role": "CEO",
+          "title": "MD & GM, Mars Pet Nutrition ANZ",
+          "name": "Melodie Nye",
+          "name_status": "confirmed",
+          "source": "https://insidefmcg.com.au/2025/09/18/mars-names-melodie-nye-head-of-pet-nutrition-anz/",
+          "interest": 0.45,
+          "activity": {
+            "linkedin": "medium",
+            "company_news": "medium",
+            "talks_podcasts": "low",
+            "newsletter_blog": "unknown",
+            "github": "n/a"
+          }
+        },
+        {
+          "role": "CEO",
+          "title": "General Manager, Mars Wrigley Australia",
+          "name": "Andrew Leakey",
+          "name_status": "verify",
+          "source": "https://www.foodanddrinkbusiness.com.au/news/new-gm-for-mars-wrigley-australia",
+          "interest": 0.4,
+          "activity": {
+            "linkedin": "low",
+            "company_news": "low",
+            "talks_podcasts": "low",
+            "newsletter_blog": "unknown",
+            "github": "n/a"
+          }
+        },
+        {
+          "role": "CFO",
+          "title": "CFO, Mars ANZ",
+          "name": null,
+          "name_status": "assumption",
+          "source": null,
+          "interest": 0.4,
+          "activity": {
+            "linkedin": "unknown",
+            "company_news": "unknown",
+            "talks_podcasts": "unknown",
+            "newsletter_blog": "unknown",
+            "github": "n/a"
+          }
+        },
+        {
+          "role": "CIO / CTO",
+          "title": "Global Chief Digital & Information Officer",
+          "name": "Kemal Cetin",
+          "name_status": "confirmed",
+          "source": "https://www.foodnavigator-usa.com/Article/2026/06/16/mars-names-new-digital-executive-as-growth-strategy-ramps-up/",
+          "interest": 0.5,
+          "activity": {
+            "linkedin": "medium",
+            "company_news": "medium",
+            "talks_podcasts": "medium",
+            "newsletter_blog": "unknown",
+            "github": "low"
+          }
+        }
+      ],
+      "interactions": [],
+      "assumed": [
+        "revenue",
+        "departments",
+        "CFO"
+      ]
+    },
+    {
+      "slug": "csl-limited",
+      "name": "CSL Limited",
+      "demo": false,
+      "vertical": "Life sciences",
+      "abn": "99 051 588 348",
+      "abn_source": "https://abr.business.gov.au/ABN/View/99051588348",
+      "employees_anz": 29000,
+      "employees_source": "29,000+ employees globally (CSL Annual Report 2025); majority in North America; ANZ split not published",
+      "revenue_aud": null,
+      "revenue_note": "FY26 revenue US$15.797bn (up 2%); statutory net loss US$2.579bn; underlying NPATA US$3.098bn",
+      "hq_australia": "655 Elizabeth Street, Melbourne VIC 3000 (global head office)",
+      "hq_region": "Major operations in North America (most employees) and Europe; CSL Behring, CSL Seqirus, CSL Vifor",
+      "hq_global": "Melbourne VIC (ASX: CSL)",
+      "fiscal_calendar": "anz",
+      "fit": {
+        "vertical": 25,
+        "size": 22,
+        "ai_maturity": 14,
+        "regulatory_complexity": 22
+      },
+      "existing_openai_customer": false,
+      "incumbent_ai": null,
+      "play": "Time it to the new CEO. Prepare now with the transformation office; open with the CEO's first-100-days window (from mid-March 2027). Lead with plasma donor operations and regulatory writing.",
+      "signals": [
+        {
+          "date": "2027-02-01",
+          "type": "new_exec",
+          "headline": "Deborah Waterhouse (ex-CEO, ViiV Healthcare) starts as CEO & MD",
+          "source": "https://www.fool.com.au/2026/10/21/csl-names-deborah-waterhouse-as-next-ceo-in-global-search/"
+        },
+        {
+          "date": "2026-08-18",
+          "type": "ai_strategy",
+          "headline": "Interim CEO calls donor scheduling and engagement 'fertile ground for AI', being pursued 'vigorously'",
+          "source": "https://thenightly.com.au/business/australias-largest-healthcare-company-csl-posts-massive-loss-after-restructuring-costs-and-impairments-c-22739811"
+        },
+        {
+          "date": "2026-08-18",
+          "type": "efficiency_target",
+          "headline": "Restructure continues: targeting >US$500m annual cost savings by FY28",
+          "source": "https://www.thestar.com.my/business/business-news/2026/08/19/australiascsl-braces-for-slow-year-amid-sweeping-restructuring"
+        },
+        {
+          "date": "2026-02-11",
+          "type": "new_exec",
+          "headline": "CEO Paul McKenzie retires; Gordon Naylor appointed interim CEO",
+          "source": "https://announcements.asx.com.au/asxpdf/20260210/pdf/06w50ddsl71vnj.pdf"
+        },
+        {
+          "date": "2025-08-19",
+          "type": "layoffs",
+          "headline": "Announces cuts of up to 15% of workforce and Seqirus demerger plan",
+          "source": "https://www.fiercepharma.com/biotech/csl-lay-15-workforce-cut-rd-costs-and-spin-out-vaccine-unit"
+        }
+      ],
+      "departments": [
+        {
+          "name": "Plasma donor operations",
+          "headcount": 8000,
+          "use_case": "Donor scheduling, engagement messaging, centre FAQs",
+          "task_share": 0.15,
+          "automatable": 0.35
+        },
+        {
+          "name": "Regulatory & medical affairs",
+          "headcount": 1500,
+          "use_case": "Regulatory submission drafting, literature review",
+          "task_share": 0.35,
+          "automatable": 0.3
+        },
+        {
+          "name": "Pharmacovigilance & quality",
+          "headcount": 1200,
+          "use_case": "Case intake, deviation reports",
+          "task_share": 0.3,
+          "automatable": 0.3
+        },
+        {
+          "name": "R&D",
+          "headcount": 1800,
+          "use_case": "Research assistants, Codex for scientific code",
+          "task_share": 0.25,
+          "automatable": 0.2
+        },
+        {
+          "name": "Commercial",
+          "headcount": 2500,
+          "use_case": "Field-force call prep, market access dossiers",
+          "task_share": 0.2,
+          "automatable": 0.3
+        }
+      ],
+      "departments_note": "Departmental headcounts are illustrative splits, not reported figures.",
+      "stakeholders": [
+        {
+          "role": "CEO",
+          "title": "CEO & MD",
+          "name": "Gordon Naylor (interim) \u2192 Deborah Waterhouse from 1 Feb 2027",
+          "name_status": "confirmed",
+          "source": "https://www.fool.com.au/2026/10/21/csl-names-deborah-waterhouse-as-next-ceo-in-global-search/",
+          "interest": 0.65,
+          "activity": {
+            "linkedin": "low",
+            "company_news": "high",
+            "talks_podcasts": "medium",
+            "newsletter_blog": "unknown",
+            "github": "n/a"
+          }
+        },
+        {
+          "role": "CFO",
+          "title": "Chief Financial Officer",
+          "name": "Ken Lim",
+          "name_status": "confirmed",
+          "source": "https://www.csl.com/we-are-csl/our-leadership",
+          "interest": 0.55,
+          "activity": {
+            "linkedin": "low",
+            "company_news": "high",
+            "talks_podcasts": "medium",
+            "newsletter_blog": "unknown",
+            "github": "n/a"
+          }
+        },
+        {
+          "role": "CIO / CTO",
+          "title": "Chief Digital Information Officer",
+          "name": "Mark Hill",
+          "name_status": "confirmed",
+          "source": "https://www.csl.com/we-are-csl/our-leadership/mark-hill",
+          "interest": 0.65,
+          "activity": {
+            "linkedin": "medium",
+            "company_news": "low",
+            "talks_podcasts": "medium",
+            "newsletter_blog": "unknown",
+            "github": "low"
+          }
+        },
+        {
+          "role": "Chief Risk Officer",
+          "title": "Risk is overseen by the Audit & Risk Management Committee; no CRO listed on the leadership page",
+          "name": null,
+          "name_status": "assumption",
+          "source": null,
+          "interest": 0.45,
+          "activity": {
+            "linkedin": "unknown",
+            "company_news": "unknown",
+            "talks_podcasts": "unknown",
+            "newsletter_blog": "unknown",
+            "github": "n/a"
+          }
+        }
+      ],
+      "interactions": [],
+      "revenue_source": "https://announcements.asx.com.au/asxpdf/20260818/pdf/072vppn8s55bwq.pdf",
+      "assumed": [
+        "departments",
+        "Chief Risk Officer"
+      ]
+    },
+    {
+      "slug": "woolworths-group",
+      "name": "Woolworths Group",
+      "demo": false,
+      "vertical": "Retail",
+      "abn": "88 000 014 675",
+      "abn_source": "https://www.woolworthsgroup.com.au/content/dam/wwg/investors/reports/f26/h26/3029540.pdf",
+      "employees_anz": 200000,
+      "employees_source": "~200,000 team members (iTnews, Apr 2026)",
+      "revenue_aud": 71500000000,
+      "revenue_note": "FY26 sales; EBIT up 12.7% to A$3.1bn",
+      "hq_australia": "1 Woolworths Way, Bella Vista NSW 2153",
+      "hq_region": "New Zealand (Woolworths NZ)",
+      "hq_global": "Bella Vista NSW (ASX: WOW)",
+      "fiscal_calendar": "anz",
+      "fit": {
+        "vertical": 23,
+        "size": 25,
+        "ai_maturity": 20,
+        "regulatory_complexity": 10
+      },
+      "existing_openai_customer": false,
+      "incumbent_ai": "Google Cloud Gemini Enterprise powers the Olive assistant (customers and staff); broad Google relationship",
+      "play": "Avoid the customer-facing assistant (Google). Target support-office productivity, merchandising and supplier work, and Codex. Competitive angle: Coles signed with OpenAI in Oct 2025.",
+      "signals": [
+        {
+          "date": "2026-08-26",
+          "type": "earnings_up",
+          "headline": "FY26: sales A$71.5bn, EBIT up 12.7% to A$3.1bn; shares at a five-year high",
+          "source": "https://www.sheppnews.com.au/?p=326469"
+        },
+        {
+          "date": "2026-08-26",
+          "type": "ai_strategy",
+          "headline": "CEO reveals AI tools for team assistance and marketing; catalogue production cut from a week to hours",
+          "source": "https://www.itnews.com.au/news/woolworths-lifts-the-covers-on-internal-ai-628453"
+        },
+        {
+          "date": "2026-02-25",
+          "type": "efficiency_target",
+          "headline": "CEO prioritises a 'low-cost culture' and productivity",
+          "source": "https://www.gurufocus.com/news/8649728/woolworths-group-ltd-wolwf-h1-2026-earnings-call-highlights-strong-sales-growth-and-strategic-advancements"
+        },
+        {
+          "date": "2026-02-25",
+          "type": "regulator_action",
+          "headline": "Court ruling leaves ~A$710m owed in worker back pay",
+          "source": "https://michaelwest.com.au/?p=441143"
+        },
+        {
+          "date": "2026-01-13",
+          "type": "ai_vendor_chosen",
+          "headline": "First Australian retailer on Google's Gemini Enterprise for CX (Olive)",
+          "source": "https://www.adnews.com.au/news/woolworths-first-australian-retailer-to-adopt-google-agentic-ai-shopping-tool"
+        },
+        {
+          "date": "2026-07-01",
+          "type": "new_exec",
+          "headline": "Caroline Israel (ex-BCG) appointed Chief Transformation & Strategy Officer, owning customer AI and strategic partnerships",
+          "source": "https://woolworthsgroup.com.au/au/en/who-we-are/our-leadership-team/management-board/caroline-israel.html"
+        }
+      ],
+      "departments": [
+        {
+          "name": "Support office (corporate functions)",
+          "headcount": 8000,
+          "use_case": "Drafting, analysis, policy Q&A",
+          "task_share": 0.3,
+          "automatable": 0.3
+        },
+        {
+          "name": "Merchandising & supplier management",
+          "headcount": 2000,
+          "use_case": "Range reviews, supplier negotiation prep",
+          "task_share": 0.3,
+          "automatable": 0.35
+        },
+        {
+          "name": "Payroll & people operations",
+          "headcount": 800,
+          "use_case": "Award interpretation queries, remediation case handling",
+          "task_share": 0.35,
+          "automatable": 0.3
+        },
+        {
+          "name": "Technology (WooliesX)",
+          "headcount": 4000,
+          "use_case": "Codex for engineering productivity",
+          "task_share": 0.4,
+          "automatable": 0.2
+        }
+      ],
+      "departments_note": "Departmental headcounts are illustrative splits, not reported figures.",
+      "stakeholders": [
+        {
+          "role": "CEO",
+          "title": "CEO & MD",
+          "name": "Amanda Bardwell",
+          "name_status": "confirmed",
+          "source": "https://woolworthsgroup.com.au/au/en/who-we-are/our-leadership-team/management-board.html",
+          "interest": 0.55,
+          "activity": {
+            "linkedin": "medium",
+            "company_news": "high",
+            "talks_podcasts": "medium",
+            "newsletter_blog": "unknown",
+            "github": "n/a"
+          }
+        },
+        {
+          "role": "CFO",
+          "title": "Chief Financial Officer",
+          "name": "Stephen Harrison",
+          "name_status": "confirmed",
+          "source": "https://woolworthsgroup.com.au/au/en/who-we-are/our-leadership-team/management-board.html",
+          "interest": 0.55,
+          "activity": {
+            "linkedin": "low",
+            "company_news": "high",
+            "talks_podcasts": "medium",
+            "newsletter_blog": "unknown",
+            "github": "n/a"
+          }
+        },
+        {
+          "role": "CIO / CTO",
+          "title": "Chief Information & Replenishment Officer",
+          "name": "John Hunt",
+          "name_status": "confirmed",
+          "source": "https://woolworthsgroup.com.au/au/en/who-we-are/our-leadership-team/management-board.html",
+          "interest": 0.6,
+          "activity": {
+            "linkedin": "low",
+            "company_news": "low",
+            "talks_podcasts": "medium",
+            "newsletter_blog": "unknown",
+            "github": "low"
+          }
+        },
+        {
+          "role": "Chief Digital Officer",
+          "title": "MD Group eComX & Chief Digital & Analytics Officer",
+          "name": "Amitabh Mall",
+          "name_status": "confirmed",
+          "source": "https://woolworthsgroup.com.au/au/en/who-we-are/our-leadership-team/management-board.html",
+          "interest": 0.55,
+          "activity": {
+            "linkedin": "medium",
+            "company_news": "medium",
+            "talks_podcasts": "medium",
+            "newsletter_blog": "unknown",
+            "github": "low"
+          }
+        },
+        {
+          "role": "Chief Digital Officer",
+          "title": "Chief Transformation & Strategy Officer (owns customer AI and strategic partnerships)",
+          "name": "Caroline Israel",
+          "name_status": "confirmed",
+          "source": "https://woolworthsgroup.com.au/au/en/who-we-are/our-leadership-team/management-board/caroline-israel.html",
+          "interest": 0.7,
+          "activity": {
+            "linkedin": "medium",
+            "company_news": "medium",
+            "talks_podcasts": "medium",
+            "newsletter_blog": "unknown",
+            "github": "n/a"
+          }
+        },
+        {
+          "role": "Chief Risk Officer",
+          "title": "Chief Risk Officer",
+          "name": "Carly Richards",
+          "name_status": "confirmed",
+          "source": "https://www.woolworthsgroup.com.au/page/about-us/our-leadership-team/management-board/",
+          "interest": 0.45,
+          "activity": {
+            "linkedin": "low",
+            "company_news": "low",
+            "talks_podcasts": "low",
+            "newsletter_blog": "unknown",
+            "github": "n/a"
+          }
+        }
+      ],
+      "interactions": [],
+      "revenue_source": "https://www.sheppnews.com.au/?p=326469",
+      "assumed": [
+        "departments"
+      ]
+    }
+  ]
+}
