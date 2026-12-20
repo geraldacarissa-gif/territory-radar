@@ -8,3 +8,4 @@ _Generated. confirmed = official company source; verify = trade press, may be ou
 | Tibor Nagy | CFO, Australia | verify | 55% | linkedin | [link](https://www.insurancenews.com.au/corporate/aig-announces-new-cfo-australia) |
 | — | Head of technology, Australia | assumption | 70% | — | — |
 | Antony Jarvis | Chief Risk Officer, Australia | verify | 50% | linkedin | [link](https://insurancenews.com.au/the-professional/aig-names-new-risk-chief) |
+| — | Chief Information Security Officer | to research | 50% | — | — |

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Territory Radar · ANZ Large Enterprise</title>
+<title>Territory Radar</title>
 <style>
 .viz-root{color-scheme:light;--bg:#f6f6f4;--surface-1:#ffffff;--border:#e3e3df;--text-primary:#191919;--text-secondary:#666666;--grid:#ececec;
  --series-1:#257de0;--good:#0aac23;--serious:#f18a59;--neutral:#9a9a9a;--accent-soft:#eaf2fc}
@@ -68,8 +68,9 @@ button{font:inherit;font-size:12px;background:var(--surface-1);color:var(--text-
 <div class="viz-root">
 <div class="wrap">
   <div class="toolbar"><button id="theme">Toggle dark mode</button></div>
-  <h1>Territory Radar</h1>
-  <p class="sub">When to start the conversation, not just who to call. Each ANZ Large Enterprise account is scored on public growth, budget, pain and disruption signals, and the engine predicts its next <b>entry point</b>: the first date it should reach <i>Engage now</i>. <span id="asof"></span></p>
+  <h1>Territory Radar <span class="muted" style="font-size:15px;font-weight:500" id="sellername"></span></h1>
+  <p class="sub">When to start the conversation, not just who to call. Each account is scored on public growth, budget, pain and disruption signals, and the engine predicts its next <b>entry point</b>: the first date it should reach <i>Engage now</i>. <span id="asof"></span></p>
+  <p class="sub" style="margin-top:-12px" id="sellerline"></p>
 
   <div class="card">
     <h2>Today's suggested tasks <span class="muted">· ranked across the territory</span></h2>
@@ -87,6 +88,14 @@ button{font:inherit;font-size:12px;background:var(--surface-1);color:var(--text-
       <tbody id="rows"></tbody>
     </table>
     <p class="muted" style="margin:10px 0 0">Select a row for the account profile.</p>
+  </div>
+
+  <div class="card">
+    <h2>What's being sold <span class="muted" id="cattag"></span></h2>
+    <div class="grid3" id="catalog"></div>
+    <h3 style="margin-top:16px">Proof points</h3>
+    <ul class="sig" id="proof"></ul>
+    <p class="muted" style="margin:10px 0 0" id="catnote"></p>
   </div>
 
   <div class="card">
@@ -109,7 +118,7 @@ button{font:inherit;font-size:12px;background:var(--surface-1);color:var(--text-
       <thead><tr><th>Organisation</th><th>Website</th><th>Vertical</th><th>Country</th><th>Status</th><th>List</th></tr></thead>
       <tbody id="orgs"></tbody>
     </table>
-    <p class="muted" style="margin:10px 0 0">Every company in the CSV files in <code>territory/</code>. <b>Profiled</b> companies are scored above (select one to open it). <b>Queued</b> companies get researched the next time the research job runs with an OpenAI key.</p>
+    <p class="muted" style="margin:10px 0 0">Every company in the CSV files in <code>territory/</code>. <b>Profiled</b> companies are scored above (select one to open it). <b>Queued</b> companies get researched the next time the research job runs with an API key.</p>
   </div>
 
   <div class="card">
@@ -188,12 +197,20 @@ document.getElementById("imode").innerHTML = IM.mode === "private"
   ? `<b>Private view.</b> Scores include ${IM.rows} logged interactions. This file lives in <code>private/</code> and is never published.`
   : `<b>Public view.</b> Interactions are customer information, so this published page never includes them. The team's log lives in <code>private/interactions.csv</code> (git-ignored), and running the radar locally produces a private dashboard with the learning applied.`;
 
+const S = DATA.seller || {};
+document.getElementById("sellername").textContent = S.name ? "· selling " + S.name : "";
+document.getElementById("sellerline").innerHTML = S.name ? `Seller: <b>${esc(S.seller_company)}</b> (${esc(S.tagline || "")}). Swap the seller in <code>seller/config.json</code> and the product fit, executive talking points and proof points are rebuilt for the new catalog.` : "";
+document.getElementById("cattag").textContent = S.seller_company ? `· ${S.seller_company} public catalog, as of ${S.as_of}` : "";
+document.getElementById("catalog").innerHTML = (S.products || []).map(p => `<div class="person"><b>${esc(p.name)}</b> <span class="chip">${esc(p.category)}</span><div class="muted" style="margin:6px 0">${esc(p.primary_use_case)}</div><div class="chips">${(p.benefits || []).map(b => `<span class="chip">${esc(b)}</span>`).join("")}</div>${p.source ? `<a href="${esc(p.source)}" target="_blank" rel="noopener" class="muted">source</a>` : ""}</div>`).join("");
+document.getElementById("proof").innerHTML = (S.proof || []).map(x => `<li><span class="muted">${esc(x.name.split(" ")[0])}</span><span><b>${esc(x.name)}</b> <span class="muted">· ${esc(x.scope)}</span> ${x.source ? `<a href="${esc(x.source)}" target="_blank" rel="noopener">source</a>` : ""}</span></li>`).join("");
+document.getElementById("catnote").textContent = S.note || "";
+
 document.querySelectorAll("[data-badge]").forEach(el => el.innerHTML = badge(el.dataset.badge));
 document.getElementById("asof").textContent = "Data as of " + DATA.as_of + ".";
 const rows = document.getElementById("rows");
 DATA.accounts.forEach((a, i) => {
   const tr = document.createElement("tr");
-  tr.innerHTML = `<td><b>${esc(a.name)}</b>${a.existing_openai_customer ? '<br><span class="muted">existing customer</span>' : ""}</td><td>${esc(a.vertical)}</td><td>${badge(a.phase)}</td><td>${meter(a.timing)}</td><td>${meter(a.buy_likelihood)}</td><td>${a.entry_point ?? "No window in 240 days"}</td><td class="num">${fmt(a.hours_saved_total)}</td>`;
+  tr.innerHTML = `<td><b>${esc(a.name)}</b>${a.existing_customer ? '<br><span class="muted">existing customer</span>' : a.relationship && a.relationship.relationship === "parent_customer" ? '<br><span class="muted">parent is a customer</span>' : ""}</td><td>${esc(a.vertical)}</td><td>${badge(a.phase)}</td><td>${meter(a.timing)}</td><td>${meter(a.buy_likelihood)}</td><td>${a.entry_point ?? "No window in 240 days"}</td><td class="num">${fmt(a.hours_saved_total)}</td>`;
   tr.onclick = () => select(i);
   rows.appendChild(tr);
 });
@@ -206,7 +223,7 @@ function select(i){
   const src = (label, url) => url && url.startsWith("http") ? `${esc(label)} <a href="${esc(url)}" target="_blank" rel="noopener">source</a>` : esc(label ?? "—");
   document.getElementById("detail").innerHTML = `
   <div class="card">
-    <h2>${esc(a.name)} ${a.demo ? '<span class="chip">fictional demo</span>' : ''} ${a.existing_openai_customer ? '<span class="chip h">Existing OpenAI customer · expansion</span>' : ''}</h2>
+    <h2>${esc(a.name)} ${a.demo ? '<span class="chip">fictional demo</span>' : ''} ${{existing_customer: '<span class="chip h">Existing customer · expansion</span>', parent_customer: '<span class="chip h">Parent is a customer · expansion</span>', competitor_incumbent: '<span class="chip warn">Competing AI vendor in account</span>'}[a.relationship?.relationship] || ""}</h2>
     ${a.play ? `<p style="margin:-4px 0 14px"><b>Play:</b> ${esc(a.play)}</p>` : ""}
     <div class="grid2">
       <div>
@@ -231,6 +248,19 @@ function select(i){
     </div>
   </div>
 
+  <div class="card">
+    <h2>Organisational fit: which products to lead with <span class="muted">· layer 1</span></h2>
+    ${a.relationship && a.relationship.note ? `<p class="muted" style="margin:-4px 0 10px">Relationship: ${esc(a.relationship.note)} ${a.relationship.source ? `<a href="${esc(a.relationship.source)}" target="_blank" rel="noopener">source</a>` : ""}</p>` : ""}
+    <div class="grid2">${(a.product_fit || []).map(f => `
+      <div class="person">
+        <div class="dial"><div class="lbl"><span><b>${esc(f.name)}</b> <span class="chip">${esc(f.category)}</span></span><span class="num">${Math.round(f.score)}</span></div><div class="track"><div class="fill" style="width:${f.score}%"></div></div></div>
+        <div class="muted">${esc(f.primary_use_case)}</div>
+        <div style="font-size:13px;margin-top:6px">${f.why.map(w => "· " + esc(w)).join("<br>")}</div>
+        ${f.hours_in_scope ? `<div class="muted" style="margin-top:4px">${fmt(f.hours_in_scope)} modelled hours/yr in scope <span class="chip warn">assumption</span></div>` : ""}
+      </div>`).join("")}</div>
+    <p class="muted" style="margin:10px 0 0">Fit = 40 × share of modelled hours in functions the product serves + 20 industry match + 20 × timely signals + 20 × AI maturity − 10 for workspace products where a competing AI vendor is in the account.</p>
+  </div>
+
   <div class="grid2">
     <div class="card">
       <h2>Signals</h2>
@@ -250,13 +280,18 @@ function select(i){
     <h2>C-suite map</h2>
     <div class="grid3">${a.stakeholders.map(p => `
       <div class="person">
-        <b>${esc(p.name || "Name not found")}</b> <span class="chip ${p.name_status === "confirmed" ? "h" : "warn"}">${esc(p.name_status || "")}</span>
+        <b>${esc(p.name || (p.persona_only ? "Persona (name to research)" : "Name not found"))}</b> <span class="chip ${p.name_status === "confirmed" ? "h" : "warn"}">${esc(p.name_status || "")}</span>
         <div class="muted">${esc(p.title || p.role)} ${p.source ? `· <a href="${esc(p.source)}" target="_blank" rel="noopener">source</a>` : ""}</div>
         ${p.do_not_contact ? '<div><span class="chip warn">do not contact</span></div>' : ""}
         <div class="dial"><div class="lbl"><span>Interest probability <span class="muted">(${p.learned_interest != null ? "learned from " + p.touches + " touches" : "estimate"})</span></span><span class="num">${Math.round((p.learned_interest ?? p.interest) * 100)}%${p.learned_interest != null && p.learned_interest !== p.interest ? ` <span class="muted">was ${Math.round(p.interest * 100)}%</span>` : ""}</span></div><div class="track"><div class="fill" style="width:${(p.learned_interest ?? p.interest) * 100}%"></div></div></div>
         <div class="chips">${Object.entries(p.activity).map(([k, v]) => `<span class="chip ${v === "high" ? "h" : ""}">${k.replace(/_/g, " ")}: ${v}</span>`).join("")}</div>
         <div class="muted">Best channel: <b>${esc((p.best_channel || "—").replace(/_/g, " "))}</b> · public activity ${p.activity_score}/100 <span class="muted">(estimate)</span></div>
         ${p.triggers.length ? `<div class="muted" style="margin-top:6px">Trigger: ${esc(p.triggers[0].headline)}</div>` : ""}
+        ${p.fit ? `<div style="margin-top:8px;padding-top:8px;border-top:1px solid var(--grid);font-size:13px">
+          <div><b>Lead with:</b> ${esc(p.fit.lead_product || "—")}${p.fit.benefit ? ` <span class="muted">· ${esc(p.fit.benefit)}</span>` : ""}</div>
+          <div class="muted" style="margin-top:4px"><b>Cares about:</b> ${p.fit.cares_about.map(esc).join("; ")}</div>
+          <div class="muted" style="margin-top:4px"><b>Bring:</b> ${p.fit.proof_points.map(esc).join("; ")}</div>
+        </div>` : ""}
       </div>`).join("")}</div>
   </div>
 

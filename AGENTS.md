@@ -11,7 +11,7 @@ The same file is used by Claude Code (`CLAUDE.md`) and Codex (`AGENTS.md`).
 
 | Layer | What | When to load |
 |---|---|---|
-| **1. Core context** | `context/*.md` (9 short files) | Every session |
+| **1. Core context** | `context/*.md` (9 short files) + the active seller catalog `seller/<id>.json` (see `seller/config.json`) | Every session |
 | **1b. Company profile** | `data/accounts.json` (source of truth) → generated `accounts/<slug>/company.md` and `stakeholders.md` | Only when a task names that account |
 | **2. Persona & interaction layer** | `accounts/<slug>/triggers.md`, `private/interactions.csv`, `drafts/` | When drafting, scoring or role-playing |
 | **3. Connectors** | Web search; email (Gmail/Outlook connector or `engine/connectors/email_imap.py`); optionally Slack, CRM | Only when a skill calls for it |
@@ -32,6 +32,7 @@ The same file is used by Claude Code (`CLAUDE.md`) and Codex (`AGENTS.md`).
 | `daily radar` | `skills/08-daily-radar.md` (the scheduled, proactive run) |
 | `log <company> <role> <outcome>` or `sync email` | `skills/09-log-interactions.md` |
 | `tasks` | run `python engine/radar.py` and list the top suggested tasks |
+| `build seller <company>` or `switch seller <id>` | `skills/10-build-seller.md` |
 
 ## Non-negotiables (see `context/rules.md`)
 1. Every fact has a source URL and date. No source → mark it `assumption`.

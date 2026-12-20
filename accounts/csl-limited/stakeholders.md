@@ -8,3 +8,4 @@ _Generated. confirmed = official company source; verify = trade press, may be ou
 | Ken Lim | Chief Financial Officer | confirmed | 55% | company news | [link](https://www.csl.com/we-are-csl/our-leadership) |
 | Mark Hill | Chief Digital Information Officer | confirmed | 65% | linkedin | [link](https://www.csl.com/we-are-csl/our-leadership/mark-hill) |
 | — | Risk is overseen by the Audit & Risk Management Committee; no CRO listed on the leadership page | assumption | 45% | — | — |
+| — | Chief Information Security Officer | to research | 50% | — | — |

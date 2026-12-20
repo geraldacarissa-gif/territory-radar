@@ -9,3 +9,4 @@ _Generated. confirmed = official company source; verify = trade press, may be ou
 | Victoria Ledda | Group CIO (business technology) | confirmed | 80% | linkedin | [link](https://www.commbank.com.au/about-us/our-company/management/victoria-ledda.html) |
 | Rodrigo Castillo | Group CTO (engineering, security, AI) | confirmed | 85% | talks podcasts | [link](https://www.commbank.com.au/about-us/our-company/management/rodrigo-castillo.html) |
 | Andrew Hinchliff | Group Chief Risk Officer | verify | 55% | company news | [link](https://commbank.com.au/articles/newsroom/2024/10/elt-update.html) |
+| — | Chief Information Security Officer | to research | 50% | — | — |

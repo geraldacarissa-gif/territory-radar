@@ -1,3 +1,5 @@
+> The active seller's full catalog, proof points and per-role talking points are in `seller/<id>.json` (picked by `seller/config.json`). This file is the narrative for the OpenAI example.
+
 # What we sell (verify current details on openai.com before quoting)
 
 - **ChatGPT Enterprise / Business**: workspace-wide assistant, agents, plugins, admin and audit controls.

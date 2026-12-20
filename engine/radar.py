@@ -19,6 +19,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "engine"))
 import learning  # noqa: E402
+import seller as sellers  # noqa: E402
 
 # effect on (momentum, pain, disruption), half-life in days — mirrors context/signals.md
 SIGNALS = {
@@ -42,6 +43,7 @@ ROLE_SIGNALS = {
     "CIO / CTO": {"ai_strategy", "ai_vendor_chosen", "hiring", "incident", "ma_integration"},
     "Chief Digital Officer": {"incident", "ai_strategy", "new_exec", "hiring"},
     "Chief Risk Officer": {"regulator_action", "incident", "ai_vendor_chosen"},
+    "CISO": {"incident", "regulator_action", "ai_vendor_chosen", "ma_integration"},
 }
 LEVEL = {"high": 3, "medium": 2, "low": 1, "unknown": 0, "n/a": 0}
 HOURS_PER_FTE = 1700
@@ -120,7 +122,8 @@ def entry_point(acc, day, weights=None, rows=(), horizon=240):
     return None
 
 
-def score(acc, day, weights=None, rows=()):
+def score(acc, day, weights=None, rows=(), sell=None):
+    sell = sell or sellers.load()
     fit = sum(acc["fit"].values())
     now = phase_for(acc, day, weights, rows)
     view = learning.account_view(acc, rows, day)
@@ -128,15 +131,22 @@ def score(acc, day, weights=None, rows=()):
     engagement = view["engagement"] if view["engagement"] is not None else (
         round(50 + 50 * (sum(sents) / len(sents)), 1) if sents else 30.0)
     buy = 0.35 * fit + 0.35 * now["momentum"] + 0.20 * now["pain"] + 0.10 * engagement
-    if acc.get("incumbent_ai"):
+    rel = sellers.relationship(acc, sell)
+    if rel["relationship"] == "competitor_incumbent":
         buy -= 10
     depts = []
     for dpt in acc["departments"]:
         hrs = dpt["headcount"] * dpt["task_share"] * dpt["automatable"] * HOURS_PER_FTE
         depts.append({**dpt, "hours_saved": round(hrs), "fte_equiv": round(hrs / HOURS_PER_FTE, 1)})
+    fits = sellers.product_fit(acc, depts, sell, day, rel)
+    stakeholders = list(acc["stakeholders"])
+    for role in sellers.PERSONA_ROLES:
+        if role in sell.get("roles", {}) and not any(st["role"] == role for st in stakeholders):
+            stakeholders.append({"role": role, "title": "Chief Information Security Officer", "name": None, "name_status": "to research",
+                                 "source": None, "interest": 0.5, "activity": {}, "persona_only": True})
     fresh = [s for s in acc["signals"] if 0 <= (day - date.fromisoformat(s["date"])).days <= 45]
     people = []
-    for st in acc["stakeholders"]:
+    for st in stakeholders:
         act = st.get("activity", {})
         best = max(act, key=lambda k: LEVEL.get(act[k], 0)) if act else None
         if best and LEVEL.get(act[best], 0) == 0:
@@ -144,7 +154,7 @@ def score(acc, day, weights=None, rows=()):
         trig = [s for s in fresh if s["type"] in ROLE_SIGNALS.get(st["role"], set())]
         pv = view["people"].get(st["role"])
         learned = round(max(0.05, min(0.95, st["interest"] + 0.05 * pv["points"])), 2) if pv else None
-        people.append({**st, "learned_interest": learned, "do_not_contact": bool(pv and pv["dnc"]),
+        people.append({**st, "fit": sellers.stakeholder_fit(st, fits, sell), "learned_interest": learned, "do_not_contact": bool(pv and pv["dnc"]),
                        "touches": pv["touches"] if pv else 0, "activity_score": round(sum(LEVEL.get(v, 0) for v in act.values()) / (3 * max(len(act), 1)) * 100),
                        "best_channel": best, "triggers": trig})
     queue = [{"role": pp["role"], "signal": t["headline"], "date": t["date"]}
@@ -160,12 +170,19 @@ def score(acc, day, weights=None, rows=()):
         action = f"Window predicted to open {ep}: prepare the business case and warm introductions before then. " + action.replace("Low-touch content; scan monthly.", "Scan weekly until then.")
     if view["snooze_until"]:
         action = f"The customer asked you to come back on {view['snooze_until'].isoformat()}. Pause outreach until then. "
-    if acc.get("existing_openai_customer"):
-        action = "Existing OpenAI customer: route through the Account Director as an expansion play. " + action
+    existing = rel["relationship"] == "existing_customer"
+    if existing:
+        action = f"Existing {sell['seller_company']} customer: route through the account team as an expansion play. " + action
+    elif rel["relationship"] == "parent_customer":
+        action = f"Global parent already works with {sell['seller_company']}: go through the group relationship. " + action
+    play = (sell.get("accounts", {}).get(acc["slug"], {}).get("play")
+            or (acc.get("play") if sell["id"] == "openai" else None)  # hand-written plays in accounts.json are for the OpenAI example
+            or sellers.default_play(acc, fits, rel, sell))
     return {
         **{k: acc.get(k) for k in ("slug", "name", "demo", "vertical", "abn", "abn_source", "employees_anz",
                                     "employees_source", "revenue_aud", "revenue_note", "hq_australia", "hq_region",
-                                    "hq_global", "incumbent_ai", "departments_note", "play", "existing_openai_customer", "revenue_source", "assumed")},
+                                    "hq_global", "incumbent_ai", "departments_note", "revenue_source", "assumed")},
+        "play": play, "existing_customer": existing, "relationship": rel, "product_fit": fits[:4],
         "fit": fit, "buy_likelihood": round(max(0, min(100, buy)), 1), "engagement": engagement, **now,
         "entry_point": ep, "action": action,
         "signals": sorted(({**s_, "upcoming": s_["date"] > day.isoformat()} for s_ in acc["signals"]), key=lambda s: s["date"], reverse=True),
@@ -235,8 +252,9 @@ def write_profile(r):
          f"| Revenue | {rev}{tag('revenue')}" + (f" ([source]({r['revenue_source']}))" if r.get("revenue_source") else "") + " |",
          f"| Head office (AU) | {r['hq_australia']} |", f"| Regional | {r['hq_region']} |", f"| Global | {r['hq_global']} |",
          f"| Incumbent AI | {r.get('incumbent_ai') or 'None found'} |",
-         f"| Existing OpenAI customer | {'Yes' if r.get('existing_openai_customer') else 'No public evidence'} |",
+         f"| Relationship with seller | {r['relationship']['relationship'].replace('_', ' ')}{(' · ' + r['relationship']['note']) if r['relationship'].get('note') else ''} |",
          "", f"**Play:** {r.get('play') or '—'}", "",
+         "**Best-fit products:** " + "; ".join(f"{f['name']} ({f['score']})" for f in r["product_fit"][:3]), "",
          f"**Phase:** {r['phase']} · Timing {r['timing']} · Buy likelihood {r['buy_likelihood']} · Entry point {r['entry_point'] or 'none within 240 days'}", "",
          "## Signals", ""] + [f"- {s['date']} · {s['type'].replace('_', ' ')}{' (upcoming)' if s.get('upcoming') else ''}: {s['headline']} ([source]({s['source']}))" for s in r["signals"]]
     (d / "company.md").write_text("\n".join(L) + "\n")
@@ -252,6 +270,7 @@ def main():
     ap.add_argument("--interactions", default=str(ROOT / "private" / "interactions.csv"),
                     help="interaction log CSV (default private/interactions.csv, git-ignored)")
     ap.add_argument("--no-interactions", action="store_true", help="ignore the log and build the public dashboard")
+    ap.add_argument("--seller", help="seller id in seller/ (default: seller/config.json)")
     a = ap.parse_args()
     data = json.loads((ROOT / "data" / "accounts.json").read_text())
     day = date.fromisoformat(a.as_of or data.get("as_of") or date.today().isoformat())
@@ -260,10 +279,11 @@ def main():
         print("interaction log:", w)
     rows = learning.infer_silence(rows, day)
     weights = learning.learn_signal_weights(rows, data["accounts"], day)
-    results = sorted((score(x, day, weights, rows) for x in data["accounts"]), key=lambda r: (-r["timing"], -r["buy_likelihood"]))
+    sell = sellers.load(a.seller)
+    results = sorted((score(x, day, weights, rows, sell) for x in data["accounts"]), key=lambda r: (-r["timing"], -r["buy_likelihood"]))
     tasks = build_tasks(results, day)
     public = not rows
-    out = {"as_of": day.isoformat(), "accounts": results, "tasks": tasks, "learned_weights": weights,
+    out = {"as_of": day.isoformat(), "seller": sellers.summary(sell), "accounts": results, "tasks": tasks, "learned_weights": weights,
            "territory": territory_list(data["accounts"]),
            "interactions": {"mode": "public" if public else "private", "rows": len(rows)}}
     # A run that used the private log writes to private/ only, so customer interactions never reach GitHub Pages.

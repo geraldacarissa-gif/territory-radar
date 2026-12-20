@@ -1,0 +1,319 @@
+{
+  "id": "openai",
+  "name": "OpenAI (example seller)",
+  "seller_company": "OpenAI",
+  "as_of": "2026-12-20",
+  "tagline": "ChatGPT Enterprise, Codex, the API platform and Frontier agents",
+  "note": "Example catalog compiled from OpenAI's public pages and reputable press. Verify current details before quoting to a customer.",
+  "competitors": [
+    "Anthropic",
+    "Claude",
+    "Google",
+    "Gemini",
+    "Copilot",
+    "Microsoft"
+  ],
+  "self_names": [
+    "OpenAI",
+    "ChatGPT",
+    "Codex"
+  ],
+  "proof": [
+    {
+      "name": "SOC 2 Type 2 and SOC 3",
+      "scope": "API Platform, ChatGPT Enterprise, Edu and Team (2025 report)",
+      "source": "https://trust.openai.com/"
+    },
+    {
+      "name": "ISO/IEC 27001:2022 (with 27017, 27018, 27701)",
+      "scope": "API, ChatGPT Enterprise, ChatGPT Edu",
+      "source": "https://trust.openai.com/"
+    },
+    {
+      "name": "ISO/IEC 42001:2023 (AI management system)",
+      "scope": "Listed on the trust portal; scope not stated",
+      "source": "https://trust.openai.com/"
+    },
+    {
+      "name": "CSA STAR, GDPR, CCPA",
+      "scope": "Listed on the trust portal",
+      "source": "https://trust.openai.com/"
+    },
+    {
+      "name": "Data residency in Australia",
+      "scope": "ChatGPT Enterprise, ChatGPT Edu and the API Platform (announced 25 Nov 2025)",
+      "source": "https://openai.com/index/expanding-data-residency-access-to-business-customers-worldwide"
+    }
+  ],
+  "products": [
+    {
+      "id": "chatgpt-enterprise",
+      "name": "ChatGPT Enterprise",
+      "category": "workspace",
+      "primary_use_case": "Company-wide AI assistant for research, writing, analysis and agents, connected to company tools through plugins",
+      "functions": [
+        "service",
+        "servicing",
+        "complaints",
+        "claims",
+        "broker",
+        "finance",
+        "actuarial",
+        "legal",
+        "compliance",
+        "marketing",
+        "brand",
+        "sales",
+        "support office",
+        "corporate",
+        "people",
+        "payroll",
+        "merchandising",
+        "supplier",
+        "regulatory",
+        "medical",
+        "commercial",
+        "shared services",
+        "risk"
+      ],
+      "verticals": [
+        "all"
+      ],
+      "benefits": [
+        "Hours back across every knowledge-work function",
+        "Enterprise controls and data residency in Australia",
+        "One governed tool instead of shadow AI"
+      ],
+      "signal_affinity": [
+        "efficiency_target",
+        "earnings_up",
+        "new_exec",
+        "ai_strategy",
+        "regulator_action"
+      ],
+      "source": "https://openai.com/business/why-openai/enterprises/"
+    },
+    {
+      "id": "chatgpt-business",
+      "name": "ChatGPT Business",
+      "category": "workspace",
+      "primary_use_case": "Self-serve workspace for a team or division: a low-friction pilot before an enterprise rollout",
+      "functions": [
+        "marketing",
+        "brand",
+        "sales",
+        "commercial",
+        "merchandising"
+      ],
+      "verticals": [
+        "all"
+      ],
+      "benefits": [
+        "Start a pilot in days",
+        "Proves value in one team before an enterprise agreement"
+      ],
+      "signal_affinity": [
+        "hiring",
+        "growth_guidance"
+      ],
+      "source": "https://openai.com/business/why-openai/enterprises/"
+    },
+    {
+      "id": "codex",
+      "name": "Codex",
+      "category": "coding",
+      "primary_use_case": "Agentic software engineering: build features, fix bugs, modernise legacy code; job plug-ins extend it to analytics and other work",
+      "functions": [
+        "technology",
+        "engineering",
+        "r&d",
+        "woolie",
+        "data"
+      ],
+      "verticals": [
+        "all"
+      ],
+      "benefits": [
+        "Engineering throughput without adding headcount",
+        "Faster legacy modernisation and integration work"
+      ],
+      "signal_affinity": [
+        "hiring",
+        "ai_strategy",
+        "ma_integration",
+        "incident"
+      ],
+      "source": "https://openai.com/index/next-phase-of-enterprise-ai"
+    },
+    {
+      "id": "api-platform",
+      "name": "OpenAI API Platform",
+      "category": "platform",
+      "primary_use_case": "Models and agent tooling to build customer-facing and internal applications",
+      "functions": [
+        "contact",
+        "servicing",
+        "claims",
+        "underwriting",
+        "financial crime",
+        "scams",
+        "pharmacovigilance",
+        "donor",
+        "supply chain",
+        "planning"
+      ],
+      "verticals": [
+        "all"
+      ],
+      "benefits": [
+        "Automate high-volume, document-heavy processes",
+        "Australian data residency for regulated workloads"
+      ],
+      "signal_affinity": [
+        "ai_strategy",
+        "ma_integration",
+        "efficiency_target",
+        "incident"
+      ],
+      "source": "https://openai.com/business/why-openai/enterprises/"
+    },
+    {
+      "id": "frontier",
+      "name": "OpenAI Frontier",
+      "category": "agents",
+      "primary_use_case": "Enterprise platform to build, deploy and govern agents across company systems, with forward-deployed engineers (early access)",
+      "functions": [
+        "claims",
+        "underwriting",
+        "financial crime",
+        "complaints",
+        "contact",
+        "supply chain",
+        "pharmacovigilance",
+        "regulatory"
+      ],
+      "verticals": [
+        "all"
+      ],
+      "benefits": [
+        "Agents in production on systems of record, not just pilots",
+        "OpenAI engineers embedded to reach outcomes"
+      ],
+      "signal_affinity": [
+        "ma_integration",
+        "efficiency_target",
+        "ai_strategy",
+        "new_exec"
+      ],
+      "source": "https://www.techtarget.com/searchitoperations/news/366638800/OpenAI-Frontier-AI-agent-platform-targets-enterprises"
+    }
+  ],
+  "accounts": {
+    "commonwealth-bank-of-australia": {
+      "relationship": "existing_customer",
+      "note": "Already OpenAI's strategic banking partner in Australia",
+      "source": "https://www.cyberdaily.au/digital-transformation/14041-cba-bolsters-ai-investment-as-business-lending-sees-major-growth"
+    }
+  },
+  "roles": {
+    "CEO": {
+      "cares_about": [
+        "Visible wins in the first 100 days",
+        "Growth without adding headcount",
+        "Customer and regulator experience"
+      ],
+      "metric": "Revenue growth, cost-to-serve, customer outcomes",
+      "proof_points": [
+        "Public ANZ references such as Commonwealth Bank, Canva and Air New Zealand"
+      ],
+      "lead_products": [
+        "chatgpt-enterprise",
+        "frontier"
+      ]
+    },
+    "CFO": {
+      "cares_about": [
+        "Cost-to-serve and expense ratio",
+        "Measurable payback inside the financial year",
+        "Avoiding remediation headcount"
+      ],
+      "metric": "Opex, payback period, FTE capacity released",
+      "proof_points": [
+        "Seat-based ChatGPT Enterprise plus usage-based API: start small, scale on proven value"
+      ],
+      "lead_products": [
+        "chatgpt-enterprise",
+        "api-platform"
+      ]
+    },
+    "CIO / CTO": {
+      "cares_about": [
+        "Fits the existing stack and identity provider",
+        "Engineering throughput and legacy modernisation",
+        "No new shadow-AI sprawl"
+      ],
+      "metric": "Delivery velocity, platform consolidation, security posture",
+      "proof_points": [
+        "SSO, SCIM and admin controls",
+        "Available through cloud partners",
+        "Codex for legacy modernisation"
+      ],
+      "lead_products": [
+        "codex",
+        "api-platform",
+        "frontier"
+      ]
+    },
+    "Chief Digital Officer": {
+      "cares_about": [
+        "Customer and colleague experience",
+        "Speed from idea to production",
+        "Reusable AI building blocks"
+      ],
+      "metric": "Digital adoption, time-to-launch",
+      "proof_points": [
+        "API Platform and Frontier for customer-facing agents"
+      ],
+      "lead_products": [
+        "api-platform",
+        "frontier"
+      ]
+    },
+    "Chief Risk Officer": {
+      "cares_about": [
+        "Regulatory obligations and evidence for the regulator",
+        "Model risk and auditability",
+        "Remediation programs that actually close"
+      ],
+      "metric": "Open findings, complaint resolution times, control effectiveness",
+      "proof_points": [
+        "ISO/IEC 42001 AI management system",
+        "SOC 2 Type 2",
+        "Australian data residency"
+      ],
+      "lead_products": [
+        "chatgpt-enterprise",
+        "api-platform"
+      ]
+    },
+    "CISO": {
+      "cares_about": [
+        "Certified controls: ISO 27001, ISO 42001, SOC 2",
+        "Data residency and no training on company data",
+        "Identity (SSO/SCIM), audit logs and governing shadow AI",
+        "Faster security operations and code review"
+      ],
+      "metric": "Risk accepted vs mitigated, audit findings, time to remediate",
+      "proof_points": [
+        "ISO/IEC 27001:2022 with 27017/27018/27701",
+        "ISO/IEC 42001:2023",
+        "SOC 2 Type 2 and SOC 3, CSA STAR",
+        "Australian data residency for Enterprise and API"
+      ],
+      "lead_products": [
+        "chatgpt-enterprise",
+        "codex"
+      ]
+    }
+  }
+}
