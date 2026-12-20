@@ -157,7 +157,7 @@ button{font:inherit;font-size:12px;background:var(--surface-1);color:var(--text-
   </div>
 
   <div id="detail"></div>
-  <p class="muted">Built as a portfolio beta. All five accounts use public sources linked on each signal; departmental splits and time-saved inputs are stated assumptions. Personas use public, professional information only. <b>confirmed</b> = named in an official company source; <b>verify</b> = named in trade press, may have changed; <b>assumption</b> = not found. Interest and activity levels are estimates.</p>
+  <p class="muted">Built as a portfolio beta. All five accounts use public sources linked on each signal; departmental splits and time-saved inputs are stated assumptions. Personas use public, professional information only. <b>confirmed</b> = named on the company's own site; <b>verify</b> = named in recent trade press; <b>unconfirmed</b> = only an old mention, shown as "last public name"; <b>not published</b> = the company names no one. Every fact shows its source, the source's publication date where it has one, and the date it was last checked. "Relevance" estimates how well the offer fits a role's stated priorities; it is not a rating of the person.</p>
 </div>
 <div class="tip" id="tip"></div>
 </div>
@@ -239,22 +239,24 @@ function select(i){
   [...rows.children].forEach((r, j) => r.classList.toggle("sel", i === j));
   const a = DATA.accounts[i];
   const maxH = Math.max(...a.departments.map(d => d.hours_saved));
+  const SR = a.sources || {};
+  const stamp = k => { const x = SR[k]; if (!x) return ""; return ` <span class="muted">${x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">source</a> · ` : "no public source · "}${x.published ? "published " + esc(x.published) + " · " : ""}checked ${esc(x.checked)}</span>`; };
   const src = (label, url) => url && url.startsWith("http") ? `${esc(label)} <a href="${esc(url)}" target="_blank" rel="noopener">source</a>` : esc(label ?? "—");
   document.getElementById("detail").innerHTML = `
   <div class="card">
-    <h2>${esc(a.name)} ${a.demo ? '<span class="chip">fictional demo</span>' : ''} ${{existing_customer: '<span class="chip h">Existing customer · expansion</span>', parent_customer: '<span class="chip h">Parent is a customer · expansion</span>', competitor_incumbent: '<span class="chip warn">Competing AI vendor in account</span>'}[a.relationship?.relationship] || ""}</h2>
-    ${a.play ? `<p style="margin:-4px 0 14px"><b>Play:</b> ${esc(a.play)}</p>` : ""}
+    <h2>${esc(a.name)} ${a.demo ? '<span class="chip">fictional demo</span>' : ''} ${{existing_customer: '<span class="chip h">Existing customer · expansion</span>', parent_customer: '<span class="chip h">Parent is a customer · expansion</span>', competitor_incumbent: '<span class="chip warn">Uses another AI vendor</span>'}[a.relationship?.relationship] || ""}</h2>
+    ${a.play ? `<p style="margin:-4px 0 14px"><b>Play:</b> ${esc(a.play)}${a.play_source ? ` <a href="${esc(a.play_source)}" target="_blank" rel="noopener">source</a>` : ""}</p>` : ""}
     <div class="grid2">
       <div>
         <h3>Company profile</h3>
         <dl class="kv">
-          <dt>ABN</dt><dd>${src(a.abn, a.abn_source)}</dd>
-          <dt>Employees</dt><dd>${a.employees_anz ? fmt(a.employees_anz) : '<span class="chip warn">assumption</span>'} <span class="muted">${esc(a.employees_source || "")}</span></dd>
+          <dt>ABN</dt><dd>${esc(a.abn)}${stamp("abn") || (a.abn_source ? ` <a href="${esc(a.abn_source)}" target="_blank" rel="noopener">source</a>` : "")}</dd>
+          <dt>Employees</dt><dd>${a.employees_anz ? fmt(a.employees_anz) : '<span class="chip warn">assumption</span>'} <span class="muted">${esc(String(a.employees_source || "").replace(/:?\s*https?:\/\/\S+/g, ""))}</span>${stamp("employees")}</dd>
           <dt>Revenue</dt><dd>${a.revenue_aud ? "A$" + fmt(Math.round(a.revenue_aud / 1e6)) + "m " : ""}<span class="muted">${esc(a.revenue_note || "")}</span> ${a.revenue_source ? `<a href="${esc(a.revenue_source)}" target="_blank" rel="noopener">source</a>` : ""} ${(a.assumed || []).includes("revenue") ? '<span class="chip warn">assumption</span>' : ""}</dd>
-          <dt>Head office (AU)</dt><dd>${esc(a.hq_australia)}</dd>
-          <dt>Regional</dt><dd>${esc(a.hq_region)}</dd>
+          <dt>Head office (AU)</dt><dd>${esc(a.hq_australia)}${stamp("hq")}</dd>
+          <dt>Regional</dt><dd>${esc(a.hq_region)}${stamp("region")}</dd>
           <dt>Global</dt><dd>${esc(a.hq_global)}</dd>
-          <dt>Incumbent AI</dt><dd>${esc(a.incumbent_ai || "None found")}</dd>
+          <dt>AI vendors in use</dt><dd>${esc(a.incumbent_ai || "None found in public sources")}${stamp("incumbent")}</dd>
           <dt>Fit score</dt><dd>${a.fit} / 100</dd>
         </dl>
       </div>
@@ -283,7 +285,7 @@ function select(i){
   <div class="grid2">
     <div class="card">
       <h2>Signals</h2>
-      <ul class="sig">${a.signals.map(s => `<li><span>${s.date}</span><span><span class="type">${s.type.replace(/_/g, " ")}${s.upcoming ? " · upcoming" : ""}</span>${esc(s.headline)} ${s.source.startsWith("http") ? `<a href="${esc(s.source)}" target="_blank" rel="noopener">source</a>` : ""}</span></li>`).join("")}</ul>
+      <ul class="sig">${a.signals.map(s => `<li><span>${s.date}</span><span><span class="type">${s.type.replace(/_/g, " ")}${s.upcoming ? " · upcoming" : ""}</span>${esc(s.headline)} ${s.source.startsWith("http") ? `<a href="${esc(s.source)}" target="_blank" rel="noopener">source</a>` : ""} <span class="muted">· checked ${esc(s.checked || DATA.as_of)}</span></span></li>`).join("")}</ul>
     </div>
     <div class="card">
       <h2>Draft queue <span class="muted">(fresh signals routed to the right executive)</span></h2>
@@ -299,12 +301,14 @@ function select(i){
     <h2>C-suite map</h2>
     <div class="grid3">${a.stakeholders.map(p => `
       <div class="person">
-        <b>${esc(p.name || (p.persona_only ? "Persona (name to research)" : "Name not found"))}</b> <span class="chip ${p.name_status === "confirmed" ? "h" : "warn"}">${esc(p.name_status || "")}</span>
-        <div class="muted">${esc(p.title || p.role)} ${p.source ? `· <a href="${esc(p.source)}" target="_blank" rel="noopener">source</a>` : ""}</div>
+        <b>${esc(p.name || (p.persona_only ? "Persona (name to research)" : p.last_known ? "Name not confirmed" : "Not published"))}</b> <span class="chip ${p.name_status === "confirmed" ? "h" : "warn"}">${esc(p.name_status || "")}</span>
+        <div class="muted">${esc(p.title || p.role)}</div>
+        ${p.last_known ? `<div class="muted">Last public name: ${esc(p.last_known)}. Not confirmed as current.</div>` : ""}
+        <div class="muted">${p.source ? `<a href="${esc(p.source)}" target="_blank" rel="noopener">source</a> · ` : "no public source · "}${p.source_published ? "published " + esc(p.source_published) : "undated page"} · checked ${esc(p.checked || DATA.as_of)}</div>
         ${p.do_not_contact ? '<div><span class="chip warn">do not contact</span></div>' : ""}
-        <div class="dial"><div class="lbl"><span>Interest probability <span class="muted">(${p.learned_interest != null ? "learned from " + p.touches + " touches" : "estimate"})</span></span><span class="num">${Math.round((p.learned_interest ?? p.interest) * 100)}%${p.learned_interest != null && p.learned_interest !== p.interest ? ` <span class="muted">was ${Math.round(p.interest * 100)}%</span>` : ""}</span></div><div class="track"><div class="fill" style="width:${(p.learned_interest ?? p.interest) * 100}%"></div></div></div>
+        <div class="dial"><div class="lbl"><span>Relevance of the offer <span class="muted">(${p.learned_interest != null ? "learned from " + p.touches + " touches" : "estimate"})</span></span><span class="num">${Math.round((p.learned_interest ?? p.interest) * 100)}%${p.learned_interest != null && p.learned_interest !== p.interest ? ` <span class="muted">was ${Math.round(p.interest * 100)}%</span>` : ""}</span></div><div class="track"><div class="fill" style="width:${(p.learned_interest ?? p.interest) * 100}%"></div></div></div>
         <div class="chips">${Object.entries(p.activity).map(([k, v]) => `<span class="chip ${v === "high" ? "h" : ""}">${k.replace(/_/g, " ")}: ${v}</span>`).join("")}</div>
-        <div class="muted">Best channel: <b>${esc((p.best_channel || "—").replace(/_/g, " "))}</b> · public activity ${p.activity_score}/100 <span class="muted">(estimate)</span></div>
+        <div class="muted">Publishes professionally via: <b>${esc((p.best_channel || "—").replace(/_/g, " "))}</b> <span class="muted">(estimate)</span></div>
         ${p.triggers.length ? `<div class="muted" style="margin-top:6px">Trigger: ${esc(p.triggers[0].headline)}</div>` : ""}
         ${p.fit ? `<div style="margin-top:8px;padding-top:8px;border-top:1px solid var(--grid);font-size:13px">
           <div><b>Lead with:</b> ${esc(p.fit.lead_product || "—")}${p.fit.benefit ? ` <span class="muted">· ${esc(p.fit.benefit)}</span>` : ""}</div>

@@ -49,9 +49,10 @@ def relationship(acc, seller):
         return {"relationship": "existing_customer", "note": "Public evidence of an existing customer relationship", "source": None}
     inc = (acc.get("incumbent_ai") or "").lower()
     if any(n.lower() in inc for n in seller.get("self_names", [])):
-        return {"relationship": "existing_customer", "note": acc.get("incumbent_ai"), "source": None}
+        return {"relationship": "existing_customer", "note": acc.get("incumbent_ai"), "source": (acc.get("sources", {}).get("incumbent") or {}).get("url")}
+    src = (acc.get("sources", {}).get("incumbent") or {}).get("url")
     if any(c.lower() in inc for c in seller.get("competitors", [])):
-        return {"relationship": "competitor_incumbent", "note": acc.get("incumbent_ai"), "source": None}
+        return {"relationship": "competitor_incumbent", "note": acc.get("incumbent_ai"), "source": src}
     return {"relationship": "none", "note": None, "source": None}
 
 
@@ -81,7 +82,7 @@ def product_fit(acc, departments, seller, day, rel):
             top = max(sigs, key=lambda s: s["date"])
             why.append(f"timely: {top['type'].replace('_', ' ')} ({top['date']})")
         if penalty:
-            why.append("a competing AI vendor is already in the account: position as complementary")
+            why.append("the account already uses another AI vendor: position as complementary")
         out.append({"id": p["id"], "name": p["name"], "category": p.get("category"), "score": score,
                     "primary_use_case": p["primary_use_case"], "benefits": p.get("benefits", []), "why": why,
                     "hours_in_scope": round(sum(d["hours_saved"] for d in matched)), "source": p.get("source")})
@@ -109,7 +110,7 @@ def default_play(acc, fits, rel, seller):
         top = next((f for f in fits if f.get("category") != "workspace"), top)
     lead = {"existing_customer": f"Expansion: coordinate with the {seller['seller_company']} account team before any outreach. ",
             "parent_customer": f"The global parent already works with {seller['seller_company']}: expand into local use cases through the group relationship. ",
-            "competitor_incumbent": "A competing AI vendor is already in the account: lead with a complementary use case, not a displacement. "}.get(rel["relationship"], "")
+            "competitor_incumbent": "The account already uses another AI vendor: lead with a complementary use case, not a displacement. "}.get(rel["relationship"], "")
     return f"{lead}Lead with {top['name']}" + (f" ({top['why'][0]})" if top["why"] else "") + "."
 
 

@@ -106,8 +106,8 @@ flowchart LR
 
 Each account has a generated `company.md` (ABN, employees, revenue, AU/regional/global HQ, signals) and
 `stakeholders.md` (named executives with a source link and a status: **confirmed** from the company's own pages,
-**verify** from trade press, **assumption** if not found), plus a hand-written `triggers.md` with Challenger ROI per executive.
-Company totals are reported figures with sources. Department splits are marked reported or estimate one by one; interest probabilities and activity levels are estimates and are labelled that way.
+**verify** from recent trade press, **unconfirmed** when only an old mention exists (shown as "last public name"), **not published** when the company names no one), plus a hand-written `triggers.md` with Challenger ROI per executive.
+Company totals are reported figures with sources. Department splits are marked reported or estimate one by one; relevance estimates and publishing channels are estimates and labelled that way. Every fact shows its source, the source's publication date and the date it was checked.
 
 ## What the phases mean
 
