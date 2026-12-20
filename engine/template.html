@@ -47,7 +47,7 @@ a{color:var(--series-1)}
 .chip{font-size:11px;border:1px solid var(--border);border-radius:6px;padding:1px 6px;color:var(--text-secondary)}
 .chip.h{color:var(--text-primary);border-color:var(--series-1)}
 .chip.warn{color:var(--text-primary);border-color:var(--serious)}
-.bars .row{display:grid;grid-template-columns:200px 1fr 90px;gap:10px;align-items:center;padding:5px 0;position:relative}
+.bars .row{display:grid;grid-template-columns:300px 1fr 90px;gap:10px;align-items:center;padding:5px 0;position:relative}
 .bars .bar{height:14px;background:var(--series-1);border-radius:0 4px 4px 0;min-width:2px}
 .bars .row:hover{background:var(--accent-soft)}
 .tip{position:fixed;pointer-events:none;background:var(--surface-1);border:1px solid var(--border);border-radius:8px;padding:8px 10px;font-size:12px;box-shadow:0 4px 16px rgba(0,0,0,.12);display:none;max-width:280px;z-index:9}
@@ -88,6 +88,15 @@ button{font:inherit;font-size:12px;background:var(--surface-1);color:var(--text-
       <tbody id="rows"></tbody>
     </table>
     <p class="muted" style="margin:10px 0 0">Select a row for the account profile.</p>
+  </div>
+
+  <div class="card">
+    <h2>Territory at a glance <span class="muted">· reported public figures</span></h2>
+    <table>
+      <thead><tr><th>Account</th><th>Employees</th><th>Revenue (latest reported)</th><th>Head office</th><th>Named executives</th></tr></thead>
+      <tbody id="glance"></tbody>
+    </table>
+    <p class="muted" style="margin:10px 0 0">Every figure links to its public source. Anything a company doesn't publish is marked rather than estimated.</p>
   </div>
 
   <div class="card">
@@ -197,6 +206,16 @@ document.getElementById("imode").innerHTML = IM.mode === "private"
   ? `<b>Private view.</b> Scores include ${IM.rows} logged interactions. This file lives in <code>private/</code> and is never published.`
   : `<b>Public view.</b> Interactions are customer information, so this published page never includes them. The team's log lives in <code>private/interactions.csv</code> (git-ignored), and running the radar locally produces a private dashboard with the learning applied.`;
 
+const srcOf = t => { const m = String(t || "").match(/https?:\/\/\S+/); return m ? m[0] : null; };
+document.getElementById("glance").innerHTML = DATA.accounts.map(a => {
+  const es = srcOf(a.employees_source), rs = a.revenue_source;
+  const named = a.stakeholders.filter(p => p.name), conf = named.filter(p => p.name_status === "confirmed").length;
+  return `<tr><td><b>${esc(a.name)}</b></td>
+    <td>${a.employees_anz ? fmt(a.employees_anz) : '<span class="chip warn">not published</span>'} ${es ? `<a href="${esc(es)}" target="_blank" rel="noopener" class="muted">source</a>` : ""}<br><span class="muted">${esc(String(a.employees_source || "").replace(/:?\s*https?:\/\/\S+/g, "").slice(0, 90))}</span></td>
+    <td>${a.revenue_aud ? "A$" + fmt(Math.round(a.revenue_aud / 1e6)) + "m" : ""} <span class="muted">${esc(String(a.revenue_note || "").slice(0, 110))}</span> ${rs ? `<a href="${esc(rs)}" target="_blank" rel="noopener" class="muted">source</a>` : ""}</td>
+    <td class="muted">${esc(String(a.hq_australia || "").split("(")[0])}</td>
+    <td>${named.length} of ${a.stakeholders.length} <span class="muted">(${conf} confirmed)</span></td></tr>`;
+}).join("");
 const S = DATA.seller || {};
 document.getElementById("sellername").textContent = S.name ? "· selling " + S.name : "";
 document.getElementById("sellerline").innerHTML = S.name ? `Seller: <b>${esc(S.seller_company)}</b> (${esc(S.tagline || "")}). Swap the seller in <code>seller/config.json</code> and the product fit, executive talking points and proof points are rebuilt for the new catalog.` : "";
@@ -296,10 +315,10 @@ function select(i){
   </div>
 
   <div class="card">
-    <h2>Time saved by department <span class="chip warn">assumption</span> <span class="muted">· ${fmt(a.hours_saved_total)} hours a year ≈ ${fmt(Math.round(a.hours_saved_total / 1700))} FTE</span></h2>
+    <h2>Time saved by department <span class="chip warn">modelled</span> <span class="muted">· ${fmt(a.hours_saved_total)} hours a year ≈ ${fmt(Math.round(a.hours_saved_total / 1700))} FTE</span></h2>
     <div class="bars">${a.departments.map(d => `
-      <div class="row" data-tip="<b>${esc(d.name)}</b><br>${esc(d.use_case)}<br>${fmt(d.headcount)} staff × ${Math.round(d.task_share * 100)}% of time × ${Math.round(d.automatable * 100)}% automatable × 1,700 h<br><b>${fmt(d.hours_saved)} h/yr (${d.fte_equiv} FTE)</b>">
-        <span>${esc(d.name)}<br><span class="muted">${esc(d.use_case)}</span></span>
+      <div class="row" data-tip="<b>${esc(d.name)}</b><br>${esc(d.use_case)}<br>${fmt(d.headcount)} staff (${d.basis === "reported" ? "reported" : "estimate"}) × ${Math.round(d.task_share * 100)}% of time (estimate) × ${Math.round(d.automatable * 100)}% automatable (estimate) × 1,700 h<br>${esc(d.basis_note || "")}<br><b>${fmt(d.hours_saved)} h/yr (${d.fte_equiv} FTE)</b>">
+        <span>${esc(d.name)} <span class="chip ${d.basis === "reported" ? "h" : "warn"}">${fmt(d.headcount)} staff · ${d.basis === "reported" ? "reported" : "estimate"}</span>${d.basis_source ? ` <a href="${esc(d.basis_source)}" target="_blank" rel="noopener" class="muted">source</a>` : ""}<br><span class="muted">${esc(d.use_case)}</span></span>
         <div class="bar" style="width:${d.hours_saved / maxH * 100}%"></div>
         <span class="num">${fmt(d.hours_saved)} h</span>
       </div>`).join("")}</div>

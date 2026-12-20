@@ -107,7 +107,7 @@ flowchart LR
 Each account has a generated `company.md` (ABN, employees, revenue, AU/regional/global HQ, signals) and
 `stakeholders.md` (named executives with a source link and a status: **confirmed** from the company's own pages,
 **verify** from trade press, **assumption** if not found), plus a hand-written `triggers.md` with Challenger ROI per executive.
-Departmental headcounts, interest probabilities and activity levels are estimates and are labelled that way.
+Company totals are reported figures with sources. Department splits are marked reported or estimate one by one; interest probabilities and activity levels are estimates and are labelled that way.
 
 ## What the phases mean
 
@@ -316,7 +316,7 @@ In Claude Code or Codex, open the folder and ask: `import territory`, `scan all`
 - Drafts only. A person approves every message.
 
 ## Limits of the beta
-Scores are heuristics with stated weights, not a trained model. Departmental headcounts are illustrative.
+Scores are heuristics with stated weights, not a trained model. Company totals (employees, revenue) are reported figures with sources; where a company publishes a function's size it's used and marked *reported* (e.g. CBA's 16,000+ customer-facing staff, Woolworths' ~10,000 support-office staff), and every other department split is marked *estimate*. Time-share and automatable percentages are always estimates.
 Engagement starts at a neutral baseline until real interactions are logged (mock role-plays stay in the git-ignored `private/` folder).
 The learning loop uses transparent rules and slow-moving weights, not a trained model; with a few weeks of real
 outcomes the weights become meaningful. Email classification uses phrase rules and can be wrong, so check new rows.
