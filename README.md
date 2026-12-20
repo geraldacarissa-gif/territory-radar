@@ -38,6 +38,26 @@ first date each account reaches **Engage now**.
 
 See **[What the phases mean](#what-the-phases-mean)** below.
 
+## Two dashboards: public and private
+
+The radar builds two versions of the same dashboard, on purpose:
+
+| | Public dashboard | Private dashboard |
+|---|---|---|
+| **Where** | `docs/index.html` (what GitHub Pages publishes) | `private/index.html` (only on your computer) |
+| **Built from** | Public research only: company profiles, news signals, named executives, product fit, timing scores | Everything in the public one, **plus** your interaction log and email-connector outcomes |
+| **Shows** | Phases, entry points and tasks driven by public signals | Phases and tasks re-ranked by what actually happened: replies, meetings, silence, "not now", learned stakeholder interest and signal weights |
+| **Who sees it** | Anyone with the link (when the repository is public) | Only you; the `private/` folder is git-ignored and never committed |
+
+**Why the split:** the repository is designed to be shareable as a portfolio, but your outreach activity is customer
+information (who you contacted, who replied, who said "not now"). Keeping it in a separate, git-ignored dashboard
+means you can publish the tool without ever publishing your pipeline. The engine enforces it: a run that reads
+`private/interactions.csv` writes only to `private/` and never touches `docs/`, and the daily GitHub job builds the
+public page with `--no-interactions`.
+
+**How to open each:** the public one is your GitHub Pages link (or `docs/index.html`). For the private one, download
+the repository, add your log to `private/interactions.csv`, run `python engine/radar.py`, and open `private/index.html`.
+
 ## Architecture: four context layers
 
 Modelled on a layered "AI operations system" pattern. The agent loads a small
