@@ -69,7 +69,15 @@ def _decay(age, hl):
     return 0.5 ** (max(age, 0) / hl)
 
 
-def load(path, accounts):
+def rel_date(v, today=None):
+    """Parse YYYY-MM-DD, or T-12 / T+30 (days relative to `today`, used by the sample data so it never goes stale)."""
+    v = (v or "").strip()
+    if v[:2] in ("T-", "T+") and today:
+        return today + timedelta(days=int(v[1:]))
+    return date.fromisoformat(v)
+
+
+def load(path, accounts, today=None):
     """Read the log; map account names to slugs; drop unknown outcomes/accounts with a warning."""
     path = Path(path)
     if not path.exists():
@@ -90,7 +98,9 @@ def load(path, accounts):
                 warnings.append(f"line {n}: unknown outcome '{r.get('outcome')}'")
                 continue
             try:
-                d = date.fromisoformat(r["date"])
+                d = rel_date(r["date"], today)
+                if r.get("revisit_on"):
+                    r["revisit_on"] = rel_date(r["revisit_on"], today).isoformat()
             except ValueError:
                 warnings.append(f"line {n}: bad date '{r['date']}'")
                 continue
@@ -213,7 +223,7 @@ def tasks_for(acc_result, view, day):
                 since = (day - ref["date"]).days
                 if since >= FOLLOW_UP_AFTER:
                     best = (by_role.get(role) or {}).get("best_channel")
-                    untried = [c for c in ([best] if best else []) + CHANNELS if c and c not in p["channels"]]
+                    untried = [c for c in ([best] if best in CHANNELS else []) + CHANNELS if c and c not in p["channels"]]
                     via = untried[0].replace("_", " ") if untried else "a different angle"
                     add(65, f"Follow up via {via}", f"No reply {since} days after your {ref.get('channel') or 'last'} touch on {ref['date'].isoformat()}.", role)
     return T

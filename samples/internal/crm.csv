@@ -1,0 +1,6 @@
+account,stage,amount_aud,owner_sdr,owner_ae,next_step,next_step_due,last_updated,note
+Woolworths Group,Discovery,450000,SDR A,AE 1,Send security pack and confirm discovery agenda,T+2,T-5,[SAMPLE] Sourced by SDR via referral
+Commonwealth Bank of Australia,Prospecting,0,SDR B,AE 2,Switch from CFO to CISO track,T+3,T-9,[SAMPLE] No opportunity yet
+AIG Australia Limited,Qualification,180000,SDR A,AE 1,Scope a claims-notes pilot that complements group tooling,T+6,T-14,[SAMPLE] Incumbent objection logged at group level
+CSL Limited,Nurture,0,SDR B,AE 2,Re-engage after planning cycle,T+45,T-21,[SAMPLE] Customer asked to revisit
+mars-australia,Prospecting,0,SDR C,AE 2,Wait for integration to settle; monitor,T+20,T-8,[SAMPLE] Two touches no reply

@@ -1,0 +1,18 @@
+date,account,role,channel,outcome,note,revisit_on,ref
+T-30,Woolworths Group,Chief Digital Officer,linkedin,outreach_sent,[SAMPLE] Shared a retail AI benchmark tied to the public Olive announcement,,sample-01
+T-26,Woolworths Group,Chief Digital Officer,linkedin,neutral_reply,[SAMPLE] Asked how other retailers measure agent deflection,,sample-02
+T-18,Woolworths Group,CIO / CTO,email,outreach_sent,[SAMPLE] Trigger email on the efficiency programme,,sample-03
+T-12,Woolworths Group,CIO / CTO,referral,positive_reply,[SAMPLE] Open to a 30-minute session; wants a security pack first,,sample-04
+T-5,Woolworths Group,CIO / CTO,meeting,meeting_booked,[SAMPLE] Discovery call booked with the AE,,sample-05
+T-40,Commonwealth Bank of Australia,CFO,email,outreach_sent,[SAMPLE] Productivity business case for finance teams,,sample-06
+T-28,Commonwealth Bank of Australia,CFO,email,outreach_sent,[SAMPLE] Follow-up with a peer-bank proof point,,sample-07
+T-16,Commonwealth Bank of Australia,CFO,phone,outreach_sent,[SAMPLE] Voicemail,,sample-08
+T-9,Commonwealth Bank of Australia,CISO,email,outreach_sent,[SAMPLE] Data residency and certification summary,,sample-09
+T-35,AIG Australia Limited,Chief Risk Officer,email,outreach_sent,[SAMPLE] Regulatory remediation angle,,sample-10
+T-31,AIG Australia Limited,Chief Risk Officer,email,objection_incumbent,[SAMPLE] Group already standardised on another vendor for underwriting,,sample-11
+T-20,AIG Australia Limited,CIO / CTO,linkedin,outreach_sent,[SAMPLE] Complementary use case for claims operations,,sample-12
+T-14,AIG Australia Limited,CIO / CTO,linkedin,positive_reply,[SAMPLE] Interested in a claims-notes pilot that sits beside the group tooling,,sample-13
+T-25,CSL Limited,CFO,email,outreach_sent,[SAMPLE] Efficiency programme angle,,sample-14
+T-21,CSL Limited,CFO,email,not_now,[SAMPLE] Restructure in progress; come back after the new financial year plan,T+45,sample-15
+T-22,mars-australia,CIO / CTO,email,outreach_sent,[SAMPLE] Integration-period productivity offer,,sample-16
+T-8,mars-australia,CIO / CTO,linkedin,outreach_sent,[SAMPLE] Second touch,,sample-17
