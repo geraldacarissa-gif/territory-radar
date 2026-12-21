@@ -224,7 +224,12 @@ account for OpenAI and an *expansion through the group* account for Anthropic.
 
 ## Daily refresh
 
-The **Territory radar** GitHub Action runs **every day at 07:17 Sydney time**:
+> **Status: paused.** The scheduled job is switched off (Actions → Territory radar shows *Disabled*) and the API key
+> has been removed, after one month's research and scans went past the planned budget. The dashboard on this page is
+> the last good build and is still dated and sourced. Nothing calls a paid API until the owner turns it back on.
+> See **Spend safety** below before you do.
+
+When it is on, the **Territory radar** GitHub Action runs **every day at 07:17 Sydney time**:
 
 1. Researches any company in `territory/*.csv` that isn't profiled yet.
 2. Scans the web for new company signals from the last two days (earnings, M&A, new executives, regulator
@@ -235,6 +240,21 @@ The **Territory radar** GitHub Action runs **every day at 07:17 Sydney time**:
 Steps 1 and 2 need the `OPENAI_API_KEY` secret; without it, step 3 still runs daily (timing still moves as signals
 age and windows open). Run it any time from **Actions → Territory radar → Run workflow**. Locally, run
 `python engine/refresh.py --days 2 && python engine/radar.py` each morning, or schedule it with cron / Task Scheduler.
+
+### Spend safety: set a hard cap before you switch it on
+
+Research and news scans call the OpenAI API, so they cost money. A loose limit is easy to overshoot, because the
+provider checks usage with a delay. To make the tool stop when the money stops:
+
+1. **Prepaid credit only, auto-recharge off.** platform.openai.com → **Settings → Billing**: buy a small credit
+   (e.g. US$10) and turn **auto recharge off**. When the credit runs out, calls fail instead of billing you.
+2. **Project budget.** Put the key in its own project and set a monthly budget for it under **Settings → Limits**.
+3. **Keep a margin.** Usage is counted with a lag, so set the cap a little below what you are willing to spend.
+4. **Switch it back on deliberately.** Add the `OPENAI_API_KEY` secret again, then **Actions → Territory radar →
+   ⋯ → Enable workflow**. Run it once by hand (**Run workflow**) and check the spend before leaving the schedule on.
+
+Without a key the engine still works: `python engine/radar.py` re-scores every account from the data already in
+the repository, and Claude Code or Codex can research a company with their own web search (`add account <company>`).
 
 ## See the organisations in your territory
 
@@ -301,7 +321,9 @@ Sales Navigator exports, and Slack to post the morning task list to the team.
 |---|---|---|
 | Turn on GitHub Pages (main, `/docs`) | Repository **Settings → Pages** | The public dashboard link |
 | Workflow permissions: Read and write | **Settings → Actions → General** | The daily job can save its results |
+| Set a hard spend cap (prepaid credit, auto-recharge off) | platform.openai.com **Settings → Billing / Limits** | The job stops when the credit stops (see **Spend safety**) |
 | Add `OPENAI_API_KEY` secret | **Settings → Secrets and variables → Actions** | Research for queued companies and the daily news scan |
+| Enable the workflow (currently disabled) | **Actions → Territory radar → ⋯ → Enable workflow** | The daily refresh runs again |
 | Optional: add a `SELLER` variable (e.g. `anthropic`) | **Settings → Secrets and variables → Actions → Variables** | Sell a different product without editing files |
 | Run **Actions → Territory radar → Run workflow** | **Actions** tab | First research run; queued organisations become profiled |
 | Add `private/crm.csv` and `private/interactions.csv`, run `python engine/radar.py` | Your computer (Python 3.10+) | The dashboard with your real pipeline and interactions, in `private/index.html` |
@@ -328,6 +350,7 @@ committed and the daily job can learn from it in the cloud.
 6. **Optional: switch on research.** Create an API key at platform.openai.com, then in the repository
    **Settings → Secrets and variables → Actions → New repository secret**: name `OPENAI_API_KEY`, paste the key.
    Optionally add a variable `OPENAI_MODEL` (default `gpt-5.5`). Never paste the key anywhere else.
+   Set a hard spend cap first (see **Spend safety**).
 7. **Test it.** **Actions → Territory radar → Run workflow**. A green tick means it worked.
 
 ## Run it locally
