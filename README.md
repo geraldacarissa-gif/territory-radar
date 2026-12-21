@@ -99,16 +99,38 @@ core every session and only goes deeper when a task needs it.
 
 ```mermaid
 flowchart LR
-  A[Layer 1: Core context<br/>context/*.md] --> B[Layer 1b: Company profile<br/>accounts/slug/company.md<br/>stakeholders/*.md]
-  B --> C[Layer 2: Persona triggers<br/>Challenger ROI, drafts]
-  C --> D[Engine<br/>engine/radar.py]
-  E[Layer 3: Connectors<br/>web search, email, Slack, CRM] --> B
-  F[Layer 4: Skills<br/>skills/00–09] --> B & C
-  H[Internal inputs<br/>private/ CRM + interactions<br/>or samples/internal/] --> L[Learning loop<br/>engine/learning.py] --> D
-  E --> H
-  D --> G[Dashboard with sample internal data<br/>docs/index.html, published]
-  D --> P[Same dashboard with your real data<br/>private/index.html, never committed]
+  subgraph IN1["Input 1: public research (blue tag)"]
+    W[Layer 3 connector: web search<br/>announcements, results, filings] --> B[Layer 1b: company profiles + C-suite<br/>data/accounts.json<br/>source and date on every fact]
+  end
+  subgraph IN2["Input 2: internal input (purple tag)"]
+    EM[Email outcomes<br/>connector, no content stored]
+    N[Interaction notes<br/>interactions.csv]
+    CRM[CRM pipeline + MEDDPICC<br/>crm.csv]
+  end
+  subgraph AG[How the agent thinks]
+    A[Layer 1: core context<br/>+ seller catalog]
+    F[Layer 4: skills 00-10]
+    C[Layer 2: persona triggers<br/>Challenger, MEDDPICC]
+  end
+  B --> C
+  A --> C
+  F --> C
+  B --> D[Engine<br/>engine/radar.py<br/>scores, timing, tasks]
+  C --> D
+  EM --> L[Learning loop<br/>engine/learning.py]
+  N --> L
+  L --> D
+  CRM --> D
+  D --> G[["ONE dashboard<br/>public and internal items tagged,<br/>model outputs labelled assumed"]]
+  style IN1 fill:#e3efff,stroke:#3b82f6
+  style IN2 fill:#efe7ff,stroke:#8b5cf6
+  style AG fill:#f5f5f5,stroke:#999
+  style G fill:#fff7d6,stroke:#d4a106,stroke-width:2px
 ```
+
+Internal input comes from one of two places, so the same dashboard is built either way: the published page
+(`docs/index.html`) uses the labelled fictional set in `samples/internal/`, and a run with your real data in
+git-ignored `private/` writes `private/index.html`, which is never committed.
 
 | Folder | What's in it |
 |---|---|
