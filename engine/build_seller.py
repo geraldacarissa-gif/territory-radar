@@ -37,7 +37,7 @@ Research with web search, using the company's own product pages, pricing pages, 
   benefits (2-3, buyer language), signal_affinity (which of these company events make it timely: {', '.join(SIGNALS)}), category
   (workspace | platform | coding | agents | security | industry | data | other), and a source URL for each product.
 - proof: certifications and attestations (ISO 27001, ISO 42001, SOC 2, IRAP, etc.), data residency (is Australia available?), each with scope and source URL.
-- roles: for each of {', '.join(ROLE_SIGNALS)}: cares_about (3-4), metric, proof_points (from the proof list), lead_products (product ids, best first).
+- roles: for each of {', '.join(ROLE_SIGNALS)}: cares_about (3-4), metric, proof_points (from the proof list), lead_products (product ids, best first), optionally teach (one Challenger commercial insight) and take_control (the next step to propose).
 - competitors: names whose presence in an account means a competing vendor; self_names: names of the seller's own products.
 - Do not invent anything. If you cannot find a source for something, leave it out.
 

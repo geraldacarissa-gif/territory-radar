@@ -22,55 +22,63 @@
         "ai_maturity": 23,
         "regulatory_complexity": 18
       },
-      "incumbent_ai": "Parent scales its AIG Assist underwriting tool with Palantir and Anthropic",
+      "incumbent_ai": "AIG group uses Palantir and Anthropic for its AIG Assist underwriting tool (AIG Q1 2026 earnings call)",
       "signals": [
         {
           "date": "2026-12-02",
           "type": "new_exec",
           "headline": "Rob Hands appointed CEO of AIG Australia (fourth Australian CEO in two years)",
-          "source": "https://www.reinsurancene.ws/aig-names-rob-hands-as-ceo-of-australia/"
+          "source": "https://www.reinsurancene.ws/aig-names-rob-hands-as-ceo-of-australia/",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-11-26",
           "type": "regulator_action",
           "headline": "ASIC starts civil penalty proceedings over alleged complaints-handling failures",
-          "source": "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-294mr-asic-sues-aig-over-alleged-complaints-handling-failures-that-left-some-customers-waiting-months-for-answers"
+          "source": "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-294mr-asic-sues-aig-over-alleged-complaints-handling-failures-that-left-some-customers-waiting-months-for-answers",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-11-05",
           "type": "earnings_up",
           "headline": "Parent Q3 2026 net income up 63% year on year to US$844m",
-          "source": "https://www.reinsurancene.ws/aig-names-rob-hands-as-ceo-of-australia/"
+          "source": "https://www.reinsurancene.ws/aig-names-rob-hands-as-ceo-of-australia/",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-05-01",
           "type": "ai_vendor_chosen",
           "headline": "Parent scales AIG Assist with Palantir and Anthropic: ~30% more quotes, 55% faster quoting",
-          "source": "https://www.marketbeat.com/instant-alerts/american-international-group-q1-earnings-call-highlights-2026-05-01/"
+          "source": "https://www.marketbeat.com/instant-alerts/american-international-group-q1-earnings-call-highlights-2026-05-01/",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-04-01",
           "type": "ai_strategy",
           "headline": "Group CEO letter commits to accelerating AI, including agentic AI",
-          "source": "https://www.reinsurancene.ws/aig-ceo-doubles-down-on-ai-strategy-amid-complex-risk-landscape/"
+          "source": "https://www.reinsurancene.ws/aig-ceo-doubles-down-on-ai-strategy-amid-complex-risk-landscape/",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-03-03",
           "type": "efficiency_target",
           "headline": "Group targets expense ratio below 30% by 2027, using AI agents to cut underwriting cycle times",
-          "source": "https://finviz.com/news/327880/american-international-group-aig-posts-51-income-surge-in-q4-driven-by-strong-underwriting-results"
+          "source": "https://finviz.com/news/327880/american-international-group-aig-posts-51-income-surge-in-q4-driven-by-strong-underwriting-results",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-09-03",
           "type": "hiring",
           "headline": "Continued senior underwriting hires in Australia (e.g. professional indemnity, Melbourne)",
-          "source": "https://insuranceasianews.com/companies_category/aig/"
+          "source": "https://insuranceasianews.com/companies_category/aig/",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-12-19",
           "type": "hiring",
           "headline": "AIG listed 176 U.S. openings, with new claims and underwriting roles posted",
-          "source": "https://donutapply.com/companies/aig/"
+          "source": "https://donutapply.com/companies/aig/",
+          "checked": "2026-12-20"
         }
       ],
       "departments": [
@@ -144,13 +152,15 @@
             "talks_podcasts": "low",
             "newsletter_blog": "unknown",
             "github": "n/a"
-          }
+          },
+          "source_published": "2026-12-02",
+          "checked": "2026-12-20"
         },
         {
           "role": "CFO",
-          "title": "CFO, Australia (appointed Oct 2019; check still current)",
-          "name": "Tibor Nagy",
-          "name_status": "verify",
+          "title": "CFO, Australia",
+          "name": null,
+          "name_status": "unconfirmed",
           "source": "https://www.insurancenews.com.au/corporate/aig-announces-new-cfo-australia",
           "interest": 0.55,
           "activity": {
@@ -159,14 +169,17 @@
             "talks_podcasts": "low",
             "newsletter_blog": "unknown",
             "github": "n/a"
-          }
+          },
+          "last_known": "Tibor Nagy (named AIG Australia CFO in Oct 2019)",
+          "source_published": "2019-10-14",
+          "checked": "2026-12-20"
         },
         {
           "role": "CIO / CTO",
-          "title": "EVP & Chief Information Officer, AIG group (no ANZ technology head published)",
+          "title": "EVP & Chief Information Officer, AIG group (AIG publishes no ANZ technology head)",
           "name": "Roshan Navagamuwa",
-          "name_status": "verify",
-          "source": "https://www.securitymagazine.com/articles/100155-roshan-navagamuwa-hired-as-evp-and-chief-information-officer-at-aig",
+          "name_status": "confirmed",
+          "source": "https://www.aig.com/home/about/leadership-and-governance/roshan-navagamuwa",
           "interest": 0.7,
           "activity": {
             "linkedin": "unknown",
@@ -174,13 +187,15 @@
             "talks_podcasts": "unknown",
             "newsletter_blog": "unknown",
             "github": "unknown"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "Chief Risk Officer",
-          "title": "Chief Risk Officer, Australia (appointed May 2020; check still current)",
-          "name": "Antony Jarvis",
-          "name_status": "verify",
+          "title": "Chief Risk Officer, Australia",
+          "name": null,
+          "name_status": "unconfirmed",
           "source": "https://insurancenews.com.au/the-professional/aig-names-new-risk-chief",
           "interest": 0.5,
           "activity": {
@@ -189,13 +204,16 @@
             "talks_podcasts": "low",
             "newsletter_blog": "unknown",
             "github": "n/a"
-          }
+          },
+          "last_known": "Antony Jarvis (named AIG Australia CRO in May 2020)",
+          "source_published": "2020-05-11",
+          "checked": "2026-12-20"
         },
         {
           "role": "CISO",
           "title": "Chief Information Security Officer (no ANZ or group CISO name published)",
           "name": null,
-          "name_status": "assumption",
+          "name_status": "not published",
           "source": null,
           "interest": 0.5,
           "activity": {
@@ -204,7 +222,9 @@
             "talks_podcasts": "unknown",
             "newsletter_blog": "unknown",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         }
       ],
       "interactions": [],
@@ -212,7 +232,39 @@
       "existing_openai_customer": false,
       "assumed": [
         "departments"
-      ]
+      ],
+      "sources": {
+        "abn": {
+          "url": "https://abr.business.gov.au/ABN/View/93004727753",
+          "published": null,
+          "checked": "2026-12-20"
+        },
+        "employees": {
+          "url": "https://www.ibisworld.com/australia/company/aig-australia-limited/421980/",
+          "published": "2024",
+          "checked": "2026-12-20"
+        },
+        "revenue": {
+          "url": "https://www.ibisworld.com/australia/company/aig-australia-limited/421980/",
+          "published": "2024",
+          "checked": "2026-12-20"
+        },
+        "hq": {
+          "url": "https://www.ibisworld.com/australia/company/aig-australia-limited/421980/",
+          "published": null,
+          "checked": "2026-12-20"
+        },
+        "region": {
+          "url": "https://www.insurancebusinessmag.com/au/news/breaking-news/aig-appoints-new-asiapacific-regional-president-560100.aspx",
+          "published": null,
+          "checked": "2026-12-20"
+        },
+        "incumbent": {
+          "url": "https://www.marketbeat.com/instant-alerts/american-international-group-q1-earnings-call-highlights-2026-05-01/",
+          "published": "2026-05-01",
+          "checked": "2026-12-20"
+        }
+      }
     },
     {
       "slug": "commonwealth-bank-of-australia",
@@ -236,56 +288,64 @@
         "regulatory_complexity": 20
       },
       "existing_openai_customer": true,
-      "incumbent_ai": "Already OpenAI's strategic banking partner in Australia; also partners with Anthropic and AWS (AI Factory)",
+      "incumbent_ai": "CBA has partnerships with OpenAI, Anthropic and AWS (AI Factory), per Aug 2026 reporting",
       "play": "Expansion, not cold outbound: coordinate with the OpenAI Account Director. Angles: the new CFO's first 100 days (from 1 Mar 2027), institutional banking under new leadership, and SMB reach via the 1-million-small-business AI initiative.",
       "signals": [
         {
           "date": "2026-12-09",
           "type": "new_exec",
           "headline": "Executive reshuffle: Pablo Roa named CFO and Alan Docherty to lead Institutional Banking & Markets, both from 1 Mar 2027",
-          "source": "https://www.brokernews.com.au/news/breaking-news/commonwealth-bank-names-pablo-roa-chief-financial-officer-in-reshuffle-290454.aspx"
+          "source": "https://www.brokernews.com.au/news/breaking-news/commonwealth-bank-names-pablo-roa-chief-financial-officer-in-reshuffle-290454.aspx",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-07-01",
           "type": "new_exec",
           "headline": "Technology leadership split: Victoria Ledda becomes Group CIO and Rodrigo Castillo Group CTO, both reporting to the CEO",
-          "source": "https://www.commbank.com.au/articles/newsroom/2026/06/elt-update.html"
+          "source": "https://www.commbank.com.au/articles/newsroom/2026/06/elt-update.html",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-08-12",
           "type": "earnings_up",
           "headline": "FY26: cash NPAT A$11.0bn (up 7%); business lending up 13% to A$180bn",
-          "source": "https://www.cyberdaily.au/digital-transformation/14041-cba-bolsters-ai-investment-as-business-lending-sees-major-growth"
+          "source": "https://www.cyberdaily.au/digital-transformation/14041-cba-bolsters-ai-investment-as-business-lending-sees-major-growth",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-08-12",
           "type": "ai_strategy",
           "headline": "Expands AI stack: OpenAI partnership, expanded Anthropic partnership, AWS AI Factory, CommBank.ai and a GenAI Studio",
-          "source": "https://www.cyberdaily.au/digital-transformation/14041-cba-bolsters-ai-investment-as-business-lending-sees-major-growth"
+          "source": "https://www.cyberdaily.au/digital-transformation/14041-cba-bolsters-ai-investment-as-business-lending-sees-major-growth",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-05-11",
           "type": "hiring",
           "headline": "Opens San Francisco Technology Hub to embed engineers alongside AI labs",
-          "source": "https://www.commbank.com.au/articles/newsroom/2026/05/san-francisco-tech-hub.html"
+          "source": "https://www.commbank.com.au/articles/newsroom/2026/05/san-francisco-tech-hub.html",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-02-24",
           "type": "ai_strategy",
           "headline": "A$90m three-year Future Workforce Program; AI learning reached 30,000+ staff",
-          "source": "https://www.commbank.com.au/articles/newsroom/2026/02/commonwealth-bank-90m-plan-for-ai-ready-workforce.html"
+          "source": "https://www.commbank.com.au/articles/newsroom/2026/02/commonwealth-bank-90m-plan-for-ai-ready-workforce.html",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-12-18",
           "type": "regulator_action",
           "headline": "APRA publishes severe trans-Tasman bank stress test including CBA cyberattack scenario",
-          "source": "https://www.apra.gov.au/news-and-publications/australias-banking-system-remains-resilient-apras-most-severe-bank-stress"
+          "source": "https://www.apra.gov.au/news-and-publications/australias-banking-system-remains-resilient-apras-most-severe-bank-stress",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-12-18",
           "type": "incident",
           "headline": "Former CBA lenders linked to alleged fraud syndicate before NAB hiring scrutiny",
-          "source": "https://internewscast.com/news/cba-sacked-accused-fraudsters-before-they-were-hired-by-nab/"
+          "source": "https://internewscast.com/news/cba-sacked-accused-fraudsters-before-they-were-hired-by-nab/",
+          "checked": "2026-12-20"
         }
       ],
       "departments": [
@@ -351,7 +411,9 @@
             "talks_podcasts": "high",
             "newsletter_blog": "unknown",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "CFO",
@@ -366,7 +428,9 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "unknown",
             "github": "n/a"
-          }
+          },
+          "source_published": "2026-12-09",
+          "checked": "2026-12-20"
         },
         {
           "role": "CIO / CTO",
@@ -381,7 +445,9 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "unknown",
             "github": "low"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "CIO / CTO",
@@ -396,7 +462,9 @@
             "talks_podcasts": "high",
             "newsletter_blog": "unknown",
             "github": "medium"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "Chief Risk Officer",
@@ -411,7 +479,9 @@
             "talks_podcasts": "low",
             "newsletter_blog": "unknown",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "CISO",
@@ -426,14 +496,48 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "unknown",
             "github": "n/a"
-          }
+          },
+          "source_published": "2026-03-01",
+          "checked": "2026-12-20"
         }
       ],
       "interactions": [],
       "revenue_source": "https://investorpa.com/announcement-pdf/20260812/326684.pdf",
       "assumed": [
         "departments"
-      ]
+      ],
+      "sources": {
+        "abn": {
+          "url": "https://www.commbank.com.au/content/dam/commbank-assets/investors/2026/CBA-2026-Full-Year-Results-ASX-Announcement.pdf",
+          "published": "2026-08-12",
+          "checked": "2026-12-20"
+        },
+        "employees": {
+          "url": "https://www.commbank.com.au/content/dam/commbank-assets/investors/2026/Annual-Review-2026.pdf",
+          "published": "2026-08-12",
+          "checked": "2026-12-20"
+        },
+        "revenue": {
+          "url": "https://investorpa.com/announcement-pdf/20260812/326684.pdf",
+          "published": "2026-08-12",
+          "checked": "2026-12-20"
+        },
+        "hq": {
+          "url": "https://www.commbank.com.au/content/dam/commbank-assets/investors/2026/Annual-Review-2026.pdf",
+          "published": "2026-08-12",
+          "checked": "2026-12-20"
+        },
+        "region": {
+          "url": "https://www.commbank.com.au/content/dam/commbank-assets/investors/2026/Annual-Review-2026.pdf",
+          "published": "2026-08-12",
+          "checked": "2026-12-20"
+        },
+        "incumbent": {
+          "url": "https://www.cyberdaily.au/digital-transformation/14041-cba-bolsters-ai-investment-as-business-lending-sees-major-growth",
+          "published": "2026-08-12",
+          "checked": "2026-12-20"
+        }
+      }
     },
     {
       "slug": "mars-australia",
@@ -457,38 +561,43 @@
         "regulatory_complexity": 6
       },
       "existing_openai_customer": false,
-      "incumbent_ai": "Selected Google Gemini Enterprise as main AI platform for the global workforce (Apr 2026); internal 'Mars IQ' platform",
+      "incumbent_ai": "Mars selected Google Gemini Enterprise as its main workforce AI platform (Apr 2026); also runs an internal 'Mars IQ' platform",
       "play": "Not a workforce-platform deal. Target specific builds (API/Codex) in Kellanova integration, supply chain and marketing content, ideally through the new global CDIO's agenda.",
       "signals": [
         {
           "date": "2025-12-11",
           "type": "ma_integration",
           "headline": "Completes ~US$36bn acquisition of Kellanova (Pringles, Kellogg's international); integration under way",
-          "source": "https://www.foodnavigator-usa.com/Article/2026/01/21/marskellanova-the-36bn-deal-transforming-global-snacking"
+          "source": "https://www.foodnavigator-usa.com/Article/2026/01/21/marskellanova-the-36bn-deal-transforming-global-snacking",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-04-24",
           "type": "ai_vendor_chosen",
           "headline": "Selects Google Gemini Enterprise as the main AI platform across Petcare, Snacking and Food & Nutrition",
-          "source": "https://itbrief.news/story/mars-expands-google-cloud-ai-tie-up-with-gemini-enterprise"
+          "source": "https://itbrief.news/story/mars-expands-google-cloud-ai-tie-up-with-gemini-enterprise",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-08-03",
           "type": "new_exec",
           "headline": "Kemal Cetin starts as global Chief Digital & Information Officer, tasked with speeding up the Kellanova integration",
-          "source": "https://www.foodnavigator-usa.com/Article/2026/06/16/mars-names-new-digital-executive-as-growth-strategy-ramps-up/"
+          "source": "https://www.foodnavigator-usa.com/Article/2026/06/16/mars-names-new-digital-executive-as-growth-strategy-ramps-up/",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-12-16",
           "type": "hiring",
           "headline": "Mars ANZ appoints a Petcare marketing operations & transformation director (starts Jan 2027) to build content, shopper and digital capability",
-          "source": "https://www.bandt.com.au/mars-appoints-ange-cameron-to-senior-petcare-marketing-role/"
+          "source": "https://www.bandt.com.au/mars-appoints-ange-cameron-to-senior-petcare-marketing-role/",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-12-19",
           "type": "hiring",
           "headline": "Mars has 1,039 US openings, with 777 roles new in the last 30 days",
-          "source": "https://donutapply.com/companies/mars/"
+          "source": "https://donutapply.com/companies/mars/",
+          "checked": "2026-12-20"
         }
       ],
       "departments": [
@@ -544,13 +653,15 @@
             "talks_podcasts": "low",
             "newsletter_blog": "unknown",
             "github": "n/a"
-          }
+          },
+          "source_published": "2025-09-18",
+          "checked": "2026-12-20"
         },
         {
           "role": "CEO",
           "title": "General Manager, Mars Wrigley Australia",
-          "name": "Andrew Leakey",
-          "name_status": "verify",
+          "name": null,
+          "name_status": "unconfirmed",
           "source": "https://www.foodanddrinkbusiness.com.au/news/new-gm-for-mars-wrigley-australia",
           "interest": 0.4,
           "activity": {
@@ -559,13 +670,16 @@
             "talks_podcasts": "low",
             "newsletter_blog": "unknown",
             "github": "n/a"
-          }
+          },
+          "last_known": "Andrew Leakey (named Mars Wrigley Australia GM in Oct 2019)",
+          "source_published": "2019-10-02",
+          "checked": "2026-12-20"
         },
         {
           "role": "CFO",
-          "title": "CFO, Mars Wrigley Australia (appointed Oct 2020; check still current)",
-          "name": "Duncan Webster",
-          "name_status": "verify",
+          "title": "CFO, Mars Wrigley Australia",
+          "name": null,
+          "name_status": "unconfirmed",
           "source": "https://www.foodanddrinkbusiness.com.au/news/new-cfo-at-mars-wrigley-australia",
           "interest": 0.4,
           "activity": {
@@ -574,7 +688,10 @@
             "talks_podcasts": "unknown",
             "newsletter_blog": "unknown",
             "github": "n/a"
-          }
+          },
+          "last_known": "Duncan Webster (named Mars Wrigley Australia CFO in Oct 2020)",
+          "source_published": "2020-10-01",
+          "checked": "2026-12-20"
         },
         {
           "role": "CIO / CTO",
@@ -589,11 +706,13 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "unknown",
             "github": "low"
-          }
+          },
+          "source_published": "2026-06-16",
+          "checked": "2026-12-20"
         },
         {
           "role": "CISO",
-          "title": "CISO & VP Global Digital Operations, Mars, Incorporated",
+          "title": "CISO & VP Global Digital Operations, Mars, Incorporated (in role since early 2022 per bio)",
           "name": "Andrew Stanley",
           "name_status": "verify",
           "source": "https://www.conference-board.org/bio/Andrew-Stanley",
@@ -604,7 +723,9 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "unknown",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         }
       ],
       "interactions": [],
@@ -612,7 +733,39 @@
         "revenue",
         "departments",
         "CFO"
-      ]
+      ],
+      "sources": {
+        "abn": {
+          "url": "https://abr.business.gov.au/ABN/View/48008454313",
+          "published": null,
+          "checked": "2026-12-20"
+        },
+        "employees": {
+          "url": "https://www.ibisworld.com/australia/company/mars-wrigley-australia-holdings-pty-ltd/12949/",
+          "published": "2024",
+          "checked": "2026-12-20"
+        },
+        "revenue": {
+          "url": null,
+          "published": null,
+          "checked": "2026-12-20"
+        },
+        "hq": {
+          "url": "https://abr.business.gov.au/ABN/View/48008454313",
+          "published": null,
+          "checked": "2026-12-20"
+        },
+        "region": {
+          "url": "https://www.foodanddrinkbusiness.com.au/news/mars-expands-anz-leadership-team",
+          "published": "2026-09-22",
+          "checked": "2026-12-20"
+        },
+        "incumbent": {
+          "url": "https://itbrief.news/story/mars-expands-google-cloud-ai-tie-up-with-gemini-enterprise",
+          "published": "2026-04-24",
+          "checked": "2026-12-20"
+        }
+      }
     },
     {
       "slug": "csl-limited",
@@ -643,37 +796,43 @@
           "date": "2027-02-01",
           "type": "new_exec",
           "headline": "Deborah Waterhouse (ex-CEO, ViiV Healthcare) starts as CEO & MD",
-          "source": "https://www.fool.com.au/2026/10/21/csl-names-deborah-waterhouse-as-next-ceo-in-global-search/"
+          "source": "https://www.fool.com.au/2026/10/21/csl-names-deborah-waterhouse-as-next-ceo-in-global-search/",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-08-18",
           "type": "ai_strategy",
           "headline": "Interim CEO calls donor scheduling and engagement 'fertile ground for AI', being pursued 'vigorously'",
-          "source": "https://thenightly.com.au/business/australias-largest-healthcare-company-csl-posts-massive-loss-after-restructuring-costs-and-impairments-c-22739811"
+          "source": "https://thenightly.com.au/business/australias-largest-healthcare-company-csl-posts-massive-loss-after-restructuring-costs-and-impairments-c-22739811",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-08-18",
           "type": "efficiency_target",
           "headline": "Restructure continues: targeting >US$500m annual cost savings by FY28",
-          "source": "https://www.thestar.com.my/business/business-news/2026/08/19/australiascsl-braces-for-slow-year-amid-sweeping-restructuring"
+          "source": "https://www.thestar.com.my/business/business-news/2026/08/19/australiascsl-braces-for-slow-year-amid-sweeping-restructuring",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-02-11",
           "type": "new_exec",
           "headline": "CEO Paul McKenzie retires; Gordon Naylor appointed interim CEO",
-          "source": "https://announcements.asx.com.au/asxpdf/20260210/pdf/06w50ddsl71vnj.pdf"
+          "source": "https://announcements.asx.com.au/asxpdf/20260210/pdf/06w50ddsl71vnj.pdf",
+          "checked": "2026-12-20"
         },
         {
           "date": "2025-08-19",
           "type": "layoffs",
           "headline": "Announces cuts of up to 15% of workforce and Seqirus demerger plan",
-          "source": "https://www.fiercepharma.com/biotech/csl-lay-15-workforce-cut-rd-costs-and-spin-out-vaccine-unit"
+          "source": "https://www.fiercepharma.com/biotech/csl-lay-15-workforce-cut-rd-costs-and-spin-out-vaccine-unit",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-12-18",
           "type": "ma_integration",
           "headline": "CSL combines Behring and Vifor into one operating segment",
-          "source": "https://investors.csl.com/PDF/539a5278-723d-41be-af21-8a6627913884/ChangetoFinancialReporting"
+          "source": "https://investors.csl.com/PDF/539a5278-723d-41be-af21-8a6627913884/ChangetoFinancialReporting",
+          "checked": "2026-12-20"
         }
       ],
       "departments": [
@@ -738,7 +897,9 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "unknown",
             "github": "n/a"
-          }
+          },
+          "source_published": "2026-10-21",
+          "checked": "2026-12-20"
         },
         {
           "role": "CFO",
@@ -753,7 +914,9 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "unknown",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "CIO / CTO",
@@ -768,7 +931,9 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "unknown",
             "github": "low"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "Chief Risk Officer",
@@ -783,13 +948,15 @@
             "talks_podcasts": "unknown",
             "newsletter_blog": "unknown",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "CISO",
           "title": "Chief Information Security Officer (role reports to the Audit & Risk Management Committee; name not published)",
           "name": null,
-          "name_status": "assumption",
+          "name_status": "not published",
           "source": "https://investors.csl.com/annualreport/2026/52/",
           "interest": 0.5,
           "activity": {
@@ -798,7 +965,9 @@
             "talks_podcasts": "unknown",
             "newsletter_blog": "unknown",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         }
       ],
       "interactions": [],
@@ -806,7 +975,39 @@
       "assumed": [
         "departments",
         "Chief Risk Officer"
-      ]
+      ],
+      "sources": {
+        "abn": {
+          "url": "https://abr.business.gov.au/ABN/View/99051588348",
+          "published": null,
+          "checked": "2026-12-20"
+        },
+        "employees": {
+          "url": "https://investors.csl.com/annualreport/2026/4/",
+          "published": "2026-08-18",
+          "checked": "2026-12-20"
+        },
+        "revenue": {
+          "url": "https://announcements.asx.com.au/asxpdf/20260818/pdf/072vppn8s55bwq.pdf",
+          "published": "2026-08-18",
+          "checked": "2026-12-20"
+        },
+        "hq": {
+          "url": "https://investors.csl.com/annualreport/2026/4/",
+          "published": "2026-08-18",
+          "checked": "2026-12-20"
+        },
+        "region": {
+          "url": "https://investors.csl.com/annualreport/2026/4/",
+          "published": "2026-08-18",
+          "checked": "2026-12-20"
+        },
+        "incumbent": {
+          "url": null,
+          "published": null,
+          "checked": "2026-12-20"
+        }
+      }
     },
     {
       "slug": "woolworths-group",
@@ -830,56 +1031,64 @@
         "regulatory_complexity": 10
       },
       "existing_openai_customer": false,
-      "incumbent_ai": "Google Cloud Gemini Enterprise powers the Olive assistant (customers and staff); broad Google relationship",
-      "play": "Avoid the customer-facing assistant (Google). Target support-office productivity, merchandising and supplier work, and Codex. Competitive angle: Coles signed with OpenAI in Oct 2025.",
+      "incumbent_ai": "Woolworths' Olive assistant runs on Google Cloud Gemini Enterprise (Jan 2026)",
+      "play": "Olive's customer assistant runs on Google, so target internal work: support-office productivity, merchandising and supplier work, and Codex. Context: Coles began rolling out ChatGPT Enterprise to corporate staff in Oct 2025 (iTnews, 31 Oct 2025).",
       "signals": [
         {
           "date": "2026-08-26",
           "type": "earnings_up",
           "headline": "FY26: sales A$71.5bn, EBIT up 12.7% to A$3.1bn; shares at a five-year high",
-          "source": "https://www.sheppnews.com.au/?p=326469"
+          "source": "https://www.sheppnews.com.au/?p=326469",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-08-26",
           "type": "ai_strategy",
           "headline": "CEO reveals AI tools for team assistance and marketing; catalogue production cut from a week to hours",
-          "source": "https://www.itnews.com.au/news/woolworths-lifts-the-covers-on-internal-ai-628453"
+          "source": "https://www.itnews.com.au/news/woolworths-lifts-the-covers-on-internal-ai-628453",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-02-25",
           "type": "efficiency_target",
           "headline": "CEO prioritises a 'low-cost culture' and productivity",
-          "source": "https://www.gurufocus.com/news/8649728/woolworths-group-ltd-wolwf-h1-2026-earnings-call-highlights-strong-sales-growth-and-strategic-advancements"
+          "source": "https://www.gurufocus.com/news/8649728/woolworths-group-ltd-wolwf-h1-2026-earnings-call-highlights-strong-sales-growth-and-strategic-advancements",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-02-25",
           "type": "regulator_action",
           "headline": "Court ruling leaves ~A$710m owed in worker back pay",
-          "source": "https://michaelwest.com.au/?p=441143"
+          "source": "https://michaelwest.com.au/?p=441143",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-01-13",
           "type": "ai_vendor_chosen",
           "headline": "First Australian retailer on Google's Gemini Enterprise for CX (Olive)",
-          "source": "https://www.adnews.com.au/news/woolworths-first-australian-retailer-to-adopt-google-agentic-ai-shopping-tool"
+          "source": "https://www.adnews.com.au/news/woolworths-first-australian-retailer-to-adopt-google-agentic-ai-shopping-tool",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-07-01",
           "type": "new_exec",
           "headline": "Caroline Israel (ex-BCG) appointed Chief Transformation & Strategy Officer, owning customer AI and strategic partnerships",
-          "source": "https://woolworthsgroup.com.au/au/en/who-we-are/our-leadership-team/management-board/caroline-israel.html"
+          "source": "https://woolworthsgroup.com.au/au/en/who-we-are/our-leadership-team/management-board/caroline-israel.html",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-12-20",
           "type": "incident",
           "headline": "Woolworths says supply stabilising, but fresh and meat gaps remain in several states",
-          "source": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/20-december-update-on-woolworths-services-australia.html"
+          "source": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/20-december-update-on-woolworths-services-australia.html",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-12-18",
           "type": "incident",
           "headline": "Woolworths bypasses affected distribution centres and accelerates Sydney chilled facility ramp-up",
-          "source": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/18-December-Update-on-Woolworths-Services-Australia.html"
+          "source": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/18-December-Update-on-Woolworths-Services-Australia.html",
+          "checked": "2026-12-20"
         }
       ],
       "departments": [
@@ -939,7 +1148,9 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "unknown",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "CFO",
@@ -954,7 +1165,9 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "unknown",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "CIO / CTO",
@@ -969,7 +1182,9 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "unknown",
             "github": "low"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "Chief Digital Officer",
@@ -984,7 +1199,9 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "unknown",
             "github": "low"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "Chief Digital Officer",
@@ -999,7 +1216,9 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "unknown",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "Chief Risk Officer",
@@ -1014,7 +1233,9 @@
             "talks_podcasts": "low",
             "newsletter_blog": "unknown",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "CISO",
@@ -1029,14 +1250,49 @@
             "talks_podcasts": "unknown",
             "newsletter_blog": "unknown",
             "github": "n/a"
-          }
+          },
+          "source_published": "2026-02-16",
+          "checked": "2026-12-20"
         }
       ],
       "interactions": [],
       "revenue_source": "https://www.sheppnews.com.au/?p=326469",
       "assumed": [
         "departments"
-      ]
+      ],
+      "sources": {
+        "abn": {
+          "url": "https://www.woolworthsgroup.com.au/content/dam/wwg/investors/reports/f26/h26/3029540.pdf",
+          "published": null,
+          "checked": "2026-12-20"
+        },
+        "employees": {
+          "url": "https://www.woolworthsgroup.com.au/content/dam/wwg/investors/reports/f26/Woolworths%20Group%202026%20Impact%20Report.pdf",
+          "published": "2026-08-26",
+          "checked": "2026-12-20"
+        },
+        "revenue": {
+          "url": "https://www.sheppnews.com.au/?p=326469",
+          "published": "2026-08-26",
+          "checked": "2026-12-20"
+        },
+        "hq": {
+          "url": "https://www.woolworthsgroup.com.au/content/dam/wwg/investors/reports/f26/h26/3029540.pdf",
+          "published": null,
+          "checked": "2026-12-20"
+        },
+        "region": {
+          "url": "https://www.woolworthsgroup.com.au/content/dam/wwg/investors/reports/f26/h26/3029540.pdf",
+          "published": null,
+          "checked": "2026-12-20"
+        },
+        "incumbent": {
+          "url": "https://www.adnews.com.au/news/woolworths-first-australian-retailer-to-adopt-google-agentic-ai-shopping-tool",
+          "published": "2026-01-13",
+          "checked": "2026-12-20"
+        }
+      },
+      "play_source": "https://www.itnews.com.au/news/coles-offers-chatgpt-enterprise-to-corporate-staff-621416"
     },
     {
       "slug": "suncorp-group",
@@ -1071,49 +1327,57 @@
           "date": "2026-02-18",
           "type": "ai_strategy",
           "headline": "Agentic AI program moved into full-scale delivery across claims and customer service processes.",
-          "source": "https://www.suncorpgroup.com.au/assets/documents/suncorpgroup/hy26-results-presentation-and-speaking-notes.pdf#page=23"
+          "source": "https://www.suncorpgroup.com.au/assets/documents/suncorpgroup/hy26-results-presentation-and-speaking-notes.pdf#page=23",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-08-10",
           "type": "hiring",
           "headline": "2027 graduate and internship programs opened with technology specialisations as a strong focus.",
-          "source": "https://www.suncorpgroup.com.au/news/news/2027-graduate-program"
+          "source": "https://www.suncorpgroup.com.au/news/news/2027-graduate-program",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-08-12",
           "type": "growth_guidance",
           "headline": "FY26 results set FY27 GWP growth guidance and top-half 10-12% underlying trading ratio outlook.",
-          "source": "https://www.marketindex.com.au/asx/sun/announcements/d-2A1689005"
+          "source": "https://www.marketindex.com.au/asx/sun/announcements/d-2A1689005",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-08-12",
           "type": "new_exec",
           "headline": "Suncorp created Customer, Brand and Digital function and promoted Michelle Bain to Chief Risk Officer.",
-          "source": "https://www.marketindex.com.au/asx/sunph/announcements/suncorp-executive-changes-2A1689011"
+          "source": "https://www.marketindex.com.au/asx/sunph/announcements/suncorp-executive-changes-2A1689011",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-08-12",
           "type": "ai_strategy",
           "headline": "FY26 annual report says Suncorp scaled enterprise AI fluency and employees built over 3,900 productivity agents.",
-          "source": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03120082-2A1689008#page=20"
+          "source": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03120082-2A1689008#page=20",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-10-29",
           "type": "ai_strategy",
           "headline": "Investor update put platform modernisation and artificial intelligence at the core of Suncorp\u2019s strategy.",
-          "source": "https://www.suncorpgroup.com.au/assets/documents/suncorpgroup/announcements/suncorp-2026-investor-update-presentation-with-speaker-notes.pdf#page=7"
+          "source": "https://www.suncorpgroup.com.au/assets/documents/suncorpgroup/announcements/suncorp-2026-investor-update-presentation-with-speaker-notes.pdf#page=7",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-10-29",
           "type": "efficiency_target",
           "headline": "FY27 outlook targeted expense ratio broadly in line with FY26 and a $250m buyback underway.",
-          "source": "https://www.suncorpgroup.com.au/assets/documents/suncorpgroup/announcements/suncorp-2026-investor-update-presentation-with-speaker-notes.pdf#page=17"
+          "source": "https://www.suncorpgroup.com.au/assets/documents/suncorpgroup/announcements/suncorp-2026-investor-update-presentation-with-speaker-notes.pdf#page=17",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-12-15",
           "type": "regulator_action",
           "headline": "ASIC investigation into Suncorp claims-handling culture confirmed after public allegations.",
-          "source": "https://www.insurancenews.com.au/regulatory-government/asic-confirms-suncorp-probe-after-culture-allegations"
+          "source": "https://www.insurancenews.com.au/regulatory-government/asic-confirms-suncorp-probe-after-culture-allegations",
+          "checked": "2026-12-20"
         }
       ],
       "stakeholders": [
@@ -1130,7 +1394,9 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "CFO",
@@ -1145,7 +1411,9 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "CIO / CTO",
@@ -1160,7 +1428,9 @@
             "talks_podcasts": "high",
             "newsletter_blog": "low",
             "github": "unknown"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "Chief Digital Officer",
@@ -1175,7 +1445,9 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "Chief Risk Officer",
@@ -1190,7 +1462,9 @@
             "talks_podcasts": "low",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "CISO",
@@ -1205,7 +1479,9 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "low",
             "github": "unknown"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         }
       ],
       "departments": [
@@ -1297,61 +1573,71 @@
           "date": "2026-01-06",
           "type": "ma_integration",
           "headline": "RACQ Insurance integrated into IAG catastrophe, quota-share and stop-loss reinsurance programs.",
-          "source": "https://company-announcements.afr.com/asx/iag/459cceb0-ea7f-11f0-acdb-c24c701f1205.pdf"
+          "source": "https://company-announcements.afr.com/asx/iag/459cceb0-ea7f-11f0-acdb-c24c701f1205.pdf",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-02-12",
           "type": "growth_guidance",
           "headline": "IAG maintained FY26 profit guidance and expected high single-digit GWP growth after 1H26 results.",
-          "source": "https://www.marketscreener.com/news/insurance-australia-iag-half-year-2026-results-ce7e5ad2d98cf526"
+          "source": "https://www.marketscreener.com/news/insurance-australia-iag-half-year-2026-results-ce7e5ad2d98cf526",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-03-02",
           "type": "new_exec",
           "headline": "Phillip Gibson started as Chief Executive of IAG New Zealand, adding global insurance and technology leadership.",
-          "source": "https://company-announcements.afr.com/asx/iag/e9b8adc7-d150-11f0-989a-f2a569324a6b.pdf"
+          "source": "https://company-announcements.afr.com/asx/iag/e9b8adc7-d150-11f0-989a-f2a569324a6b.pdf",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-05-12",
           "type": "ai_strategy",
           "headline": "Ambition 2030 positioned technology as built for AI adoption at scale and targeted A$25bn+ GWP.",
-          "source": "https://company-announcements.afr.com/asx/iag/ba32eb7d-4d89-11f1-9a59-22f46d81edf8.pdf"
+          "source": "https://company-announcements.afr.com/asx/iag/ba32eb7d-4d89-11f1-9a59-22f46d81edf8.pdf",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-07-23",
           "type": "ai_vendor_chosen",
           "headline": "IAG partnered with OpenAI to explore Presence voice agents for claims support during severe weather.",
-          "source": "https://www.publicnow.com/view/9C931023345255D607C0B6CA3776421A9727643C"
+          "source": "https://www.publicnow.com/view/9C931023345255D607C0B6CA3776421A9727643C",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-08-13",
           "type": "growth_guidance",
           "headline": "FY26 GWP rose 7.6% to A$18.4bn; FY27 GWP growth guidance set at 5% to 8%.",
-          "source": "https://cdn2.app.viostream.com/a782012a-cb4c-4683-beb6-ad9c0065cb95/assets/64eff12b-6d05-451e-aecc-48f817cec6ae.pdf?response-content-disposition=inline%3Bfilename%3DIAG_announces_results_for_FY26.pdf"
+          "source": "https://cdn2.app.viostream.com/a782012a-cb4c-4683-beb6-ad9c0065cb95/assets/64eff12b-6d05-451e-aecc-48f817cec6ae.pdf?response-content-disposition=inline%3Bfilename%3DIAG_announces_results_for_FY26.pdf",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-09-23",
           "type": "regulator_action",
           "headline": "ACCC opposed IAG\u2019s proposed acquisition of RAC Insurance in Western Australia on competition grounds.",
-          "source": "https://www.accc.gov.au/media-release/accc-opposes-iags-proposed-acquisition-of-rac-insurance"
+          "source": "https://www.accc.gov.au/media-release/accc-opposes-iags-proposed-acquisition-of-rac-insurance",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-12-20",
           "type": "hiring",
           "headline": "IAG was recruiting AI engineers for fraud agents, AI foundations and GenAI production systems.",
-          "source": "https://careers.iag.com.au/global/en/job/IAUIAGGLOBAL51163EXTERNALENGLOBAL"
+          "source": "https://careers.iag.com.au/global/en/job/IAUIAGGLOBAL51163EXTERNALENGLOBAL",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-12-18",
           "type": "hiring",
           "headline": "IAG New Zealand sought an Auckland senior liability underwriter.",
-          "source": "https://careers.iag.com.au/global/en/job/IAUIAGGLOBAL51137EXTERNALENGLOBAL/Senior-Underwriter-Liability"
+          "source": "https://careers.iag.com.au/global/en/job/IAUIAGGLOBAL51137EXTERNALENGLOBAL/Senior-Underwriter-Liability",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-12-18",
           "type": "hiring",
           "headline": "IAG sought a Sydney safety and wellbeing governance compliance specialist.",
-          "source": "https://careers.iag.com.au/global/en/job/51290/Specialist-Strategic-Governance-Compliance-Safety-Wellbeing"
+          "source": "https://careers.iag.com.au/global/en/job/51290/Specialist-Strategic-Governance-Compliance-Safety-Wellbeing",
+          "checked": "2026-12-20"
         }
       ],
       "stakeholders": [
@@ -1368,7 +1654,9 @@
             "talks_podcasts": "high",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "CFO",
@@ -1383,7 +1671,9 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "CIO / CTO",
@@ -1398,7 +1688,9 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "Chief Digital Officer",
@@ -1413,7 +1705,9 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "Chief Risk Officer",
@@ -1428,7 +1722,9 @@
             "talks_podcasts": "low",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "CISO",
@@ -1443,7 +1739,9 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "low",
             "github": "unknown"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         }
       ],
       "departments": [
@@ -1528,49 +1826,57 @@
           "date": "2026-01-27",
           "type": "regulator_action",
           "headline": "SIRA penalised QBE for delayed CTP treatment and care invoice payments.",
-          "source": "https://www.sira.nsw.gov.au/news/sira-issues-%2432%2C600-civil-penalty-to-qbe"
+          "source": "https://www.sira.nsw.gov.au/news/sira-issues-%2432%2C600-civil-penalty-to-qbe",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-02-20",
           "type": "earnings_up",
           "headline": "FY2025 profit rose 21% and insurance revenue rose 5%.",
-          "source": "https://announcements.asx.com.au/asxpdf/20260220/pdf/06wj69ldln59hm.pdf"
+          "source": "https://announcements.asx.com.au/asxpdf/20260220/pdf/06wj69ldln59hm.pdf",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-02-20",
           "type": "ai_strategy",
           "headline": "QBE disclosed AI Strategy, Q-GPT Chat and wider GenAI underwriting deployments.",
-          "source": "https://www.qbe.com/media/qbe/group/sustainability/2026/qbe-2025-impact-report.pdf"
+          "source": "https://www.qbe.com/media/qbe/group/sustainability/2026/qbe-2025-impact-report.pdf",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-02-20",
           "type": "ma_announced",
           "headline": "QBE agreed to divest Global Trade Credit and Surety to Swiss Re Corporate Solutions.",
-          "source": "https://www.qbe.com/newsroom/news/qbe-divests-global-trade-credit-and-surety-business-to-swiss-re-corporate-solutions"
+          "source": "https://www.qbe.com/newsroom/news/qbe-divests-global-trade-credit-and-surety-business-to-swiss-re-corporate-solutions",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-08-14",
           "type": "growth_guidance",
           "headline": "HY2026 GWP grew 6% and QBE remained on track for FY outlook.",
-          "source": "https://www.qbe.com/newsroom/news/qbe-announces-half-year-2026-result"
+          "source": "https://www.qbe.com/newsroom/news/qbe-announces-half-year-2026-result",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-09-01",
           "type": "ma_integration",
           "headline": "QBE completed Trade Credit and Surety divestment, reallocating capital to growth priorities.",
-          "source": "https://www.qbe.com/newsroom/news/qbe-completes-divestment-trade-credit-surety-swiss-re"
+          "source": "https://www.qbe.com/newsroom/news/qbe-completes-divestment-trade-credit-surety-swiss-re",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-11-01",
           "type": "new_exec",
           "headline": "Jonathan Groves became CEO, Australia Pacific, after appointment announcement.",
-          "source": "https://www.qbe.com/media/qbe/group/document-listing/2026/09/21/23/06/asx-announcement---qbe-appoints-jonathan-groves-as-ceo-auspac---for-asx_%281172757%29.pdf"
+          "source": "https://www.qbe.com/media/qbe/group/document-listing/2026/09/21/23/06/asx-announcement---qbe-appoints-jonathan-groves-as-ceo-auspac---for-asx_%281172757%29.pdf",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-11-27",
           "type": "growth_guidance",
           "headline": "QBE reiterated FY2026 mid-single-digit GWP growth and 92.5% COR outlook.",
-          "source": "https://www.qbe.com/media/qbe/group/document-listing/2026/11/26/21/36/asx-announcement---3q26-performance-update---for-asx.pdf"
+          "source": "https://www.qbe.com/media/qbe/group/document-listing/2026/11/26/21/36/asx-announcement---3q26-performance-update---for-asx.pdf",
+          "checked": "2026-12-20"
         }
       ],
       "stakeholders": [
@@ -1579,7 +1885,7 @@
           "title": "Chief Executive Officer, Australia Pacific",
           "name": "Jonathan Groves",
           "name_status": "confirmed",
-          "source": "https://www.qbe.com/au/about/our-company/leadership",
+          "source": "https://www.qbe.com/newsroom/news/qbe-appoints-jonathan-groves-ceo-auspac",
           "interest": 0.86,
           "activity": {
             "linkedin": "unknown",
@@ -1587,7 +1893,10 @@
             "talks_podcasts": "low",
             "newsletter_blog": "unknown",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-21",
+          "hand_checked": true
         },
         {
           "role": "CFO",
@@ -1602,7 +1911,9 @@
             "talks_podcasts": "unknown",
             "newsletter_blog": "unknown",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "CIO / CTO",
@@ -1617,7 +1928,9 @@
             "talks_podcasts": "low",
             "newsletter_blog": "unknown",
             "github": "unknown"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "Chief Digital Officer",
@@ -1632,7 +1945,9 @@
             "talks_podcasts": "low",
             "newsletter_blog": "unknown",
             "github": "unknown"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "Chief Risk Officer",
@@ -1647,7 +1962,9 @@
             "talks_podcasts": "unknown",
             "newsletter_blog": "unknown",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "CISO",
@@ -1662,7 +1979,9 @@
             "talks_podcasts": "low",
             "newsletter_blog": "unknown",
             "github": "unknown"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         }
       ],
       "departments": [
@@ -1747,55 +2066,64 @@
           "date": "2026-02-19",
           "type": "earnings_up",
           "headline": "HY26 results showed continuing growth and Better Medical integration momentum.",
-          "source": "https://www.medibank.com.au/livebetter/newsroom/post/2026-half-year-results"
+          "source": "https://www.medibank.com.au/livebetter/newsroom/post/2026-half-year-results",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-03-05",
           "type": "ai_vendor_chosen",
           "headline": "Medibank described multi-year Salesforce Data 360 use for marketing personalisation.",
-          "source": "https://www.itnews.com.au/news/medibank-uses-data-cloud-to-hit-and-maintain-gold-standard-for-marketing-623917"
+          "source": "https://www.itnews.com.au/news/medibank-uses-data-cloud-to-hit-and-maintain-gold-standard-for-marketing-623917",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-08-19",
           "type": "earnings_up",
           "headline": "FY26 revenue rose 5.9% and underlying NPAT rose 2.9% to A$636.8m.",
-          "source": "https://www.medibank.com.au/livebetter/newsroom/post/2026-full-year-results"
+          "source": "https://www.medibank.com.au/livebetter/newsroom/post/2026-full-year-results",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-09-16",
           "type": "ai_strategy",
           "headline": "Annual report highlighted AI scaling across workforce efficiency, navigation, clinical documentation and diagnostics.",
-          "source": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03135850-3A701815#page=12"
+          "source": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03135850-3A701815#page=12",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-09-16",
           "type": "efficiency_target",
           "headline": "Automation, analytics and digitisation delivered about A$10m in FY26 productivity benefits.",
-          "source": "https://docs.publicnow.com/viewDoc?filename=98497%5CEXT%5C2C42053D74F20D558D9E9284B43941DCA75546E7_E1CD1DE3612C7809EADA148236A760A47F259848.PDF#page=18"
+          "source": "https://docs.publicnow.com/viewDoc?filename=98497%5CEXT%5C2C42053D74F20D558D9E9284B43941DCA75546E7_E1CD1DE3612C7809EADA148236A760A47F259848.PDF#page=18",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-09-01",
           "type": "new_exec",
           "headline": "Medibank completed recruitment for a new Chief Risk Officer commencing September 2026.",
-          "source": "https://docs.publicnow.com/viewDoc?filename=98497%5CEXT%5C2C42053D74F20D558D9E9284B43941DCA75546E7_E1CD1DE3612C7809EADA148236A760A47F259848.PDF#page=17"
+          "source": "https://docs.publicnow.com/viewDoc?filename=98497%5CEXT%5C2C42053D74F20D558D9E9284B43941DCA75546E7_E1CD1DE3612C7809EADA148236A760A47F259848.PDF#page=17",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-10-02",
           "type": "regulator_action",
           "headline": "Federal Court considered OAIC civil-penalty case alongside data-breach customer class action.",
-          "source": "https://aapnews.aap.com.au/news/medibank-facing-dual-court-actions-over-data-hack"
+          "source": "https://aapnews.aap.com.au/news/medibank-facing-dual-court-actions-over-data-hack",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-12-14",
           "type": "hiring",
           "headline": "Medibank advertised AI Readiness and Enablement Lead for its Enterprise AI Hub.",
-          "source": "https://jobs.medibank.com.au/job/DOCKLANDS-AI-Readiness-and-Enablement-Lead-VIC-3008/1371636966/"
+          "source": "https://jobs.medibank.com.au/job/DOCKLANDS-AI-Readiness-and-Enablement-Lead-VIC-3008/1371636966/",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-12-18",
           "type": "growth_guidance",
           "headline": "Medibank and Ramsay expand mental health recovery support to eight hospitals",
-          "source": "https://www.publicnow.com/view/9E36D8EF90713664287BA80FF15BCB35B093192D"
+          "source": "https://www.publicnow.com/view/9E36D8EF90713664287BA80FF15BCB35B093192D",
+          "checked": "2026-12-20"
         }
       ],
       "stakeholders": [
@@ -1812,7 +2140,9 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "CFO",
@@ -1827,7 +2157,9 @@
             "talks_podcasts": "low",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "CIO / CTO",
@@ -1842,7 +2174,9 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "low",
             "github": "unknown"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "Chief Digital Officer",
@@ -1857,7 +2191,9 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "Chief Risk Officer",
@@ -1872,7 +2208,9 @@
             "talks_podcasts": "low",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "CISO",
@@ -1887,7 +2225,9 @@
             "talks_podcasts": "low",
             "newsletter_blog": "low",
             "github": "unknown"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         }
       ],
       "departments": [
@@ -1979,61 +2319,71 @@
           "date": "2026-02-05",
           "type": "ai_vendor_chosen",
           "headline": "Westpac rolled out Microsoft 365 Copilot to its global workforce.",
-          "source": "https://www.westpac.com.au/about-westpac/media/media-releases/2026/5-february/"
+          "source": "https://www.westpac.com.au/about-westpac/media/media-releases/2026/5-february/",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-05-26",
           "type": "regulator_action",
           "headline": "Federal Court ordered Westpac to pay A$26m for hardship-response failures.",
-          "source": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-107mr-federal-court-orders-westpac-to-pay-26-million-penalty-for-hardship-failures"
+          "source": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-107mr-federal-court-orders-westpac-to-pay-26-million-penalty-for-hardship-failures",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-08-01",
           "type": "ma_integration",
           "headline": "Westpac completed the RAMS mortgage portfolio sale, reducing home-loan complexity.",
-          "source": "https://www.peppermoney.com.au/about/media-releases/pepper-money-completes-rams-home-loan-portfolio-acquisition"
+          "source": "https://www.peppermoney.com.au/about/media-releases/pepper-money-completes-rams-home-loan-portfolio-acquisition",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-08-27",
           "type": "ai_strategy",
           "headline": "Westpac joined Buy Australian AI Partnership to scale local AI adoption.",
-          "source": "https://www.westpac.com.au/about-westpac/media/media-releases/2026/27-august/"
+          "source": "https://www.westpac.com.au/about-westpac/media/media-releases/2026/27-august/",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-09-30",
           "type": "hiring",
           "headline": "Westpac committed 45 specialist AI graduate placements for FY27.",
-          "source": "https://www.westpac.com.au/content/dam/public/wbc/documents/pdf/aw/ic/wbc-annual-report-2026.pdf"
+          "source": "https://www.westpac.com.au/content/dam/public/wbc/documents/pdf/aw/ic/wbc-annual-report-2026.pdf",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-10-01",
           "type": "new_exec",
           "headline": "Richard Heeley commenced as Group Chief Information Officer.",
-          "source": "https://www.westpac.com.au/about-westpac/westpac-group/executive-team/"
+          "source": "https://www.westpac.com.au/about-westpac/westpac-group/executive-team/",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-10-01",
           "type": "efficiency_target",
           "headline": "Westpac adopted Catalyst model to speed delivery and lower cost-to-income over time.",
-          "source": "https://www.westpac.com.au/content/dam/public/wbc/documents/pdf/aw/ic/wbc-annual-report-2026.pdf"
+          "source": "https://www.westpac.com.au/content/dam/public/wbc/documents/pdf/aw/ic/wbc-annual-report-2026.pdf",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-12-18",
           "type": "regulator_action",
           "headline": "Westpac NZ fined NZ$25,000 over deposit compensation disclosure lapse",
-          "source": "https://www.rbnz.govt.nz/news-and-events/news/2026/12/first-deposit-takers-act-enforcement-action"
+          "source": "https://www.rbnz.govt.nz/news-and-events/news/2026/12/first-deposit-takers-act-enforcement-action",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-12-18",
           "type": "regulator_action",
           "headline": "ACCC allows ABA member banks to plan regional banking hub trial",
-          "source": "https://www.accc.gov.au/node/30656/accc-authorises-banking-association-to-explore-ways-to-preserve-access-to-banking-in-regional-areas"
+          "source": "https://www.accc.gov.au/node/30656/accc-authorises-banking-association-to-explore-ways-to-preserve-access-to-banking-in-regional-areas",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-12-18",
           "type": "regulator_action",
           "headline": "ACCC lets ABA and industry collaborate on cash-in-transit continuity measures",
-          "source": "https://www.accc.gov.au/node/30656/accc-grants-interim-authorisation-to-the-australian-banking-association-to-support-cash-in-transit-measures"
+          "source": "https://www.accc.gov.au/node/30656/accc-grants-interim-authorisation-to-the-australian-banking-association-to-support-cash-in-transit-measures",
+          "checked": "2026-12-20"
         }
       ],
       "stakeholders": [
@@ -2050,7 +2400,9 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "CFO",
@@ -2065,7 +2417,9 @@
             "talks_podcasts": "low",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "CIO / CTO",
@@ -2080,7 +2434,9 @@
             "talks_podcasts": "low",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "Chief Digital Officer",
@@ -2095,7 +2451,9 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "Chief Risk Officer",
@@ -2110,7 +2468,9 @@
             "talks_podcasts": "low",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "CISO",
@@ -2125,7 +2485,9 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         }
       ],
       "departments": [
@@ -2210,61 +2572,71 @@
           "date": "2026-03-02",
           "type": "new_exec",
           "headline": "Inder Singh joined as Group CFO and Group Executive, Strategy.",
-          "source": "https://www.nab.com.au/about-us/executive-leadership-team/inder-singh"
+          "source": "https://www.nab.com.au/about-us/executive-leadership-team/inder-singh",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-08-03",
           "type": "new_exec",
           "headline": "Connie Sokaris became Group Chief Risk Officer, overseeing financial and non-financial risk.",
-          "source": "https://www.nab.com.au/about-us/executive-leadership-team/connie-sokaris"
+          "source": "https://www.nab.com.au/about-us/executive-leadership-team/connie-sokaris",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-08-26",
           "type": "hiring",
           "headline": "NAB opened AI Scientist hiring for agentic AI products and next-generation AI platforms.",
-          "source": "https://careers.nab.com.au/jobs/ai-scientist-vic-melbourne-cbd-vic-australia-nsw-sydney-cbd-nsw"
+          "source": "https://careers.nab.com.au/jobs/ai-scientist-vic-melbourne-cbd-vic-australia-nsw-sydney-cbd-nsw",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-10-01",
           "type": "new_exec",
           "headline": "Pete Steel became Group Executive, Technology and AI, consolidating tech, AI, cyber and engineering.",
-          "source": "https://www.nab.com.au/about-us/executive-leadership-team/pete-steel"
+          "source": "https://www.nab.com.au/about-us/executive-leadership-team/pete-steel",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-10-20",
           "type": "layoffs",
           "headline": "NAB announced plans to reduce internal workforce by up to 2,500 roles in FY2027.",
-          "source": "https://www.nab.com.au/news/nab-updates/nab-simplifying-operating-model-and-alignment-to-customer-priorities"
+          "source": "https://www.nab.com.au/news/nab-updates/nab-simplifying-operating-model-and-alignment-to-customer-priorities",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-11-05",
           "type": "growth_guidance",
           "headline": "FY2026 net operating income rose 5.8%; business lending grew 10.5% and deposits 6.1%.",
-          "source": "https://www.nab.com.au/content/dam/nab/documents/reports/corporate/2026-full-year-results-management-discussion-analysis.pdf"
+          "source": "https://www.nab.com.au/content/dam/nab/documents/reports/corporate/2026-full-year-results-management-discussion-analysis.pdf",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-11-05",
           "type": "ai_strategy",
           "headline": "NAB outlined AI@NAB with Banker.AI, Customer.AI, Operations.AI, SDLC.AI, Obligations.AI and Cyber.AI.",
-          "source": "https://www.nab.com.au/content/dam/nab/documents/reports/corporate/2026-annual-report.pdf"
+          "source": "https://www.nab.com.au/content/dam/nab/documents/reports/corporate/2026-annual-report.pdf",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-12-09",
           "type": "incident",
           "headline": "DDoS attack disrupted NAB internet and app banking; NAB said no customer data was compromised.",
-          "source": "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196"
+          "source": "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-12-18",
           "type": "incident",
           "headline": "NAB restores balance and transaction history after internal-system outage",
-          "source": "https://7news.com.au/news/cyber-security/banking-chaos-nab-addresses-outage-affecting-online-customers-c-23315618.amp"
+          "source": "https://7news.com.au/news/cyber-security/banking-chaos-nab-addresses-outage-affecting-online-customers-c-23315618.amp",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-12-18",
           "type": "regulator_action",
           "headline": "APRA names NAB in severe trans-Tasman stress test, finds banks resilient",
-          "source": "https://www.apra.gov.au/news-and-publications/2026-trans-tasman-bank-stress-test"
+          "source": "https://www.apra.gov.au/news-and-publications/2026-trans-tasman-bank-stress-test",
+          "checked": "2026-12-20"
         }
       ],
       "stakeholders": [
@@ -2281,7 +2653,9 @@
             "talks_podcasts": "medium; investor results, AGM and parliamentary committee appearances",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "CFO",
@@ -2296,7 +2670,10 @@
             "talks_podcasts": "low",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-21",
+          "hand_checked": true
         },
         {
           "role": "CIO / CTO",
@@ -2311,7 +2688,9 @@
             "talks_podcasts": "medium; public enterprise technology and AI profile inferred from official business roles",
             "newsletter_blog": "low",
             "github": "unknown"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "Chief Risk Officer",
@@ -2326,13 +2705,15 @@
             "talks_podcasts": "low",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "CISO",
           "title": "Chief Information Security Officer / Group Chief Security Officer",
           "name": null,
-          "name_status": "assumption",
+          "name_status": "not published",
           "source": null,
           "interest": 0.9,
           "activity": {
@@ -2341,7 +2722,9 @@
             "talks_podcasts": "unknown",
             "newsletter_blog": "unknown",
             "github": "unknown"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         }
       ],
       "departments": [
@@ -2433,67 +2816,78 @@
           "date": "2026-02-05",
           "type": "ai_vendor_chosen",
           "headline": "ANZ deployed Salesforce Agentforce 360 in business banking CRM at APAC bank scale.",
-          "source": "https://exclusives.anz.com.au/newsroom/media/2026/february/anz-launches-agentic-ai-powered-crm-to-transform-business-banking/"
+          "source": "https://exclusives.anz.com.au/newsroom/media/2026/february/anz-launches-agentic-ai-powered-crm-to-transform-business-banking/",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-07-01",
           "type": "new_exec",
           "headline": "ANZ created a Chief Data and AI Officer role and hired Kai Yang.",
-          "source": "https://www.itnews.com.au/news/anz-banking-group-finds-ai-chief-625358"
+          "source": "https://www.itnews.com.au/news/anz-banking-group-finds-ai-chief-625358",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-09-07",
           "type": "ma_integration",
           "headline": "Suncorp Bank told customers they will migrate to ANZ platforms by June 2027.",
-          "source": "https://www.suncorpbank.com.au/about-us/newsroom/suncorp-bank-announces-customer-move-to-anz.html"
+          "source": "https://www.suncorpbank.com.au/about-us/newsroom/suncorp-bank-announces-customer-move-to-anz.html",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-11-09",
           "type": "earnings_up",
           "headline": "FY26 statutory profit rose 23% and cash profit rose 31% to A$7.591 billion.",
-          "source": "https://www.anz.com.au/newsroom/media/2026/november/2026-full-year-result---proposed-final-dividend/"
+          "source": "https://www.anz.com.au/newsroom/media/2026/november/2026-full-year-result---proposed-final-dividend/",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-11-09",
           "type": "efficiency_target",
           "headline": "ANZ delivered A$902 million gross cost savings and completed major role-reduction program.",
-          "source": "https://www.anz.com/content/dam/anzcom/shareholder/results-announcement/anz-FY26-results-transcript.pdf"
+          "source": "https://www.anz.com/content/dam/anzcom/shareholder/results-announcement/anz-FY26-results-transcript.pdf",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-11-09",
           "type": "ai_strategy",
           "headline": "CEO positioned AI as an ANZ 2030 enabler with governance, agents and control plane.",
-          "source": "https://www.exclusives.anz.com.au/newsroom/media/2026/november/anz-ceo-nuno-matos-remarks-investor-briefing-anz-2026-full-year-results/"
+          "source": "https://www.exclusives.anz.com.au/newsroom/media/2026/november/anz-ceo-nuno-matos-remarks-investor-briefing-anz-2026-full-year-results/",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-11-09",
           "type": "regulator_action",
           "headline": "Promontory reports show APRA remediation moving from design to implementation under CEU.",
-          "source": "https://www.anz.com.au/newsroom/media/2026/november/anz-non-financial-risk-management-promontory-second-and-third-reports/"
+          "source": "https://www.anz.com.au/newsroom/media/2026/november/anz-non-financial-risk-management-promontory-second-and-third-reports/",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-11-17",
           "type": "ai_vendor_chosen",
           "headline": "ANZ completed AWS data-platform migration using Amazon Bedrock-powered AI assistance.",
-          "source": "https://www.anz.com.au/newsroom/media/2026/november/anz-completes-major-cloud-data-transformation-strengthening-data-foundations-to-improve-customer-experiences/"
+          "source": "https://www.anz.com.au/newsroom/media/2026/november/anz-completes-major-cloud-data-transformation-strengthening-data-foundations-to-improve-customer-experiences/",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-12-18",
           "type": "regulator_action",
           "headline": "APRA stress test included ANZ and found major banks remained resilient",
-          "source": "https://www.apra.gov.au/news-and-publications/2026-trans-tasman-bank-stress-test"
+          "source": "https://www.apra.gov.au/news-and-publications/2026-trans-tasman-bank-stress-test",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-12-19",
           "type": "incident",
           "headline": "ANZ scheduled VAM and Liquidity Management outage completed after one hour",
-          "source": "https://pingoru.io/providers/anz-australia/incidents/12540073"
+          "source": "https://pingoru.io/providers/anz-australia/incidents/12540073",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-12-20",
           "type": "incident",
           "headline": "ANZ Transactive Trade and APEA services entered scheduled global maintenance outage",
-          "source": "https://pingoru.io/providers/anz-australia/incidents/12541895"
+          "source": "https://pingoru.io/providers/anz-australia/incidents/12541895",
+          "checked": "2026-12-20"
         }
       ],
       "stakeholders": [
@@ -2510,7 +2904,9 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "medium",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "CFO",
@@ -2525,7 +2921,9 @@
             "talks_podcasts": "low",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "CIO / CTO",
@@ -2540,7 +2938,10 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "high",
             "github": "unknown"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-21",
+          "hand_checked": true
         },
         {
           "role": "Chief Digital Officer",
@@ -2555,7 +2956,9 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "low",
             "github": "unknown"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "Chief Risk Officer",
@@ -2570,7 +2973,9 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "medium",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "CISO",
@@ -2585,7 +2990,9 @@
             "talks_podcasts": "low",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         }
       ],
       "departments": [
@@ -2670,73 +3077,85 @@
           "date": "2026-01-19",
           "type": "ai_strategy",
           "headline": "Macquarie launched Q, an AI-powered banking assistant for personalised customer support",
-          "source": "https://www.macquarie.com/li/en/about/news/2026/macquarie-reimagines-customer-focused-banking-with-launch-of-q.html"
+          "source": "https://www.macquarie.com/li/en/about/news/2026/macquarie-reimagines-customer-focused-banking-with-launch-of-q.html",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-02-10",
           "type": "ai_strategy",
           "headline": "Operational briefing positioned data and AI as strategic enablers across BFS, CGM, MAM and MacCap",
-          "source": "https://www.macquarie.com/assets/macq/investor/results-and-presentations/2026/macquarie-group-2026-operational-briefing-presentation.pdf"
+          "source": "https://www.macquarie.com/assets/macq/investor/results-and-presentations/2026/macquarie-group-2026-operational-briefing-presentation.pdf",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-05-08",
           "type": "earnings_up",
           "headline": "FY2026 profit rose 30% to A$4.847bn; net operating income rose 13%",
-          "source": "https://www.macquarie.com/nz/en/about/news/2026/macquarie-group-fy26-result-announcement.html"
+          "source": "https://www.macquarie.com/nz/en/about/news/2026/macquarie-group-fy26-result-announcement.html",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-05-08",
           "type": "ai_vendor_chosen",
           "headline": "Annual report says Google AI productivity platform deployed across BFS; 90% completed GenAI training",
-          "source": "https://www.macquarie.com/assets/macq/investor/results-and-presentations/2026/macquarie-group-fy26-annual-report.pdf"
+          "source": "https://www.macquarie.com/assets/macq/investor/results-and-presentations/2026/macquarie-group-fy26-annual-report.pdf",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-07-23",
           "type": "new_exec",
           "headline": "Macquarie announced Greg Ward would succeed Shemara Wikramanayake as Group CEO",
-          "source": "https://www.macquarie.com/fi/en/about/news/2026/shemara-wikramanayake-to-retire-in-november-2026-greg-ward-to-become-managing-director-and-ceo-of-macquarie-group.html"
+          "source": "https://www.macquarie.com/fi/en/about/news/2026/shemara-wikramanayake-to-retire-in-november-2026-greg-ward-to-become-managing-director-and-ceo-of-macquarie-group.html",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-11-06",
           "type": "earnings_up",
           "headline": "1H27 profit rose 50% year over year to A$2.478bn",
-          "source": "https://www.macquarie.com/li/en/about/news/2026/macquarie-group-hy27-result-announcement.html"
+          "source": "https://www.macquarie.com/li/en/about/news/2026/macquarie-group-hy27-result-announcement.html",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-11-06",
           "type": "regulator_action",
           "headline": "APRA imposed oversight after NOHC capital miscalculation and added A$100m governance overlay",
-          "source": "https://www.apra.gov.au/news-and-publications/apra-takes-action-breach-nohc-authority-condition-macquarie-group"
+          "source": "https://www.apra.gov.au/news-and-publications/apra-takes-action-breach-nohc-authority-condition-macquarie-group",
+          "checked": "2026-12-20"
         },
         {
           "date": "2027-04-01",
           "type": "new_exec",
           "headline": "Tony Graham to become Chief Information Officer and join Executive Committee",
-          "source": "https://www.macquarie.com/au/en/about/news/2026/macquarie-announces-retirement-of-stuart-green-and-nicole-sorbara-and-changes-to-executive-committee.html"
+          "source": "https://www.macquarie.com/au/en/about/news/2026/macquarie-announces-retirement-of-stuart-green-and-nicole-sorbara-and-changes-to-executive-committee.html",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-12-18",
           "type": "ai_strategy",
           "headline": "Macquarie pilots AI-assisted cloud control plane to speed AWS feature onboarding",
-          "source": "https://www.itnews.com.au/news/macquarie-group-cuts-aws-feature-onboarding-from-over-two-months-to-a-day-631183"
+          "source": "https://www.itnews.com.au/news/macquarie-group-cuts-aws-feature-onboarding-from-over-two-months-to-a-day-631183",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-12-18",
           "type": "regulator_action",
           "headline": "CMA consults on Macquarie Energy Assets merger undertakings",
-          "source": "https://www.gov.uk/cma-cases/macquarie-asset-management-slash-energy-assets-group-merger-inquiry"
+          "source": "https://www.gov.uk/cma-cases/macquarie-asset-management-slash-energy-assets-group-merger-inquiry",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-12-18",
           "type": "ma_announced",
           "headline": "Stonepeak and Bernhard close Cleco acquisition from Macquarie-led consortium",
-          "source": "https://stonepeak.com/news/stonepeak-and-bernhard-complete-acquisition-of-cleco"
+          "source": "https://stonepeak.com/news/stonepeak-and-bernhard-complete-acquisition-of-cleco",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-12-19",
           "type": "ma_announced",
           "headline": "Macquarie hands KCom control to lenders after writedown",
-          "source": "https://www.ft.com/content/7fa8c515-d920-45e4-8193-ab18a03a0abd"
+          "source": "https://www.ft.com/content/7fa8c515-d920-45e4-8193-ab18a03a0abd",
+          "checked": "2026-12-20"
         }
       ],
       "stakeholders": [
@@ -2745,7 +3164,7 @@
           "title": "Managing Director and Chief Executive Officer",
           "name": "Greg Ward",
           "name_status": "confirmed",
-          "source": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03159226-2A1709335",
+          "source": "https://macquarie.com/au/en/about/company/executive-committee.html",
           "interest": 0.86,
           "activity": {
             "linkedin": "unknown",
@@ -2753,14 +3172,17 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-21",
+          "hand_checked": true
         },
         {
           "role": "CFO",
           "title": "Chief Financial Officer and Head of Financial Management, People and Engagement",
           "name": "Frank Kwok",
           "name_status": "confirmed",
-          "source": "https://www.macquarie.com/us/en/about/company/executive-committee.html",
+          "source": "https://macquarie.com/au/en/about/company/executive-committee.html",
           "interest": 0.72,
           "activity": {
             "linkedin": "unknown",
@@ -2768,13 +3190,16 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-21",
+          "hand_checked": true
         },
         {
           "role": "CIO / CTO",
           "title": "Chief Technology Officer",
           "name": "David Tough",
-          "name_status": "confirmed",
+          "name_status": "verify",
           "source": "https://www.macquarie.com/assets/macq/investor/results-and-presentations/2026/macquarie-group-2026-operational-briefing-presentation.pdf",
           "interest": 0.9,
           "activity": {
@@ -2783,13 +3208,16 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "low",
             "github": "unknown"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-21",
+          "hand_checked": true
         },
         {
           "role": "CIO / CTO",
           "title": "Chief Information Officer, announced effective 1 April 2027",
           "name": "Tony Graham",
-          "name_status": "confirmed",
+          "name_status": "verify",
           "source": "https://www.macquarie.com/au/en/about/news/2026/macquarie-announces-retirement-of-stuart-green-and-nicole-sorbara-and-changes-to-executive-committee.html",
           "interest": 0.91,
           "activity": {
@@ -2798,13 +3226,16 @@
             "talks_podcasts": "low",
             "newsletter_blog": "low",
             "github": "unknown"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-21",
+          "hand_checked": true
         },
         {
           "role": "CISO",
           "title": "Chief Information Security Officer",
           "name": null,
-          "name_status": "assumption",
+          "name_status": "not published",
           "source": null,
           "interest": 0.74,
           "activity": {
@@ -2813,7 +3244,9 @@
             "talks_podcasts": "unknown",
             "newsletter_blog": "unknown",
             "github": "unknown"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "Chief Digital Officer",
@@ -2828,14 +3261,16 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "low",
             "github": "unknown"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "Chief Risk Officer",
           "title": "Chief Risk Officer and Head of Risk Management Group",
           "name": "Andrew Cassidy",
           "name_status": "confirmed",
-          "source": "https://www.macquarie.com/assets/macq/investor/results-and-presentations/2026/macquarie-group-fy26-annual-report.pdf",
+          "source": "https://macquarie.com/au/en/about/company/executive-committee.html",
           "interest": 0.82,
           "activity": {
             "linkedin": "unknown",
@@ -2843,7 +3278,10 @@
             "talks_podcasts": "low",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-21",
+          "hand_checked": true
         }
       ],
       "departments": [
@@ -2928,61 +3366,71 @@
           "date": "2026-02-11",
           "type": "layoffs",
           "headline": "Telstra proposed up to 650 role cuts tied to Infosys outsourcing and Accenture AI JV changes.",
-          "source": "https://www.abc.net.au/news/2026-02-11/telstra-axes-600-roles-in-redundancy-round-outsourcing-to-india/106331708"
+          "source": "https://www.abc.net.au/news/2026-02-11/telstra-axes-600-roles-in-redundancy-round-outsourcing-to-india/106331708",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-02-19",
           "type": "earnings_up",
           "headline": "1H26 profit rose 8.1% to A$1.2bn; EBITDAaL rose 4.9% to A$4.2bn.",
-          "source": "https://announcements.asx.com.au/asxpdf/20260219/pdf/06wgkh8gnct92z.pdf"
+          "source": "https://announcements.asx.com.au/asxpdf/20260219/pdf/06wgkh8gnct92z.pdf",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-04-20",
           "type": "ai_strategy",
           "headline": "Telstra said AI is core to strategy, with Copilot, Accenture, Quantium and hundreds of AI use cases.",
-          "source": "https://www.telstra.com.au/exchange/telstra-s-ai-transformation--strategy--partnerships-and-real-wor"
+          "source": "https://www.telstra.com.au/exchange/telstra-s-ai-transformation--strategy--partnerships-and-real-wor",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-05-26",
           "type": "new_exec",
           "headline": "Kim Krogh Andersen became Group Executive, Network, Product and Technology after technology and network functions merged.",
-          "source": "https://www.telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/telstra-annual-report-2026.pdf"
+          "source": "https://www.telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/telstra-annual-report-2026.pdf",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-07-08",
           "type": "incident",
           "headline": "Major mobile network outage disrupted voice, data and Triple Zero calls across Australia.",
-          "source": "https://www.telstra.com.au/exchange/some-mobile-calls-and-data-services-are-affected-today--here-s-w"
+          "source": "https://www.telstra.com.au/exchange/some-mobile-calls-and-data-services-are-affected-today--here-s-w",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-07-08",
           "type": "regulator_action",
           "headline": "ACMA opened an investigation into Telstra emergency-call and outage-communications compliance after the July outage.",
-          "source": "https://www.acma.gov.au/acma-statement-telstra-outage"
+          "source": "https://www.acma.gov.au/acma-statement-telstra-outage",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-08-13",
           "type": "earnings_up",
           "headline": "FY26 EBITDAaL rose 3.0% to A$8.245bn and profit for the year rose to A$2.406bn.",
-          "source": "https://www.telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/telstra-annual-report-2026.pdf"
+          "source": "https://www.telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/telstra-annual-report-2026.pdf",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-08-13",
           "type": "efficiency_target",
           "headline": "FY26 operating expenses fell 2.6%; direct roles fell 4.0% amid Enterprise reset and Consumer optimisation.",
-          "source": "https://www.telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/telstra-annual-report-2026.pdf"
+          "source": "https://www.telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/telstra-annual-report-2026.pdf",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-12-18",
           "type": "ai_strategy",
           "headline": "Telstra and Ericsson advance autonomous 5G energy management.",
-          "source": "https://www.ericsson.com/en/press-releases/7/2026/ericsson-and-telstra-advance-autonomous-5g-with-smarter-energy-management"
+          "source": "https://www.ericsson.com/en/press-releases/7/2026/ericsson-and-telstra-advance-autonomous-5g-with-smarter-energy-management",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-12-20",
           "type": "incident",
           "headline": "Five-day Telstra mobile outage disrupted Harvey businesses before Sunday restoration.",
-          "source": "https://www.abc.net.au/news/2026-12-20/telstra-mobile-outage-harvey/107519790"
+          "source": "https://www.abc.net.au/news/2026-12-20/telstra-mobile-outage-harvey/107519790",
+          "checked": "2026-12-20"
         }
       ],
       "stakeholders": [
@@ -2999,7 +3447,9 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "CFO",
@@ -3014,7 +3464,9 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "CIO / CTO",
@@ -3029,7 +3481,9 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "low",
             "github": "unknown"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "CISO",
@@ -3044,7 +3498,9 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "low",
             "github": "unknown"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "Chief Digital Officer",
@@ -3059,7 +3515,9 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "Chief Risk Officer",
@@ -3074,7 +3532,9 @@
             "talks_podcasts": "low",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         }
       ],
       "departments": [
@@ -3159,49 +3619,57 @@
           "date": "2026-02-13",
           "type": "ai_vendor_chosen",
           "headline": "Google Cloud selected for Gemini Enterprise agentic retail and productivity rollout.",
-          "source": "https://www.googlecloudpresscorner.com/2026-02-12-Wesfarmers-teams-up-with-Google-Cloud-to-supercharge-retail-with-Agentic-AI"
+          "source": "https://www.googlecloudpresscorner.com/2026-02-12-Wesfarmers-teams-up-with-Google-Cloud-to-supercharge-retail-with-Agentic-AI",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-02-13",
           "type": "ai_vendor_chosen",
           "headline": "Microsoft multi-year AI and cloud partnership spans Azure OpenAI, Copilot and cloud services.",
-          "source": "https://news.microsoft.com/source/asia/features/wesfarmers-and-microsoft-announce-multi-year-strategic-partnership-to-accelerate-ai-powered-innovation/"
+          "source": "https://news.microsoft.com/source/asia/features/wesfarmers-and-microsoft-announce-multi-year-strategic-partnership-to-accelerate-ai-powered-innovation/",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-06-10",
           "type": "ai_strategy",
           "headline": "Strategy briefing frames AI, data and digital as core to digital-native retail ambition.",
-          "source": "https://www3.wesfarmers.com.au/docs/default-source/asx-announcements/2026-strategy-briefing-day-presentation-20260609213005.pdf"
+          "source": "https://www3.wesfarmers.com.au/docs/default-source/asx-announcements/2026-strategy-briefing-day-presentation-20260609213005.pdf",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-08-27",
           "type": "earnings_up",
           "headline": "FY26 revenue rose 3.4%; NPAT excluding prior-year significant items rose 8.3%.",
-          "source": "https://www.marketindex.com.au/asx/wes/announcements/2026-full-year-results-6A1340491"
+          "source": "https://www.marketindex.com.au/asx/wes/announcements/2026-full-year-results-6A1340491",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-08-27",
           "type": "new_exec",
           "headline": "Rachael McVitty named incoming Bunnings Group Managing Director from February 2027.",
-          "source": "https://www3.wesfarmers.com.au/docs/default-source/asx-announcements/bunnings-group-managing-director-retirement-and-appointment-20260826214504.pdf"
+          "source": "https://www3.wesfarmers.com.au/docs/default-source/asx-announcements/bunnings-group-managing-director-retirement-and-appointment-20260826214504.pdf",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-12-10",
           "type": "incident",
           "headline": "Bunnings database breach exposed about 70,000 customer and supplier records.",
-          "source": "https://announcements.asx.com.au/asxpdf/20261210/pdf/077q5yw6jc2746.pdf"
+          "source": "https://announcements.asx.com.au/asxpdf/20261210/pdf/077q5yw6jc2746.pdf",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-12-14",
           "type": "incident",
           "headline": "Bunnings investigation found further unauthorised access to e-commerce customer data.",
-          "source": "https://announcements.asx.com.au/asxpdf/20261214/pdf/077tgskq4ffnhr.pdf"
+          "source": "https://announcements.asx.com.au/asxpdf/20261214/pdf/077tgskq4ffnhr.pdf",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-12-19",
           "type": "incident",
           "headline": "Kmart customer data accessed through Yotpo marketing platform",
-          "source": "https://www.channelnewsasia.com/business/australia-kmart-apologises-cyberattack-yotpo-6726686"
+          "source": "https://www.channelnewsasia.com/business/australia-kmart-apologises-cyberattack-yotpo-6726686",
+          "checked": "2026-12-20"
         }
       ],
       "stakeholders": [
@@ -3218,7 +3686,9 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "unknown",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "CFO",
@@ -3233,13 +3703,15 @@
             "talks_podcasts": "low",
             "newsletter_blog": "unknown",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "CIO / CTO",
           "title": "Chief Information Officer / Chief Technology Officer",
           "name": null,
-          "name_status": "assumption",
+          "name_status": "not published",
           "source": null,
           "interest": 0.82,
           "activity": {
@@ -3248,14 +3720,16 @@
             "talks_podcasts": "unknown",
             "newsletter_blog": "unknown",
             "github": "unknown"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "Chief Digital Officer",
           "title": "Executive General Manager, OneDigital",
           "name": "Leah Balter",
           "name_status": "confirmed",
-          "source": "https://www.wesfarmers.com.au/who-we-are/leadership-team",
+          "source": "https://www.wesfarmers.com.au/who-we-are/leadership-team/profile/leah-balter",
           "interest": 0.96,
           "activity": {
             "linkedin": "unknown",
@@ -3263,7 +3737,10 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "unknown",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-21",
+          "hand_checked": true
         },
         {
           "role": "CISO",
@@ -3278,13 +3755,15 @@
             "talks_podcasts": "low",
             "newsletter_blog": "unknown",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "Chief Risk Officer",
           "title": "General Manager Risk and Compliance",
           "name": null,
-          "name_status": "assumption",
+          "name_status": "not published",
           "source": "https://www.wesfarmers.com.au/docs/default-source/asx-announcements/2025-corporate-governance-statement-and-appendix-4g-20250827220208.pdf",
           "interest": 0.67,
           "activity": {
@@ -3293,7 +3772,9 @@
             "talks_podcasts": "unknown",
             "newsletter_blog": "unknown",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         }
       ],
       "departments": [
@@ -3378,61 +3859,71 @@
           "date": "2026-03-13",
           "type": "new_exec",
           "headline": "CTO Mike Sackman exits; operations chief Matt Swindells assumes interim CTO responsibilities.",
-          "source": "https://www.itnews.com.au/news/coles-group-cto-is-leaving-after-a-year-624240"
+          "source": "https://www.itnews.com.au/news/coles-group-cto-is-leaving-after-a-year-624240",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-05-14",
           "type": "regulator_action",
           "headline": "Federal Court finds Coles made misleading Down Down discount representations in ACCC proceedings.",
-          "source": "https://www.accc.gov.au/media-release/court-finds-that-coles-misled-customers-over-down-down-claims"
+          "source": "https://www.accc.gov.au/media-release/court-finds-that-coles-misled-customers-over-down-down-claims",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-05-22",
           "type": "regulator_action",
           "headline": "Coles pays ACCC infringement notice penalties for alleged Dairy Code breaches.",
-          "source": "https://www.accc.gov.au/media-release/coles-and-brownes-pay-infringement-notice-penalties-for-alleged-dairy-code-breaches"
+          "source": "https://www.accc.gov.au/media-release/coles-and-brownes-pay-infringement-notice-penalties-for-alleged-dairy-code-breaches",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-08-25",
           "type": "earnings_up",
           "headline": "FY26 sales revenue rose 2.8%; EBIT excluding significant items rose 9.9%.",
-          "source": "https://www.colesgroup.com.au/FormBuilder/_Resource/_module/ir5sKeTxxEOndzdh00hWJw/file/Annual_Report_2026.pdf"
+          "source": "https://www.colesgroup.com.au/FormBuilder/_Resource/_module/ir5sKeTxxEOndzdh00hWJw/file/Annual_Report_2026.pdf",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-08-25",
           "type": "ai_strategy",
           "headline": "Annual report says AI is embedded and ChatGPT Enterprise rolled out to store support centre team members.",
-          "source": "https://www.colesgroup.com.au/FormBuilder/_Resource/_module/ir5sKeTxxEOndzdh00hWJw/file/Annual_Report_2026.pdf"
+          "source": "https://www.colesgroup.com.au/FormBuilder/_Resource/_module/ir5sKeTxxEOndzdh00hWJw/file/Annual_Report_2026.pdf",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-09-07",
           "type": "ai_vendor_chosen",
           "headline": "Coles confirms Palantir delivered operational value but will not renew the partnership.",
-          "source": "https://insideretail.com.au/sectors/supermarkets/coles-claims-palantir-wasnt-used-for-surveillance-ends-partnership-202609"
+          "source": "https://insideretail.com.au/sectors/supermarkets/coles-claims-palantir-wasnt-used-for-surveillance-ends-partnership-202609",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-11-16",
           "type": "incident",
           "headline": "Coles discloses cyber security incident and engages ACSC and global cyber experts.",
-          "source": "https://www.colesgroup.com.au/DownloadFile.axd?file=%2FReport%2FComNews%2F20261116%2F03161766.pdf"
+          "source": "https://www.colesgroup.com.au/DownloadFile.axd?file=%2FReport%2FComNews%2F20261116%2F03161766.pdf",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-12-20",
           "type": "hiring",
           "headline": "Coles is hiring AI Commerce engineers to build customer-facing website and app agents.",
-          "source": "https://careers.colesgroup.com.au/job/Hawthorn-East-Melbourne-AI-Engineer-Hawthorn-East-VIC-3123/1370642566/"
+          "source": "https://careers.colesgroup.com.au/job/Hawthorn-East-Melbourne-AI-Engineer-Hawthorn-East-VIC-3123/1370642566/",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-12-18",
           "type": "incident",
           "headline": "ABC says Coles cyberattack was AI-assisted and disrupted stores, refunds and distribution",
-          "source": "https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394"
+          "source": "https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-12-18",
           "type": "incident",
           "headline": "Coles boosts deliveries as Christmas grocery supply lines stretch",
-          "source": "https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924"
+          "source": "https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924",
+          "checked": "2026-12-20"
         }
       ],
       "stakeholders": [
@@ -3449,7 +3940,9 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "CFO",
@@ -3464,14 +3957,16 @@
             "talks_podcasts": "low",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "CIO / CTO",
-          "title": "Chief Operations and Supply Chain Officer; interim Chief Technology Officer responsibilities from March 2026",
+          "title": "Chief Operating Officer; interim technology lead after CTO Mike Sackman's 2026 departure",
           "name": "Matt Swindells",
-          "name_status": "confirmed",
-          "source": "https://www.colesgroup.com.au/FormBuilder/_Resource/_module/ir5sKeTxxEOndzdh00hWJw/file/Annual_Report_2026.pdf",
+          "name_status": "verify",
+          "source": "https://www.itnews.com.au/news/coles-group-cto-is-leaving-after-a-year-624240",
           "interest": 0.95,
           "activity": {
             "linkedin": "unknown",
@@ -3479,7 +3974,10 @@
             "talks_podcasts": "low",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-21",
+          "hand_checked": true
         },
         {
           "role": "Chief Digital Officer",
@@ -3494,7 +3992,9 @@
             "talks_podcasts": "low",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "Chief Risk Officer",
@@ -3509,7 +4009,9 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "CISO",
@@ -3524,7 +4026,9 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         }
       ],
       "departments": [
@@ -3616,55 +4120,64 @@
           "date": "2025-12-23",
           "type": "ma_announced",
           "headline": "Ramsay agreed to acquire National Capital Private Hospital from Healthscope entities for A$251m.",
-          "source": "https://announcements.asx.com.au/asxpdf/20251223/pdf/06tnjg0c9k5tvw.pdf"
+          "source": "https://announcements.asx.com.au/asxpdf/20251223/pdf/06tnjg0c9k5tvw.pdf",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-08-27",
           "type": "earnings_up",
           "headline": "FY2026 revenue and underlying profit rose, with group NPAT up 22.9% on the prior year.",
-          "source": "https://www.ramsayhealth.com/globalassets/global/investor-centre/investor-centre-pdfs/fy26-appendix-4e-and-full-year-results.pdf"
+          "source": "https://www.ramsayhealth.com/globalassets/global/investor-centre/investor-centre-pdfs/fy26-appendix-4e-and-full-year-results.pdf",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-08-31",
           "type": "ma_integration",
           "headline": "Ramsay completed the National Capital acquisition; integration into the group began from 1 September.",
-          "source": "https://www.ramsayhealth.com/globalassets/global/investor-centre/investor-centre-pdfs/2026-rhc-annual-report.pdf"
+          "source": "https://www.ramsayhealth.com/globalassets/global/investor-centre/investor-centre-pdfs/2026-rhc-annual-report.pdf",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-09-24",
           "type": "ai_strategy",
           "headline": "Annual report put digital and AI at the centre of One Ramsay advantages and responsible AI governance.",
-          "source": "https://www.ramsayhealth.com/globalassets/global/investor-centre/investor-centre-pdfs/2026-rhc-annual-report.pdf"
+          "source": "https://www.ramsayhealth.com/globalassets/global/investor-centre/investor-centre-pdfs/2026-rhc-annual-report.pdf",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-11-27",
           "type": "ma_integration",
           "headline": "Ramsay Sant\u00e9 demerger scheme became legally effective, simplifying Ramsay toward Australia and UK operations.",
-          "source": "https://announcements.asx.com.au/asxpdf/20261127/pdf/07756g38jcw7x5.pdf"
+          "source": "https://announcements.asx.com.au/asxpdf/20261127/pdf/07756g38jcw7x5.pdf",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-11-30",
           "type": "growth_guidance",
           "headline": "Investor Day reaffirmed FY27 EBIT growth and margin improvement outlook for the Funding Group.",
-          "source": "https://announcements.asx.com.au/asxpdf/20261130/pdf/0777916hhz5tw0.pdf"
+          "source": "https://announcements.asx.com.au/asxpdf/20261130/pdf/0777916hhz5tw0.pdf",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-12-01",
           "type": "regulator_action",
           "headline": "WorkSafe Victoria accepted an enforceable undertaking after Mitcham Private Hospital safety charges.",
-          "source": "https://www.worksafe.vic.gov.au/prosecution-result-summaries-enforceable-undertakings?onn=ramsay-health-care-australia-pty-limited"
+          "source": "https://www.worksafe.vic.gov.au/prosecution-result-summaries-enforceable-undertakings?onn=ramsay-health-care-australia-pty-limited",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-12-20",
           "type": "hiring",
           "headline": "Ramsay careers page shows 134 open roles, newest posted December 20",
-          "source": "https://jobstacky.com/company-status/ramsay-health-care"
+          "source": "https://jobstacky.com/company-status/ramsay-health-care",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-12-18",
           "type": "growth_guidance",
           "headline": "Ramsay and Medibank expanded mental health recovery support to eight hospitals",
-          "source": "https://www.ramsaynews.com.au/General-News/Medibank-and-Ramsay-expand-mental-health-support-beyond-hospital"
+          "source": "https://www.ramsaynews.com.au/General-News/Medibank-and-Ramsay-expand-mental-health-support-beyond-hospital",
+          "checked": "2026-12-20"
         }
       ],
       "stakeholders": [
@@ -3681,7 +4194,9 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "CFO",
@@ -3696,14 +4211,16 @@
             "talks_podcasts": "low",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "CIO / CTO",
           "title": "Group Executive Technology & Digital",
           "name": "Dr John Doulis",
           "name_status": "confirmed",
-          "source": "https://prod.ramsayhealth.com/en/about/board-and-management/",
+          "source": "https://www.ramsayhealth.com/en/about/john-doulis/",
           "interest": 0.9,
           "activity": {
             "linkedin": "unknown",
@@ -3711,14 +4228,17 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "low",
             "github": "unknown"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-21",
+          "hand_checked": true
         },
         {
           "role": "Chief Digital Officer",
           "title": "Group Executive Technology & Digital",
           "name": "Dr John Doulis",
           "name_status": "confirmed",
-          "source": "https://prod.ramsayhealth.com/en/about/board-and-management/",
+          "source": "https://www.ramsayhealth.com/en/about/john-doulis/",
           "interest": 0.92,
           "activity": {
             "linkedin": "unknown",
@@ -3726,7 +4246,10 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "low",
             "github": "unknown"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-21",
+          "hand_checked": true
         },
         {
           "role": "CISO",
@@ -3741,7 +4264,9 @@
             "talks_podcasts": "high",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         }
       ],
       "departments": [
@@ -3833,43 +4358,50 @@
           "date": "2026-02-19",
           "type": "earnings_up",
           "headline": "H1 revenue rose 17% and net profit 11%; FY2026 EBITDA guidance maintained.",
-          "source": "https://investors.sonichealthcare.com/DownloadFile.axd?file=%2FReport%2FComNews%2F20260219%2F03058289.pdf"
+          "source": "https://investors.sonichealthcare.com/DownloadFile.axd?file=%2FReport%2FComNews%2F20260219%2F03058289.pdf",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-04-22",
           "type": "ai_vendor_chosen",
           "headline": "Zscaler case study says Sonic moved from unmanaged to secured AI usage using zero trust.",
-          "source": "https://www.zscaler.com/kr/blogs/customer-stories/sonic-healthcare-balances-ai-opportunities-and-cybersecurity-zero-trust"
+          "source": "https://www.zscaler.com/kr/blogs/customer-stories/sonic-healthcare-balances-ai-opportunities-and-cybersecurity-zero-trust",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-08-20",
           "type": "earnings_up",
           "headline": "FY2026 revenue rose 13%; underlying net profit rose 17%; EBITDA guidance achieved.",
-          "source": "https://investors.sonichealthcare.com/DownloadFile.axd?file=%2FReport%2FComNews%2F20260820%2F03123459.pdf"
+          "source": "https://investors.sonichealthcare.com/DownloadFile.axd?file=%2FReport%2FComNews%2F20260820%2F03123459.pdf",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-08-20",
           "type": "ai_strategy",
           "headline": "Digital and AI transformation began with global infrastructure modernisation and about A$30m annual investment for three years.",
-          "source": "https://investors.sonichealthcare.com/DownloadFile.axd?file=%2FReport%2FComNews%2F20260820%2F03123463.pdf"
+          "source": "https://investors.sonichealthcare.com/DownloadFile.axd?file=%2FReport%2FComNews%2F20260820%2F03123463.pdf",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-08-20",
           "type": "ma_integration",
           "headline": "LADR integration proceeded successfully, with extensive sales, logistics, IT and finance integration and further synergies expected.",
-          "source": "https://investors.sonichealthcare.com/FormBuilder/_Resource/_module/T8Ln_c4ibUqyFnnNe9zNRA/docs/Reports/AR/SHL_AnnualReport_2026.pdf"
+          "source": "https://investors.sonichealthcare.com/FormBuilder/_Resource/_module/T8Ln_c4ibUqyFnnNe9zNRA/docs/Reports/AR/SHL_AnnualReport_2026.pdf",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-11-19",
           "type": "growth_guidance",
           "headline": "AGM reaffirmed FY2027 EBITDA guidance of A$1.95bn-A$2.03bn; Australian Pathology YTD organic growth 6%.",
-          "source": "https://investors.sonichealthcare.com/DownloadFile.axd?file=%2FReport%2FComNews%2F20261119%2F03163646.pdf"
+          "source": "https://investors.sonichealthcare.com/DownloadFile.axd?file=%2FReport%2FComNews%2F20261119%2F03163646.pdf",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-11-19",
           "type": "new_exec",
           "headline": "New global leadership roles named Chief Digital, Data and Information Officer and Chief People Officer.",
-          "source": "https://investors.sonichealthcare.com/DownloadFile.axd?file=%2FReport%2FComNews%2F20261119%2F03163646.pdf"
+          "source": "https://investors.sonichealthcare.com/DownloadFile.axd?file=%2FReport%2FComNews%2F20261119%2F03163646.pdf",
+          "checked": "2026-12-20"
         }
       ],
       "stakeholders": [
@@ -3886,7 +4418,9 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "CFO",
@@ -3901,13 +4435,15 @@
             "talks_podcasts": "low",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "CIO / CTO",
           "title": "Global Chief Digital, Data and Information Officer",
           "name": "Matthias Hansen",
-          "name_status": "confirmed",
+          "name_status": "verify",
           "source": "https://investors.sonichealthcare.com/DownloadFile.axd?file=%2FReport%2FComNews%2F20261119%2F03163646.pdf",
           "interest": 0.93,
           "activity": {
@@ -3916,7 +4452,10 @@
             "talks_podcasts": "low",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-21",
+          "hand_checked": true
         },
         {
           "role": "CISO",
@@ -3931,13 +4470,15 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "medium",
             "github": "unknown"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "Chief Risk Officer",
           "title": "Chief Risk Officer",
           "name": null,
-          "name_status": "assumption",
+          "name_status": "not published",
           "source": null,
           "interest": 0.48,
           "activity": {
@@ -3946,7 +4487,9 @@
             "talks_podcasts": "unknown",
             "newsletter_blog": "unknown",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         }
       ],
       "departments": [
@@ -4032,64 +4575,73 @@
           "date": "2026-04-22",
           "type": "efficiency_target",
           "headline": "Guidance cut included plans to reshape cost base and free capacity for growth investment.",
-          "source": "https://assets.cochlear.com/api/public/content/2802805755db48f5a0a6136911652d4f?v=08da52cd"
+          "source": "https://assets.cochlear.com/api/public/content/2802805755db48f5a0a6136911652d4f?v=08da52cd",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-08-18",
           "type": "growth_guidance",
           "headline": "FY27 guidance set low-single-digit constant-currency revenue growth and A$330-350m underlying net profit.",
-          "source": "https://assets.cochlear.com/api/public/content/0b55c80777054c1aafbe150960c27a1b"
+          "source": "https://assets.cochlear.com/api/public/content/0b55c80777054c1aafbe150960c27a1b",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-08-18",
           "type": "efficiency_target",
           "headline": "FY26 result cites fixed-cost reductions, cost discipline and A$32m restructuring costs from organisational changes.",
-          "source": "https://assets.cochlear.com/api/public/content/0b55c80777054c1aafbe150960c27a1b"
+          "source": "https://assets.cochlear.com/api/public/content/0b55c80777054c1aafbe150960c27a1b",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-09-30",
           "type": "regulator_action",
           "headline": "FDA Class II recall opened for limited Nucleus Nexa CI1000 implants with potential electrode open circuits.",
-          "source": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRes/res.cfm?id=223302"
+          "source": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRes/res.cfm?id=223302",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-11-13",
           "type": "growth_guidance",
           "headline": "Capital Markets Day reaffirmed FY27 guidance and ambition for about 10% annual underlying profit growth.",
-          "source": "https://announcements.asx.com.au/asxpdf/20261113/pdf/076k8mwlwnyss9.pdf"
+          "source": "https://announcements.asx.com.au/asxpdf/20261113/pdf/076k8mwlwnyss9.pdf",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-11-13",
           "type": "ai_strategy",
           "headline": "CIO presented secure core, data and AI platform, and edge technologies to scale AI safely.",
-          "source": "https://announcements.asx.com.au/asxpdf/20261113/pdf/076k8mwlwnyss9.pdf"
+          "source": "https://announcements.asx.com.au/asxpdf/20261113/pdf/076k8mwlwnyss9.pdf",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-11-13",
           "type": "ai_vendor_chosen",
           "headline": "Cochlear named AWS AI walled garden, Anthropic Claude, Amazon Quick and GitHub Copilot as AI tools.",
-          "source": "https://announcements.asx.com.au/asxpdf/20261113/pdf/076k8mwlwnyss9.pdf"
+          "source": "https://announcements.asx.com.au/asxpdf/20261113/pdf/076k8mwlwnyss9.pdf",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-12-16",
           "type": "hiring",
           "headline": "Sydney role seeks senior systems engineer for software systems, regulated product architecture and traceability.",
-          "source": "https://cochlear.wd3.myworkdayjobs.com/cochlear_careers/job/Sydney/Senior-Systems-Engineer_R-624563-1"
+          "source": "https://cochlear.wd3.myworkdayjobs.com/cochlear_careers/job/Sydney/Senior-Systems-Engineer_R-624563-1",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-12-18",
           "type": "new_exec",
           "headline": "Cochlear appoints Anthony Bishop as next CEO, succeeding retiring Dig Howitt",
-          "source": "https://announcements.asx.com.au/asxpdf/20261218/pdf/077zqrm75lxmkl.pdf#page=1"
+          "source": "https://announcements.asx.com.au/asxpdf/20261218/pdf/077zqrm75lxmkl.pdf#page=1",
+          "checked": "2026-12-20"
         }
       ],
       "stakeholders": [
         {
           "role": "CEO",
-          "title": "CEO & President and Managing Director",
+          "title": "CEO & President and Managing Director (retiring 1 Jul 2027; Anthony Bishop, President EMEA, named successor on 17 Dec 2026)",
           "name": "Dig Howitt",
           "name_status": "confirmed",
-          "source": "https://assets.cochlear.com/api/public/content/cbe04604245a4f1a925647f1c7b881f6",
+          "source": "https://grafa.com/en/news/australia/cochlear-names-anthony-bishop-ceo-from-july-2027",
           "interest": 0.72,
           "activity": {
             "linkedin": "medium",
@@ -4097,7 +4649,10 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": "2026-12-17",
+          "checked": "2026-12-21",
+          "hand_checked": true
         },
         {
           "role": "CFO",
@@ -4112,7 +4667,9 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "medium",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "CIO / CTO",
@@ -4127,7 +4684,9 @@
             "talks_podcasts": "high",
             "newsletter_blog": "low",
             "github": "unknown"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "CIO / CTO",
@@ -4142,13 +4701,15 @@
             "talks_podcasts": "high",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "CISO",
           "title": "Chief Information Security Officer not publicly named; CIO has accountability for information and cybersecurity programs",
           "name": null,
-          "name_status": "assumption",
+          "name_status": "not published",
           "source": "https://assets.cochlear.com/api/public/content/cbe04604245a4f1a925647f1c7b881f6",
           "interest": 0.65,
           "activity": {
@@ -4157,13 +4718,15 @@
             "talks_podcasts": "unknown",
             "newsletter_blog": "unknown",
             "github": "unknown"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "Chief Risk Officer",
           "title": "No Chief Risk Officer publicly identified; Group General Counsel & Company Secretary owns corporate legal and governance functions",
           "name": null,
-          "name_status": "assumption",
+          "name_status": "not published",
           "source": "https://assets.cochlear.com/api/public/content/cbe04604245a4f1a925647f1c7b881f6",
           "interest": 0.55,
           "activity": {
@@ -4172,7 +4735,9 @@
             "talks_podcasts": "unknown",
             "newsletter_blog": "unknown",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         }
       ],
       "departments": [
@@ -4264,55 +4829,64 @@
           "date": "2026-02-28",
           "type": "ai_strategy",
           "headline": "Fonterra reached broad workforce AI usage across Copilot, agents, GitHub Copilot and Co-op GPT.",
-          "source": "https://news.microsoft.com/source/asia/features/how-ai-is-helping-fonterra-work-differently-across-the-co-operative/"
+          "source": "https://news.microsoft.com/source/asia/features/how-ai-is-helping-fonterra-work-differently-across-the-co-operative/",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-03-31",
           "type": "ma_integration",
           "headline": "Fonterra completed Mainland Group sale to Lactalis and began post-divestment B2B focus.",
-          "source": "https://www.fonterra.com/nz/en/our-stories/media/fonterra-completes-sale-of-mainland-group-to-lactalis.html"
+          "source": "https://www.fonterra.com/nz/en/our-stories/media/fonterra-completes-sale-of-mainland-group-to-lactalis.html",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-05-01",
           "type": "new_exec",
           "headline": "Richard Allen started as CEO, succeeding Miles Hurrell after the Mainland divestment.",
-          "source": "https://www.fonterra.com/nz/en/our-stories/media/fonterra-names-richard-allen-as-new-ceo.html"
+          "source": "https://www.fonterra.com/nz/en/our-stories/media/fonterra-names-richard-allen-as-new-ceo.html",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-05-22",
           "type": "ai_vendor_chosen",
           "headline": "Fonterra showcased SAP RISE, S/4HANA and Joule AI workflows at SAP Sapphire Madrid.",
-          "source": "https://www.youtube.com/watch?v=FI9ox_QbMdI"
+          "source": "https://www.youtube.com/watch?v=FI9ox_QbMdI",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-07-06",
           "type": "ai_strategy",
           "headline": "HCLTech highlighted Fonterra data governance and AI work with Microsoft and HCLTech.",
-          "source": "https://www.hcltech.com/videos/engineering-intelligence-scale-hcltech-x-fonterra"
+          "source": "https://www.hcltech.com/videos/engineering-intelligence-scale-hcltech-x-fonterra",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-09-24",
           "type": "earnings_up",
           "headline": "Fonterra reported FY26 revenue of about NZ$27b and profit after tax up 142%.",
-          "source": "https://www.fonterra.com/americas/en/our-stories/media/fonterra-delivers-strong-fy26-performance.html"
+          "source": "https://www.fonterra.com/americas/en/our-stories/media/fonterra-delivers-strong-fy26-performance.html",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-12-07",
           "type": "new_exec",
           "headline": "Ronald Kumar became CFO, responsible for finance, transformation, IT and procurement.",
-          "source": "https://www.fonterra.com/americas/en/about-us/governance-and-management/management-team.html"
+          "source": "https://www.fonterra.com/americas/en/about-us/governance-and-management/management-team.html",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-12-18",
           "type": "earnings_up",
           "headline": "Fonterra first-quarter profit rises to NZ$498 million",
-          "source": "https://www.thedairysite.com/news/fonterra-reports-higher-first-quarter-profit"
+          "source": "https://www.thedairysite.com/news/fonterra-reports-higher-first-quarter-profit",
+          "checked": "2026-12-20"
         },
         {
           "date": "2026-12-19",
           "type": "regulator_action",
           "headline": "Fonterra maintains Canterbury raw milk disposal proposal under regulatory review",
-          "source": "https://dairynews7x7.com/news/fonterra-maintains-22-million-litre"
+          "source": "https://dairynews7x7.com/news/fonterra-maintains-22-million-litre",
+          "checked": "2026-12-20"
         }
       ],
       "stakeholders": [
@@ -4321,7 +4895,7 @@
           "title": "Chief Executive Officer",
           "name": "Richard Allen",
           "name_status": "confirmed",
-          "source": "https://www.fonterra.com/americas/en/about-us/governance-and-management/management-team.html",
+          "source": "https://www.fonterra.com/nz/en/our-stories/media/fonterra-names-richard-allen-as-new-ceo.html",
           "interest": 0.82,
           "activity": {
             "linkedin": "unknown",
@@ -4329,14 +4903,17 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-21",
+          "hand_checked": true
         },
         {
           "role": "CFO",
-          "title": "Chief Financial Officer",
+          "title": "Chief Financial Officer (from 7 Dec 2026)",
           "name": "Ronald Kumar",
           "name_status": "confirmed",
-          "source": "https://www.fonterra.com/americas/en/about-us/governance-and-management/management-team.html",
+          "source": "https://www.fonterra.com/nz/en/our-stories/media/fonterra-appoints-chief-financial-officer-2026.html",
           "interest": 0.74,
           "activity": {
             "linkedin": "unknown",
@@ -4344,7 +4921,10 @@
             "talks_podcasts": "low",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": "2026-11-30",
+          "checked": "2026-12-21",
+          "hand_checked": true
         },
         {
           "role": "CIO / CTO",
@@ -4359,7 +4939,9 @@
             "talks_podcasts": "high",
             "newsletter_blog": "low",
             "github": "unknown"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "CISO",
@@ -4374,7 +4956,9 @@
             "talks_podcasts": "high",
             "newsletter_blog": "low",
             "github": "unknown"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "Chief Digital Officer",
@@ -4389,7 +4973,9 @@
             "talks_podcasts": "medium",
             "newsletter_blog": "low",
             "github": "unknown"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         },
         {
           "role": "Chief Risk Officer",
@@ -4404,7 +4990,9 @@
             "talks_podcasts": "low",
             "newsletter_blog": "low",
             "github": "n/a"
-          }
+          },
+          "source_published": null,
+          "checked": "2026-12-20"
         }
       ],
       "departments": [
@@ -4463,5 +5051,6 @@
         "departments"
       ]
     }
-  ]
+  ],
+  "checked": "2026-12-20"
 }

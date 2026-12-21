@@ -42,6 +42,6 @@ The same file is used by Claude Code (`CLAUDE.md`) and Codex (`AGENTS.md`).
    Never personal social accounts, family, home location or private contact data.
    Monitoring is **company-level**; people are refreshed only when you draft.
 3. Drafts only. A human approves every message. Nothing is sent from here.
-4. Interactions are customer information: they live only in `private/` and never go in `data/`, `docs/` or a commit.
+4. Interactions and CRM data are customer information: real ones live only in `private/` and never go in `data/`, `docs/` or a commit. The only internal data in the repository is the fictional, `[SAMPLE]`-labelled set in `samples/internal/`, which uses roles, never names.
 5. Exceptions you hit (odd data, a rule that did not fit) get written to
    `context/rules.md` under "Learned exceptions" so the next run remembers them.

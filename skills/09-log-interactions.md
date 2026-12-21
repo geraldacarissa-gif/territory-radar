@@ -29,4 +29,4 @@ Columns: `date, account, role, channel, outcome, note, revisit_on, ref` (see `in
   3 in a row suggests switching to the warmest other executive.
 - Stakeholder interest is updated from their own touches.
 - Signal-type weights (0.6×–1.5×) learn from which signals came before positive outcomes.
-- A run that uses the log writes to `private/index.html` only; `docs/` (the public page) is never touched.
+- A run that uses the real log (or `private/crm.csv`) writes to `private/index.html` only; `docs/` (the published page) is never touched. The published page uses the fictional sample in `samples/internal/`.

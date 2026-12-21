@@ -2,7 +2,14 @@
 
 **When to start the conversation, not just who to call.**
 
-A working beta of a territory-planning tool for enterprise sales teams, using
+A working territory-management tool for Account Executives, SDRs and SDR managers: monitor a territory, spot
+the accounts most likely to buy and when, keep every open opportunity moving, and share what's working with the
+team. It is built as a portfolio project to show three things together: **using AI well** (layered context,
+automated research with sources, a learning loop), **sales craft** (timing, Challenger-style triggers,
+per-executive value, account plans) and **territory and team leadership** (pipeline ownership, task routing
+between SDR and AE, a weekly enablement brief and coaching notes).
+
+It is a working beta, using
 OpenAI as an example: the demo territory shows how an account team could sell
 OpenAI into ANZ Large Enterprise (financial services, life sciences, retail).
 The product, verticals and accounts can be swapped for any seller (a Claude example is included). It profiles each
@@ -15,6 +22,15 @@ silence, "not now") and re-ranks accounts and the day's suggested tasks.
 **Live dashboard:** `https://geraldacarissa-gif.github.io/territory-radar/`
 
 ![Dashboard](docs/screenshot.png)
+
+**How it thinks:** the reasoning behind the tool (signal-based timing, the Challenger Sale, MEDDPICC, the
+learning loop and the trade-offs) is written up in **[docs/METHODOLOGY.md](docs/METHODOLOGY.md)**. The timing logic is tested
+against real AI vendor decisions in **[docs/BACKTEST.md](docs/BACKTEST.md)** (with an honest reading of the result), and the
+automated research was checked by hand in **[docs/DATA-CHECK.md](docs/DATA-CHECK.md)**.
+
+**Facts vs model outputs:** sourced facts link to their source. Everything the model works out (phases, timing,
+buy likelihood, entry points, task priority, fit scores, assumed interest in each executive, hours saved,
+MEDDPICC hypotheses) is labelled **assumed** on the dashboard: an estimate to test, not a fact.
 
 ## The idea
 
@@ -38,25 +54,43 @@ first date each account reaches **Engage now**.
 
 See **[What the phases mean](#what-the-phases-mean)** below.
 
-## Two dashboards: public and private
+## One dashboard: public research and internal inputs, clearly labelled
 
-The radar builds two versions of the same dashboard, on purpose:
+Everything sits on one page, and every card, task and number says where it came from:
 
-| | Public dashboard | Private dashboard |
+| | <span>Public research</span> (blue tag) | <span>Internal input</span> (purple tag) |
 |---|---|---|
-| **Where** | `docs/index.html` (what GitHub Pages publishes) | `private/index.html` (only on your computer) |
-| **Built from** | Public research only: company profiles, news signals, named executives, product fit, timing scores | Everything in the public one, **plus** your interaction log and email-connector outcomes |
-| **Shows** | Phases, entry points and tasks driven by public signals | Phases and tasks re-ranked by what actually happened: replies, meetings, silence, "not now", learned stakeholder interest and signal weights |
-| **Who sees it** | Anyone with the link (when the repository is public) | Only you; the `private/` folder is git-ignored and never committed |
+| **What** | Company facts, news and earnings signals, named executives, the seller's public catalog | CRM records (stage, amount, owners, next step), email outcomes, call and meeting notes |
+| **Proof** | Every fact links its source, with the source's publication date and the date it was checked | Comes from your own systems; nothing here is guessed |
+| **Drives** | Timing dials, phases, entry points, trigger emails, product and stakeholder fit | Priority adjustments (replies raise it, silence and objections lower it), task owners, pipeline view, SDR coaching |
+| **On the dashboard** | Shown as the first timing number, e.g. `53 → 68` | Shown as the change, e.g. `+15`, and in the Pipeline, Internal inputs and Enablement cards |
 
-**Why the split:** the repository is designed to be shareable as a portfolio, but your outreach activity is customer
-information (who you contacted, who replied, who said "not now"). Keeping it in a separate, git-ignored dashboard
-means you can publish the tool without ever publishing your pipeline. The engine enforces it: a run that reads
-`private/interactions.csv` writes only to `private/` and never touches `docs/`, and the daily GitHub job builds the
-public page with `--no-interactions`.
+**Sample internal data on the published page.** The companies, signals and executives are real and sourced.
+The internal inputs on the published page are **fictional sample data** (`samples/internal/`), so a reviewer can
+see the full workflow: a CRM pipeline, logged replies and objections, SDR/AE owners and coaching. Sample rows use
+roles, never names, every note starts with `[SAMPLE]`, dates are relative so the demo never goes stale, and sample
+interactions are never applied to a named person's assumed interest.
 
-**How to open each:** the public one is your GitHub Pages link (or `docs/index.html`). For the private one, download
-the repository, add your log to `private/interactions.csv`, run `python engine/radar.py`, and open `private/index.html`.
+**Your real internal data stays private.** Put your CRM export in `private/crm.csv` and your interaction log in
+`private/interactions.csv` (or let the email connector fill it with outcomes only). `private/` is git-ignored. When
+those files exist, `python engine/radar.py` builds the same dashboard with your data and writes it to
+`private/index.html` only, never to `docs/`, so the published page can never contain your pipeline.
+
+| Run | Internal inputs used | Dashboard written to |
+|---|---|---|
+| Daily GitHub job (`--internal sample`) | Fictional sample | `docs/index.html` (published) |
+| `python engine/radar.py` on your computer with files in `private/` | Your real CRM, email outcomes and notes | `private/index.html` (never committed) |
+| `python engine/radar.py --internal none` | None | `docs/index.html` |
+
+## Built for the whole team: AE, SDR and SDR manager
+
+| Who | What they use |
+|---|---|
+| **Account Executive** | Territory overview and phases, pipeline with next steps, meeting prep and pilot tasks routed to them, account plans with best-fit products and executive talking points |
+| **SDR** | A ranked daily task list with their name on it: trigger emails when a fresh signal lands, follow-ups on an untried channel, "switch stakeholder" after three unanswered touches |
+| **SDR manager / enablement** | Manager's view: workload, urgent and overdue items, activity and pipeline per SDR and AE, and open buying windows nobody owns yet. Team enablement card: a weekly brief per account (why now, who, what to lead with, proof to bring, all sourced), coaching notes learned from outcomes, reply rates by executive and channel, the objection log, and a one-click Markdown copy of the brief (also saved as `docs/sdr-brief.md`) |
+
+![Team enablement card](docs/screenshot-enablement.png)
 
 ## Architecture: four context layers
 
@@ -65,16 +99,38 @@ core every session and only goes deeper when a task needs it.
 
 ```mermaid
 flowchart LR
-  A[Layer 1: Core context<br/>context/*.md] --> B[Layer 1b: Company profile<br/>accounts/slug/company.md<br/>stakeholders/*.md]
-  B --> C[Layer 2: Persona triggers<br/>Challenger ROI, drafts]
-  C --> D[Engine<br/>engine/radar.py]
-  E[Layer 3: Connectors<br/>web search, email, Slack, CRM] --> B
-  F[Layer 4: Skills<br/>skills/00–09] --> B & C
-  H[Interaction log<br/>private/interactions.csv] --> L[Learning loop<br/>engine/learning.py] --> D
-  E --> H
-  D --> G[Public dashboard<br/>docs/index.html]
-  D --> P[Private dashboard<br/>private/index.html]
+  subgraph IN1["Input 1: public research (blue tag)"]
+    W[Layer 3 connector: web search<br/>announcements, results, filings] --> B[Layer 1b: company profiles + C-suite<br/>data/accounts.json<br/>source and date on every fact]
+  end
+  subgraph IN2["Input 2: internal input (purple tag)"]
+    EM[Email outcomes<br/>connector, no content stored]
+    N[Interaction notes<br/>interactions.csv]
+    CRM[CRM pipeline + MEDDPICC<br/>crm.csv]
+  end
+  subgraph AG[How the agent thinks]
+    A[Layer 1: core context<br/>+ seller catalog]
+    F[Layer 4: skills 00-10]
+    C[Layer 2: persona triggers<br/>Challenger, MEDDPICC]
+  end
+  B --> C
+  A --> C
+  F --> C
+  B --> D[Engine<br/>engine/radar.py<br/>scores, timing, tasks]
+  C --> D
+  EM --> L[Learning loop<br/>engine/learning.py]
+  N --> L
+  L --> D
+  CRM --> D
+  D --> G[["ONE dashboard<br/>public and internal items tagged,<br/>model outputs labelled assumed"]]
+  style IN1 fill:#e3efff,stroke:#3b82f6
+  style IN2 fill:#efe7ff,stroke:#8b5cf6
+  style AG fill:#f5f5f5,stroke:#999
+  style G fill:#fff7d6,stroke:#d4a106,stroke-width:2px
 ```
+
+Internal input comes from one of two places, so the same dashboard is built either way: the published page
+(`docs/index.html`) uses the labelled fictional set in `samples/internal/`, and a run with your real data in
+git-ignored `private/` writes `private/index.html`, which is never committed.
 
 | Folder | What's in it |
 |---|---|
@@ -106,8 +162,8 @@ flowchart LR
 
 Each account has a generated `company.md` (ABN, employees, revenue, AU/regional/global HQ, signals) and
 `stakeholders.md` (named executives with a source link and a status: **confirmed** from the company's own pages,
-**verify** from trade press, **assumption** if not found), plus a hand-written `triggers.md` with Challenger ROI per executive.
-Company totals are reported figures with sources. Department splits are marked reported or estimate one by one; interest probabilities and activity levels are estimates and are labelled that way.
+**verify** from recent trade press, **unconfirmed** when only an old mention exists (shown as "last public name"), **not published** when the company names no one), plus a hand-written `triggers.md` with Challenger ROI per executive.
+Company totals are reported figures with sources. Department splits are marked reported or estimate one by one; assumed interest per executive and publishing channels are model estimates and labelled that way. Every fact shows its source, the source's publication date and the date it was checked.
 
 ## What the phases mean
 
@@ -177,7 +233,7 @@ What the engine does with it:
 
 | Layer | What you see | How it's worked out |
 |---|---|---|
-| **1. Organisational fit** | Each account's best-fit products, with a score and the reasons | 40 × share of the account's modelled hours in functions the product serves + 20 industry match + 20 × how strongly recent signals favour it + 20 × AI maturity − 10 for workspace products where a competing AI vendor is already in the account |
+| **1. Organisational fit** | Each account's best-fit products, with a score and the reasons | 40 × share of the account's modelled hours in functions the product serves + 20 industry match + 20 × how strongly recent signals favour it + 20 × AI maturity − 10 for workspace products where the account already uses another AI vendor |
 | **2. Stakeholder fit** | On every executive card: the product to lead with, the benefit, what they care about, and the proof to bring | The role's own priority list, taking the first product that fits the organisation (score ≥ 40) |
 
 Example: with `anthropic` active, every account gets a **CISO** persona whose lead product is Claude Security and
@@ -190,7 +246,12 @@ account for OpenAI and an *expansion through the group* account for Anthropic.
 
 ## Daily refresh
 
-The **Territory radar** GitHub Action runs **every day at 07:17 Sydney time**:
+> **Status: paused.** The scheduled job is switched off (Actions → Territory radar shows *Disabled*) and the OpenAI
+> key it used has been revoked, after one month's research and scans went past the planned budget. The dashboard on this page is
+> the last good build and is still dated and sourced. Nothing calls a paid API until the owner turns it back on.
+> See **Spend safety** below before you do.
+
+When it is on, the **Territory radar** GitHub Action runs **every day at 07:17 Sydney time**:
 
 1. Researches any company in `territory/*.csv` that isn't profiled yet.
 2. Scans the web for new company signals from the last two days (earnings, M&A, new executives, regulator
@@ -201,6 +262,21 @@ The **Territory radar** GitHub Action runs **every day at 07:17 Sydney time**:
 Steps 1 and 2 need the `OPENAI_API_KEY` secret; without it, step 3 still runs daily (timing still moves as signals
 age and windows open). Run it any time from **Actions → Territory radar → Run workflow**. Locally, run
 `python engine/refresh.py --days 2 && python engine/radar.py` each morning, or schedule it with cron / Task Scheduler.
+
+### Spend safety: set a hard cap before you switch it on
+
+Research and news scans call the OpenAI API, so they cost money. A loose limit is easy to overshoot, because the
+provider checks usage with a delay. To make the tool stop when the money stops:
+
+1. **Prepaid credit only, auto-recharge off.** platform.openai.com → **Settings → Billing**: buy a small credit
+   (e.g. US$10) and turn **auto recharge off**. When the credit runs out, calls fail instead of billing you.
+2. **Project budget.** Put the key in its own project and set a monthly budget for it under **Settings → Limits**.
+3. **Keep a margin.** Usage is counted with a lag, so set the cap a little below what you are willing to spend.
+4. **Switch it back on deliberately.** Create a new key and save it as the `OPENAI_API_KEY` secret, then **Actions → Territory radar →
+   ⋯ → Enable workflow**. Run it once by hand (**Run workflow**) and check the spend before leaving the schedule on.
+
+Without a key the engine still works: `python engine/radar.py` re-scores every account from the data already in
+the repository, and Claude Code or Codex can research a company with their own web search (`add account <company>`).
 
 ## See the organisations in your territory
 
@@ -226,14 +302,14 @@ Each touch goes in the interaction log as one row: date, account, role, channel,
 | "Don't contact me" | `do_not_contact` | That person is removed from every queue |
 
 The engine also learns across the territory:
-- **Stakeholder interest** moves from the starting estimate towards what each executive's own responses show.
+- **Assumed interest** in each executive moves from the model's starting estimate towards what each executive's own responses show.
 - **Signal weights** shift: signal types that came before positive replies count for more on every account,
   types that came before silence count for less (between 0.6× and 1.5×, moving slowly so one reply can't swing it).
 - **Today's suggested tasks** ranks everything across accounts: `0.5 × task urgency + 0.3 × timing + 0.2 × buy likelihood`.
 
-**Privacy by design.** Interactions are customer information, so the log lives in `private/interactions.csv`, which is
-git-ignored. When `python engine/radar.py` finds a log, it writes a **private** dashboard to `private/index.html` and
-leaves the public page in `docs/` untouched. The public page explains the loop but never shows interactions.
+**Privacy by design.** Interactions are customer information, so the real log lives in `private/interactions.csv`, which is
+git-ignored. When `python engine/radar.py` finds it (or `private/crm.csv`), it writes the dashboard to `private/index.html`
+and leaves `docs/` untouched. The published page runs the same loop on fictional sample data from `samples/internal/`.
 
 **Logging a touch:** add a row to `private/interactions.csv` (copy `interactions/TEMPLATE.csv`), or in Claude Code /
 Codex say `log csl-limited CFO positive_reply`, or let the email connector do it.
@@ -267,10 +343,12 @@ Sales Navigator exports, and Slack to post the morning task list to the team.
 |---|---|---|
 | Turn on GitHub Pages (main, `/docs`) | Repository **Settings → Pages** | The public dashboard link |
 | Workflow permissions: Read and write | **Settings → Actions → General** | The daily job can save its results |
+| Set a hard spend cap (prepaid credit, auto-recharge off) | platform.openai.com **Settings → Billing / Limits** | The job stops when the credit stops (see **Spend safety**) |
 | Add `OPENAI_API_KEY` secret | **Settings → Secrets and variables → Actions** | Research for queued companies and the daily news scan |
+| Enable the workflow (currently disabled) | **Actions → Territory radar → ⋯ → Enable workflow** | The daily refresh runs again |
 | Optional: add a `SELLER` variable (e.g. `anthropic`) | **Settings → Secrets and variables → Actions → Variables** | Sell a different product without editing files |
 | Run **Actions → Territory radar → Run workflow** | **Actions** tab | First research run; queued organisations become profiled |
-| Download the repository and run `python engine/radar.py` | Your computer (Python 3.10+) | The private dashboard with your interaction log |
+| Add `private/crm.csv` and `private/interactions.csv`, run `python engine/radar.py` | Your computer (Python 3.10+) | The dashboard with your real pipeline and interactions, in `private/index.html` |
 | Connect your email (above) | Claude / Codex connector, or terminal | Interactions logged automatically |
 
 For a real team (not a portfolio), make a **private** copy of this repository so the interaction log can be
@@ -294,6 +372,7 @@ committed and the daily job can learn from it in the cloud.
 6. **Optional: switch on research.** Create an API key at platform.openai.com, then in the repository
    **Settings → Secrets and variables → Actions → New repository secret**: name `OPENAI_API_KEY`, paste the key.
    Optionally add a variable `OPENAI_MODEL` (default `gpt-5.5`). Never paste the key anywhere else.
+   Set a hard spend cap first (see **Spend safety**).
 7. **Test it.** **Actions → Territory radar → Run workflow**. A green tick means it worked.
 
 ## Run it locally

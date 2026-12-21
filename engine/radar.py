@@ -6,13 +6,15 @@ Reads data/accounts.json, scores every account and writes:
   docs/index.html    – the public dashboard (GitHub Pages)
   context/index.md   – the lightweight account index (Layer 1)
 
-With an interaction log (private/interactions.csv, see engine/learning.py) the
-scores also learn from the team's daily touches. Because that log is customer
-information, a run that uses it writes to private/ only and never touches docs/.
+One dashboard, two clearly labelled layers:
+  public research  – company facts, signals, named executives, product fit (every fact sourced)
+  internal inputs  – CRM records, email outcomes, call and meeting notes (engine/learning.py)
+Internal inputs come from private/ (real, git-ignored) or samples/internal/ (fictional demo).
+A run that used real private data writes to private/ only and never touches docs/.
 
-Usage: python engine/radar.py [--as-of YYYY-MM-DD] [--interactions PATH | --no-interactions]
+Usage: python engine/radar.py [--as-of YYYY-MM-DD] [--internal auto|private|sample|none]
 """
-import argparse, csv, json, math, sys
+import argparse, csv, json, math, re, sys
 from datetime import date, timedelta
 from pathlib import Path
 
@@ -20,6 +22,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "engine"))
 import learning  # noqa: E402
 import seller as sellers  # noqa: E402
+import meddpicc  # noqa: E402
 
 # effect on (momentum, pain, disruption), half-life in days — mirrors context/signals.md
 SIGNALS = {
@@ -145,9 +148,12 @@ def score(acc, day, weights=None, rows=(), sell=None):
             stakeholders.append({"role": role, "title": "Chief Information Security Officer", "name": None, "name_status": "to research",
                                  "source": None, "interest": 0.5, "activity": {}, "persona_only": True})
     fresh = [s for s in acc["signals"] if 0 <= (day - date.fromisoformat(s["date"])).days <= 45]
+    seen = acc.get("checked") or acc.get("imported")  # when this account's facts were last checked or researched
     people = []
     for st in stakeholders:
-        act = st.get("activity", {})
+        # researched activity can read "high; frequent results commentary": keep the level, drop the prose
+        act = {k: str(v).split(";")[0].strip().lower() for k, v in st.get("activity", {}).items()}
+        st = {**st, "activity": act, "checked": st.get("checked") or seen}
         best = max(act, key=lambda k: LEVEL.get(act[k], 0)) if act else None
         if best and LEVEL.get(act[best], 0) == 0:
             best = None
@@ -166,6 +172,11 @@ def score(acc, day, weights=None, rows=(), sell=None):
         "Nurture": "Low-touch content; scan monthly.",
     }[now["phase"]]
     ep = entry_point(acc, day, weights, rows)
+    # the same account scored on public research alone, so the dashboard can show what internal inputs changed
+    pub = phase_for(acc, day) if rows else now
+    pub_buy = 0.35 * fit + 0.35 * pub["momentum"] + 0.20 * pub["pain"] + 0.10 * 30.0 - (10 if rel["relationship"] == "competitor_incumbent" else 0)
+    public_view = {"phase": pub["phase"], "timing": pub["timing"], "buy_likelihood": round(max(0, min(100, pub_buy)), 1),
+                   "entry_point": entry_point(acc, day) if rows else ep, "momentum": pub["momentum"], "pain": pub["pain"], "disruption": pub["disruption"]}
     if now["phase"] != "Engage now" and ep:
         action = f"Window predicted to open {ep}: prepare the business case and warm introductions before then. " + action.replace("Low-touch content; scan monthly.", "Scan weekly until then.")
     if view["snooze_until"]:
@@ -178,14 +189,18 @@ def score(acc, day, weights=None, rows=(), sell=None):
     play = (sell.get("accounts", {}).get(acc["slug"], {}).get("play")
             or (acc.get("play") if sell["id"] == "openai" else None)  # hand-written plays in accounts.json are for the OpenAI example
             or sellers.default_play(acc, fits, rel, sell))
+    sources = acc.get("sources") or {  # accounts added by the research job: derive from the per-field source links
+        k: {"url": re.search(r"https?://\S+", str(u)).group(0).rstrip(").,"), "published": None, "checked": seen}
+        for k, u in (("abn", acc.get("abn_source")), ("employees", acc.get("employees_source")), ("revenue", acc.get("revenue_source")))
+        if u and re.search(r"https?://\S+", str(u))}
     return {
         **{k: acc.get(k) for k in ("slug", "name", "demo", "vertical", "abn", "abn_source", "employees_anz",
                                     "employees_source", "revenue_aud", "revenue_note", "hq_australia", "hq_region",
-                                    "hq_global", "incumbent_ai", "departments_note", "revenue_source", "assumed")},
+                                    "hq_global", "incumbent_ai", "departments_note", "revenue_source", "assumed", "play_source")}, "sources": sources,
         "play": play, "existing_customer": existing, "relationship": rel, "product_fit": fits[:4],
         "fit": fit, "buy_likelihood": round(max(0, min(100, buy)), 1), "engagement": engagement, **now,
-        "entry_point": ep, "action": action,
-        "signals": sorted(({**s_, "upcoming": s_["date"] > day.isoformat()} for s_ in acc["signals"]), key=lambda s: s["date"], reverse=True),
+        "entry_point": ep, "action": action, "public_view": public_view,
+        "signals": sorted(({**s_, "checked": s_.get("checked") or seen, "upcoming": s_["date"] > day.isoformat()} for s_ in acc["signals"]), key=lambda s: s["date"], reverse=True),
         "departments": depts, "hours_saved_total": sum(d["hours_saved"] for d in depts),
         "stakeholders": people, "draft_queue": queue,
         "interactions": acc.get("interactions", []) + [
@@ -195,29 +210,198 @@ def score(acc, day, weights=None, rows=(), sell=None):
     }
 
 
-def build_tasks(results, day):
-    """Rank next-best tasks across the territory: 0.5 × task urgency + 0.3 × timing + 0.2 × buy likelihood."""
+AE_STAGES = {"Discovery", "Qualification", "Proposal", "Negotiation", "Closed Won"}
+AE_TASK_WORDS = ("recap", "pilot", "meeting brief", "Hand over", "opportunity", "Qualify")
+
+
+def load_crm(path, accounts, day):
+    """CRM export (one row per account): stage, amount, owners, next step. Internal data: private/crm.csv or the sample."""
+    path = Path(path)
+    if not path.exists():
+        return {}
+    out = {}
+    with path.open(newline="", encoding="utf-8-sig") as f:
+        for r in csv.DictReader(f):
+            r = {k: (v or "").strip() for k, v in r.items() if k}
+            if not r.get("account") or r["account"].startswith("#"):
+                continue
+            a = learning.match_account(r["account"], accounts)
+            if not a:
+                print("crm:", r["account"], "is not on the radar")
+                continue
+            for k in ("next_step_due", "last_updated"):
+                if r.get(k):
+                    r[k] = learning.rel_date(r[k], day).isoformat()
+            r["amount_aud"] = float(r.get("amount_aud") or 0)
+            out[a["slug"]] = r
+    return out
+
+
+def owner_for(task, crm):
+    """SDRs own first touches and follow-ups; the AE owns meetings, pilots and open opportunities."""
+    ae = any(w.lower() in task["task"].lower() for w in AE_TASK_WORDS) or (crm or {}).get("stage") in AE_STAGES and task.get("source") == "internal"
+    if crm:
+        return (crm.get("owner_ae") or "AE") if ae else (crm.get("owner_sdr") or "SDR")
+    return "AE" if ae else "SDR"
+
+
+def build_tasks(results, day, crm=None, sample=False):
+    """Rank next-best tasks across the territory: 0.5 × task urgency + 0.3 × timing + 0.2 × buy likelihood.
+    Each task says where it came from: public research or internal inputs (interactions, CRM)."""
+    crm = crm or {}
     tasks = []
     for r in results:
         view = r.pop("_view")
-        own = learning.tasks_for(r, view, day)
+        own = [{**t, "source": "internal"} for t in learning.tasks_for(r, view, day)]
+        c = crm.get(r["slug"])
+        if c and c.get("next_step") and c.get("next_step_due"):
+            due = (date.fromisoformat(c["next_step_due"]) - day).days
+            if due <= 7:
+                own.append({"account": r["name"], "slug": r["slug"], "role": None, "source": "internal", "urgency": 90 if due < 0 else 72,
+                            "task": c["next_step"], "why": f"CRM next step ({c.get('stage')}) {'overdue by ' + str(-due) + ' days' if due < 0 else 'due ' + c['next_step_due']}."})
+        own += meddpicc.gap_tasks(r, c, r["meddpicc"]) if r.get("meddpicc") else []
         if not view["snooze_until"]:
             busy_roles = {t["role"] for t in own}
             if r["phase"] in ("Engage now", "Accumulate"):
                 for q in r["draft_queue"]:
                     if q["role"] not in busy_roles:
-                        own.append({"account": r["name"], "slug": r["slug"], "role": q["role"], "urgency": 75 if r["phase"] == "Engage now" else 55,
+                        own.append({"account": r["name"], "slug": r["slug"], "role": q["role"], "urgency": 75 if r["phase"] == "Engage now" else 55, "source": "public",
                                     "task": f"Draft a trigger email to the {q['role']}", "why": f"Fresh signal {q['date']}: {q['signal']}"})
                         busy_roles.add(q["role"])
             if r["entry_point"] and r["phase"] != "Engage now" and (date.fromisoformat(r["entry_point"]) - day).days <= 30:
-                own.append({"account": r["name"], "slug": r["slug"], "role": None, "urgency": 60,
+                own.append({"account": r["name"], "slug": r["slug"], "role": None, "urgency": 60, "source": "public",
                             "task": "Line up a warm introduction and the business case",
                             "why": f"Window predicted to open {r['entry_point']}."})
+        if sample:  # fictional sample interactions never get attached to a real, named person
+            for t in own:
+                if t["source"] == "internal":
+                    for p in r["stakeholders"]:
+                        if p.get("name"):
+                            t["task"] = t["task"].replace(f" ({p['name']})", "")
+                            t["why"] = t["why"].replace(f" ({p['name']})", "")
         for t in own:
             t["priority"] = round(0.5 * t["urgency"] + 0.3 * r["timing"] + 0.2 * r["buy_likelihood"], 1)
+            t["owner"] = owner_for(t, c)
         r["tasks"] = sorted(own, key=lambda t: -t["priority"])
         tasks += own
     return sorted(tasks, key=lambda t: -t["priority"])
+
+
+def enablement(results, rows, weights, day):
+    """What an SDR manager shares with the team: what's working, objections, coaching notes and a weekly brief."""
+    replies = [r for r in rows if r["outcome"] not in ("outreach_sent", "no_response")]
+    def stats(key):
+        out = {}
+        for o in (r for r in rows if r["outcome"] == "outreach_sent"):
+            k = o.get(key) or "account"
+            hit = [x for x in replies if x["account"] == o["account"] and (not o["role"] or x["role"] == o["role"])
+                   and o["date"] <= x["date"] <= o["date"] + timedelta(days=14)]
+            s = out.setdefault(k, {"sent": 0, "replied": 0, "positive": 0})
+            s["sent"] += 1
+            s["replied"] += bool(hit)
+            s["positive"] += any(x["outcome"] in learning.POSITIVE for x in hit)
+        return {k: {**v, "reply_rate": round(100 * v["replied"] / v["sent"])} for k, v in out.items()}
+    by_role, by_channel = stats("role"), stats("channel")
+    objections = [{"date": r["date"].isoformat(), "account": next((x["name"] for x in results if x["slug"] == r["account"]), r["account"]),
+                   "role": r["role"], "type": r["outcome"].replace("_", " "), "note": r.get("note", "")}
+                  for r in rows if r["outcome"] in ("objection_incumbent", "objection_budget", "not_interested", "not_now")]
+    coach = []
+    for role, v in sorted(by_role.items(), key=lambda kv: -kv[1]["sent"]):
+        if v["sent"] >= 3 and v["replied"] == 0:
+            coach.append(f"No replies from {role} outreach in {v['sent']} touches. Lead with a trigger that role owns, or come in through a warmer executive.")
+    best = max(by_role.items(), key=lambda kv: (kv[1]["reply_rate"], kv[1]["sent"]), default=None)
+    if best and best[1]["replied"] and best[1]["sent"] >= 2:
+        coach.append(f"{best[0]} outreach gets the best reply rate ({best[1]['reply_rate']}% of {best[1]['sent']}). Open new accounts there.")
+    if any(o["type"] == "objection incumbent" for o in objections):
+        coach.append("Incumbent objections are coming up. Use the complementary talk track: a use case that sits beside existing tools, not a replacement.")
+    if any(o["type"] == "not now" for o in objections):
+        coach.append("Respect 'not now' dates: the radar holds those accounts and queues a re-engagement task two weeks before.")
+    up = [k.replace("_", " ") for k, v in sorted(weights.items(), key=lambda kv: -kv[1]["weight"]) if v["weight"] > 1]
+    if up:
+        coach.append("Signals that came before replies: " + ", ".join(up[:3]) + ". Prioritise accounts showing them.")
+    brief = []
+    for r in [x for x in results if x["phase"] in ("Engage now", "Accumulate")][:5]:
+        fresh = [s for s in r["signals"] if not s.get("upcoming")]
+        target = next((p for p in r["stakeholders"] if p["triggers"] and not p["do_not_contact"]), None) or \
+            max((p for p in r["stakeholders"] if not p["do_not_contact"]), key=lambda p: p.get("learned_interest") or p["interest"], default=None)
+        # why now = the fresh signal that routed to this executive, else the latest public signal
+        sig = (target["triggers"][0] if target and target["triggers"] else None) or (fresh[0] if fresh else None)
+        fit = (target or {}).get("fit") or {}
+        brief.append({"account": r["name"], "slug": r["slug"], "phase": r["phase"], "entry_point": r["entry_point"],
+                      "why_now": sig and {"headline": sig["headline"], "date": sig["date"], "source": sig["source"]},
+                      "target_role": target and target["role"], "target_name": target and target.get("name"),
+                      "lead_product": fit.get("lead_product") or (r["product_fit"][0]["name"] if r["product_fit"] else None),
+                      "cares_about": fit.get("cares_about", [])[:2], "proof": fit.get("proof_points", [])[:1], "play": r.get("play"),
+                      "teach": fit.get("teach"), "take_control": fit.get("take_control"),
+                      "meddpicc": r.get("meddpicc", {}).get("score")})
+    return {"by_role": by_role, "by_channel": by_channel, "objections": objections, "coaching": coach, "brief": brief}
+
+
+def team_view(results, tasks, rows, day):
+    """The SDR manager's view: workload and activity per owner, and open windows nobody owns yet."""
+    owners = {}
+    def o(name, kind):
+        return owners.setdefault(name, {"owner": name, "kind": kind, "accounts": [], "tasks": 0, "urgent": 0, "overdue": 0,
+                                       "touches_14d": 0, "replies_14d": 0, "pipeline_aud": 0.0, "meddpicc_confirmed": []})
+    by_slug = {r["slug"]: r for r in results}
+    for r in results:
+        c = r.get("crm")
+        if not c:
+            continue
+        sdr, ae = o(c.get("owner_sdr") or "SDR", "SDR"), o(c.get("owner_ae") or "AE", "AE")
+        for x in (sdr, ae):
+            x["accounts"].append(r["name"])
+        ae["pipeline_aud"] += c.get("amount_aud") or 0
+        if c.get("amount_aud"):
+            ae["meddpicc_confirmed"].append(r["meddpicc"]["confirmed"])
+        if c.get("next_step_due") and c["next_step_due"] < day.isoformat():
+            (ae if c.get("stage") in AE_STAGES else sdr)["overdue"] += 1
+    for t in tasks:
+        if t.get("owner") in owners:
+            owners[t["owner"]]["tasks"] += 1
+            owners[t["owner"]]["urgent"] += t["priority"] >= 60
+    for x in rows:
+        c = (by_slug.get(x["account"]) or {}).get("crm")
+        if not c or (day - x["date"]).days > 14 or x.get("inferred"):
+            continue
+        sdr = owners.get(c.get("owner_sdr"))
+        if sdr and x["outcome"] == "outreach_sent":
+            sdr["touches_14d"] += 1
+        elif sdr and x["outcome"] in learning.POSITIVE | {"neutral_reply"}:
+            sdr["replies_14d"] += 1
+    team = sorted(owners.values(), key=lambda x: (x["kind"] != "SDR", x["owner"]))
+    for x in team:
+        m = x.pop("meddpicc_confirmed")
+        x["meddpicc_avg"] = round(sum(m) / len(m), 1) if m else None
+        x["accounts"] = len(x["accounts"])
+    unowned = [{"account": r["name"], "slug": r["slug"], "phase": r["phase"], "timing": r["timing"], "entry_point": r["entry_point"]}
+               for r in results if not r.get("crm") and r["phase"] in ("Engage now", "Accumulate")]
+    phases = {p: sum(r["phase"] == p for r in results) for p in ("Engage now", "Accumulate", "Nurture", "Hold")}
+    stages = {}
+    for r in results:
+        if r.get("crm"):
+            st = stages.setdefault(r["crm"]["stage"], {"stage": r["crm"]["stage"], "accounts": 0, "amount_aud": 0.0})
+            st["accounts"] += 1
+            st["amount_aud"] += r["crm"].get("amount_aud") or 0
+    return {"owners": team, "unowned_windows": unowned, "phases": phases, "stages": list(stages.values())}
+
+
+def brief_markdown(out):
+    L = [f"# Weekly SDR brief · {out['as_of']}", "", f"Selling {out['seller'].get('name', '')}. Public facts carry their source; internal notes are marked.", ""]
+    if out["internal"]["mode"] == "sample":
+        L += ["> Internal inputs in this brief are SAMPLE data (fictional), included to show the workflow.", ""]
+    for b in out["enablement"]["brief"]:
+        w = b["why_now"]
+        win = (" · window open now" if b["entry_point"] == out["as_of"] else f" · window {b['entry_point']}") if b["entry_point"] else ""
+        L += [f"## {b['account']} · {b['phase']}{win}",
+              f"- Why now (public): {w['headline']} ({w['date']}, {w['source']})" if w else "- Why now: no fresh public signal",
+              f"- Who: {b['target_role']}" + (f" ({b['target_name']})" if b["target_name"] else "") + f" · lead with {b['lead_product']}",
+              f"- Teach (Challenger insight): {b['teach'] or '—'}",
+              f"- Tailor: they care about {'; '.join(b['cares_about']) or '—'}. Bring: {'; '.join(b['proof']) or '—'}",
+              f"- Take control: {b['take_control'] or '—'}",
+              f"- Play: {b['play'] or '—'}", ""]
+    L += ["## Coaching notes (internal)", ""] + [f"- {c}" for c in out["enablement"]["coaching"] or ["Log interactions to get coaching notes."]]
+    return "\n".join(L) + "\n"
 
 
 def territory_list(accounts):
@@ -248,6 +432,7 @@ def write_profile(r):
     L = [f"# {r['name']} · company profile", "", "_Generated by engine/radar.py from data/accounts.json. Edit the JSON, not this file._", "",
          "| Field | Value |", "|---|---|",
          f"| ABN | {r['abn']} ([source]({r.get('abn_source')})) |",
+         f"| Facts checked | {(r.get('sources') or {}).get('abn', {}).get('checked', '—')} |",
          f"| Employees | {r['employees_anz'] if r.get('employees_anz') else '—'}{tag('employees')} · {r.get('employees_source') or ''} |",
          f"| Revenue | {rev}{tag('revenue')}" + (f" ([source]({r['revenue_source']}))" if r.get("revenue_source") else "") + " |",
          f"| Head office (AU) | {r['hq_australia']} |", f"| Regional | {r['hq_region']} |", f"| Global | {r['hq_global']} |",
@@ -255,57 +440,81 @@ def write_profile(r):
          f"| Relationship with seller | {r['relationship']['relationship'].replace('_', ' ')}{(' · ' + r['relationship']['note']) if r['relationship'].get('note') else ''} |",
          "", f"**Play:** {r.get('play') or '—'}", "",
          "**Best-fit products:** " + "; ".join(f"{f['name']} ({f['score']})" for f in r["product_fit"][:3]), "",
-         f"**Phase:** {r['phase']} · Timing {r['timing']} · Buy likelihood {r['buy_likelihood']} · Entry point {r['entry_point'] or 'none within 240 days'}", "",
-         "## Signals", ""] + [f"- {s['date']} · {s['type'].replace('_', ' ')}{' (upcoming)' if s.get('upcoming') else ''}: {s['headline']} ([source]({s['source']}))" for s in r["signals"]]
+         f"**Phase (assumed, model output from public research only):** {r['public_view']['phase']} · Timing {r['public_view']['timing']} · Buy likelihood {r['public_view']['buy_likelihood']} · Entry point {r['public_view']['entry_point'] or 'none within 240 days'}", "",
+         "## Signals (event date · source · checked)", ""] + [f"- {s['date']} · {s['type'].replace('_', ' ')}{' (upcoming)' if s.get('upcoming') else ''}: {s['headline']} ([source]({s['source']})) · checked {s.get('checked', '—')}" for s in r["signals"]]
     (d / "company.md").write_text("\n".join(L) + "\n")
-    S = [f"# {r['name']} · C-suite", "", "_Generated. confirmed = official company source; verify = trade press, may be out of date; assumption = not found. Interest and activity are estimates._", "",
-         "| Name | Title | Status | Interest | Best channel | Source |", "|---|---|---|---|---|---|"]
-    S += [f"| {p.get('name') or '—'} | {p.get('title') or p['role']} | {p.get('name_status') or ''} | {int(p['interest']*100)}% | {(p.get('best_channel') or '—').replace('_',' ')} | {('[link](' + p['source'] + ')') if p.get('source') else '—'} |" for p in r["stakeholders"]]
+    S = [f"# {r['name']} · C-suite", "", "_Generated. confirmed = named on the company's own site; verify = named in trade press; unconfirmed = only an old public mention, shown as last known; not published = the company doesn't name anyone. 'Assumed interest' is a model estimate of how well the offer fits the role's stated priorities, not a rating of the person or a measure of their actual interest._", "",
+         "| Name | Title | Status | Assumed interest (model estimate) | Source | Published | Checked |", "|---|---|---|---|---|---|---|"]
+    S += [f"| {p.get('name') or ('last known: ' + p['last_known'] if p.get('last_known') else '—')} | {p.get('title') or p['role']} | {p.get('name_status') or ''} | {int(p['interest']*100)}% | {('[link](' + p['source'] + ')') if p.get('source') else '—'} | {p.get('source_published') or 'undated page'} | {p.get('checked') or '—'} |" for p in r["stakeholders"]]
     (d / "stakeholders.md").write_text("\n".join(S) + "\n")
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--as-of")
-    ap.add_argument("--interactions", default=str(ROOT / "private" / "interactions.csv"),
-                    help="interaction log CSV (default private/interactions.csv, git-ignored)")
-    ap.add_argument("--no-interactions", action="store_true", help="ignore the log and build the public dashboard")
+    ap.add_argument("--internal", choices=["auto", "private", "sample", "none"], default="auto",
+                    help="internal inputs: private/ (real, git-ignored), samples/internal/ (fictional demo) or none; auto = private if present, else sample")
+    ap.add_argument("--interactions", help="interaction log CSV (overrides the --internal choice)")
+    ap.add_argument("--crm", help="CRM export CSV (overrides the --internal choice)")
+    ap.add_argument("--no-interactions", action="store_true", help="same as --internal none")
     ap.add_argument("--seller", help="seller id in seller/ (default: seller/config.json)")
     a = ap.parse_args()
     data = json.loads((ROOT / "data" / "accounts.json").read_text())
     day = date.fromisoformat(a.as_of or data.get("as_of") or date.today().isoformat())
-    rows, warnings = ([], []) if a.no_interactions else learning.load(a.interactions, data["accounts"])
+    priv = ROOT / "private"
+    mode = "none" if a.no_interactions else a.internal
+    if mode == "auto":
+        mode = "private" if (priv / "interactions.csv").exists() or (priv / "crm.csv").exists() else "sample"
+    base = {"private": priv, "sample": ROOT / "samples" / "internal"}.get(mode)
+    ipath = a.interactions or (base and base / "interactions.csv")
+    cpath = a.crm or (base and base / "crm.csv")
+    if (a.interactions or a.crm) and mode == "sample":
+        mode = "private"  # a hand-picked file is treated as real data
+    rows, warnings = learning.load(ipath, data["accounts"], day) if ipath and mode != "none" else ([], [])
     for w in warnings:
         print("interaction log:", w)
+    crm = load_crm(cpath, data["accounts"], day) if cpath and mode != "none" else {}
     rows = learning.infer_silence(rows, day)
     weights = learning.learn_signal_weights(rows, data["accounts"], day)
     sell = sellers.load(a.seller)
     results = sorted((score(x, day, weights, rows, sell) for x in data["accounts"]), key=lambda r: (-r["timing"], -r["buy_likelihood"]))
-    tasks = build_tasks(results, day)
-    public = not rows
+    for r in results:
+        r["crm"] = crm.get(r["slug"])
+        r["meddpicc"] = meddpicc.qualify(r, r["crm"])
+    if mode == "sample":
+        for r in results:
+            for p in r["stakeholders"]:
+                p["learned_interest"], p["touches"] = None, 0
+    tasks = build_tasks(results, day, crm, sample=mode == "sample")
     out = {"as_of": day.isoformat(), "seller": sellers.summary(sell), "accounts": results, "tasks": tasks, "learned_weights": weights,
            "territory": territory_list(data["accounts"]),
-           "interactions": {"mode": "public" if public else "private", "rows": len(rows)}}
-    # A run that used the private log writes to private/ only, so customer interactions never reach GitHub Pages.
-    dest = ROOT / ("docs" if public else "private")
+           "internal": {"mode": mode, "interactions": len(rows), "crm_records": len(crm)},
+           "enablement": enablement(results, rows, weights, day),
+           "team": team_view(results, tasks, rows, day)}
+    out["interactions"] = {"mode": mode, "rows": len(rows)}  # kept for older readers
+    # Real internal data never reaches GitHub Pages: a run that used private/ writes to private/ only.
+    real = mode == "private"
+    dest = priv if real else ROOT / "docs"
     dest.mkdir(exist_ok=True)
+    out["brief_md"] = brief_markdown(out)
+    (dest / "sdr-brief.md").write_text(out["brief_md"])
     (dest / "data.json").write_text(json.dumps(out, indent=2))
     tpl = (ROOT / "engine" / "template.html").read_text()
     (dest / "index.html").write_text(tpl.replace("/*__DATA__*/null", json.dumps(out)))
-    if not public:
-        print(f"Used {len(rows)} logged interactions. Private dashboard: {dest / 'index.html'} (docs/ left untouched).")
+    print(f"Internal inputs: {mode} ({len(rows)} interactions, {len(crm)} CRM records). Dashboard: {dest / 'index.html'}")
+    # The account index and profiles are public research only, whatever the mode.
     lines = ["# Account index (generated by engine/radar.py — do not edit by hand)", "",
-             f"As of {day.isoformat()}", "", "| Account | Phase | Timing | Buy | Entry point | Profile |", "|---|---|---|---|---|---|"]
-    lines += [f"| {r['name']} | {r['phase']} | {r['timing']} | {r['buy_likelihood']} | {r['entry_point'] or '—'} | accounts/{r['slug']}/ |" for r in results]
-    if public:
+             f"As of {day.isoformat()} · public research only", "", "| Account | Phase | Timing | Buy | Entry point | Profile |", "|---|---|---|---|---|---|"]
+    lines += [f"| {r['name']} | {p['phase']} | {p['timing']} | {p['buy_likelihood']} | {p['entry_point'] or '—'} | accounts/{r['slug']}/ |"
+              for r, p in sorted(((r, r["public_view"]) for r in results), key=lambda rp: -rp[1]["timing"])]
+    if real:
+        (dest / "index.md").write_text("\n".join(lines) + "\n")
+    else:
         (ROOT / "context" / "index.md").write_text("\n".join(lines) + "\n")
         for r in results:
             write_profile(r)
-    else:
-        (dest / "index.md").write_text("\n".join(lines) + "\n")
     for r in results:
-        print(f"{r['name'][:38]:38}  {r['phase']:11} timing {r['timing']:5}  buy {r['buy_likelihood']:5}  "
-              f"M{r['momentum']:5} P{r['pain']:5} D{r['disruption']:5}  entry {r['entry_point']}")
+        print(f"{r['name'][:38]:38}  {r['phase']:11} timing {r['timing']:5} (public {r['public_view']['timing']:5})  buy {r['buy_likelihood']:5}  entry {r['entry_point']}")
 
 
 if __name__ == "__main__":
