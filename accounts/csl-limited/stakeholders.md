@@ -1,8 +1,8 @@
 # CSL Limited · C-suite
 
-_Generated. confirmed = named on the company's own site; verify = named in trade press; unconfirmed = only an old public mention, shown as last known; not published = the company doesn't name anyone. Relevance is an estimate of how well the offer fits the role's stated priorities, not a rating of the person._
+_Generated. confirmed = named on the company's own site; verify = named in trade press; unconfirmed = only an old public mention, shown as last known; not published = the company doesn't name anyone. 'Assumed interest' is a model estimate of how well the offer fits the role's stated priorities, not a rating of the person or a measure of their actual interest._
 
-| Name | Title | Status | Relevance (estimate) | Source | Published | Checked |
+| Name | Title | Status | Assumed interest (model estimate) | Source | Published | Checked |
 |---|---|---|---|---|---|---|
 | Gordon Naylor (interim) → Deborah Waterhouse from 1 Feb 2027 | CEO & MD | confirmed | 65% | [link](https://www.fool.com.au/2026/10/21/csl-names-deborah-waterhouse-as-next-ceo-in-global-search/) | 2026-10-21 | 2026-12-20 |
 | Ken Lim | Chief Financial Officer | confirmed | 55% | [link](https://www.csl.com/we-are-csl/our-leadership) | undated page | 2026-12-20 |

@@ -91,12 +91,13 @@ button{font:inherit;font-size:12px;background:var(--surface-1);color:var(--text-
       <div style="background:var(--accent-soft)"><span class="tag pub">PUBLIC RESEARCH</span><p style="margin:8px 0 0">What anyone could find: company facts, news and earnings signals, named executives, the seller's public catalog. Every fact links its source with the publication date and the date it was checked. Drives the timing dials, entry points and trigger emails.</p></div>
       <div style="background:var(--internal-soft)"><span class="tag int">INTERNAL INPUT</span><p style="margin:8px 0 0">What only the team knows: CRM records, email outcomes, call and meeting notes. Adjusts priority (replies raise it, silence and objections lower it), assigns owners and feeds SDR coaching. <span id="intsrc"></span></p></div>
     </div>
+    <p class="muted" style="margin:10px 0 0"><span class="chip warn">assumed</span> marks anything the model works out rather than reads from a source: phases, timing, buy likelihood, entry points, priorities, fit scores, assumed interest in each executive, hours saved and MEDDPICC hypotheses. They are estimates to test with the customer, not facts.</p>
   </div>
 
   <div class="card">
     <h2>Today's suggested tasks <span class="muted">· ranked across the territory, with an owner</span></h2>
     <table>
-      <thead><tr><th>Priority</th><th>Owner</th><th>Account</th><th>Contact</th><th>Task</th><th>Why</th><th>From</th></tr></thead>
+      <thead><tr><th>Priority <span class="chip warn">assumed</span></th><th>Owner</th><th>Account</th><th>Contact</th><th>Task</th><th>Why</th><th>From</th></tr></thead>
       <tbody id="tasks"></tbody>
     </table>
     <p class="muted" style="margin:10px 0 0">Priority = 0.5 × task urgency + 0.3 × timing index + 0.2 × buy likelihood. Tasks come from public research (fresh signals, predicted windows) and internal inputs (overdue follow-ups, meeting prep, CRM next steps, "switch stakeholder", revisit dates). SDRs own first touches and follow-ups; the AE owns meetings, pilots and open opportunities.</p>
@@ -105,7 +106,7 @@ button{font:inherit;font-size:12px;background:var(--surface-1);color:var(--text-
   <div class="card">
     <h2>Territory overview</h2>
     <table>
-      <thead><tr><th>Account</th><th>Phase</th><th>Timing index <span class="tag pub">public</span> → <span class="tag int">with internal</span></th><th>Buy likelihood</th><th>Entry point</th><th>CRM stage <span class="tag int">internal</span></th><th>Owners</th></tr></thead>
+      <thead><tr><th>Account</th><th>Phase <span class="chip warn">assumed</span></th><th>Timing index <span class="chip warn">assumed</span> <span class="tag pub">public</span> → <span class="tag int">with internal</span></th><th>Buy likelihood <span class="chip warn">assumed</span></th><th>Predicted entry point <span class="chip warn">assumed</span></th><th>CRM stage <span class="tag int">internal</span></th><th>Owners</th></tr></thead>
       <tbody id="rows"></tbody>
     </table>
     <p class="muted" style="margin:10px 0 0">The first timing number uses public research only; the second adds internal inputs. Select a row to open the account.</p>
@@ -114,7 +115,7 @@ button{font:inherit;font-size:12px;background:var(--surface-1);color:var(--text-
   <div class="card int">
     <h2>Pipeline <span class="tag int">INTERNAL INPUT · CRM</span> <span class="muted" id="pipetotal"></span></h2>
     <table>
-      <thead><tr><th>Account</th><th>Stage</th><th>Amount (A$)</th><th>SDR</th><th>AE</th><th>Next step</th><th>Due</th><th>Updated</th></tr></thead>
+      <thead><tr><th>Account</th><th>Stage</th><th>Amount (A$)</th><th>MEDDPICC</th><th>SDR</th><th>AE</th><th>Next step</th><th>Due</th><th>Updated</th></tr></thead>
       <tbody id="pipe"></tbody>
     </table>
     <p class="muted" style="margin:10px 0 0">From a CRM export (<code>account, stage, amount_aud, owner_sdr, owner_ae, next_step, next_step_due</code>). A next step due within 7 days becomes a task; an overdue one jumps to the top.</p>
@@ -134,7 +135,7 @@ button{font:inherit;font-size:12px;background:var(--surface-1);color:var(--text-
       <h2 style="margin:0">Team enablement: what to share with the SDRs this week</h2>
       <button id="copybrief">Copy weekly brief (Markdown)</button>
     </div>
-    <h3>Weekly brief <span class="tag pub">public research</span></h3>
+    <h3>Weekly brief <span class="tag pub">public research</span> <span class="chip warn">assumed</span> <span class="muted" style="text-transform:none;letter-spacing:0;font-weight:400">· Challenger: why now, then Teach, Tailor, Take control</span></h3>
     <div class="grid2" id="brief"></div>
     <div class="grid2" style="margin-top:16px">
       <div>
@@ -211,7 +212,7 @@ button{font:inherit;font-size:12px;background:var(--surface-1);color:var(--text-
   </div>
 
   <div id="detail"></div>
-  <p class="muted">Built as a portfolio beta. <span class="tag pub">public</span> facts come from the sources linked beside them; <span class="tag int">internal</span> items come from CRM, email and notes (sample data on the published page). Departmental splits and time-saved inputs are stated assumptions. Personas use public, professional information only. <b>confirmed</b> = named on the company's own site; <b>verify</b> = named in recent trade press; <b>unconfirmed</b> = only an old mention, shown as "last public name"; <b>not published</b> = the company names no one. Every fact shows its source, the source's publication date where it has one, and the date it was last checked. "Relevance" estimates how well the offer fits a role's stated priorities; it is not a rating of the person.</p>
+  <p class="muted">Built as a portfolio beta. <span class="tag pub">public</span> facts come from the sources linked beside them; <span class="tag int">internal</span> items come from CRM, email and notes (sample data on the published page). Departmental splits and time-saved inputs are stated assumptions. Personas use public, professional information only. <b>confirmed</b> = named on the company's own site; <b>verify</b> = named in recent trade press; <b>unconfirmed</b> = only an old mention, shown as "last public name"; <b>not published</b> = the company names no one. Every fact shows its source, the source's publication date where it has one, and the date it was last checked. "Assumed interest" is a model estimate of how well the offer fits a role's stated priorities; it is not a rating of the person or a measure of their actual interest.</p>
 </div>
 <div class="tip" id="tip"></div>
 </div>
@@ -273,8 +274,8 @@ document.getElementById("imode").innerHTML = IN.mode === "private"
 const P = DATA.accounts.filter(a => a.crm);
 document.getElementById("pipetotal").textContent = P.length ? `· A$${fmt(P.reduce((t, a) => t + (a.crm.amount_aud || 0), 0))} open across ${P.filter(a => a.crm.amount_aud).length} opportunities${SAMPLE ? " (sample)" : ""}` : "";
 document.getElementById("pipe").innerHTML = P.length ? P.map(a => { const c = a.crm, late = c.next_step_due && c.next_step_due < DATA.as_of;
-  return `<tr data-slug="${esc(a.slug)}"><td><b>${esc(a.name)}</b></td><td><span class="chip">${esc(c.stage)}</span></td><td class="num">${c.amount_aud ? fmt(c.amount_aud) : "—"}</td><td class="nw">${esc(c.owner_sdr)}</td><td class="nw">${esc(c.owner_ae)}</td><td>${esc(c.next_step)}</td><td class="nw ${late ? "down" : ""}">${esc(c.next_step_due || "")}</td><td class="muted nw">${esc(c.last_updated || "")}</td></tr>`; }).join("")
-  : '<tr><td colspan="8" class="muted">No CRM export loaded. Add private/crm.csv to see your pipeline here.</td></tr>';
+  return `<tr data-slug="${esc(a.slug)}"><td><b>${esc(a.name)}</b></td><td><span class="chip">${esc(c.stage)}</span></td><td class="num">${c.amount_aud ? fmt(c.amount_aud) : "—"}</td><td class="nw" title="letters confirmed by the customer">${a.meddpicc ? a.meddpicc.confirmed + " of 8" : "—"}</td><td class="nw">${esc(c.owner_sdr)}</td><td class="nw">${esc(c.owner_ae)}</td><td>${esc(c.next_step)}</td><td class="nw ${late ? "down" : ""}">${esc(c.next_step_due || "")}</td><td class="muted nw">${esc(c.last_updated || "")}</td></tr>`; }).join("")
+  : '<tr><td colspan="9" class="muted">No CRM export loaded. Add private/crm.csv to see your pipeline here.</td></tr>';
 document.querySelectorAll("#pipe tr[data-slug]").forEach(tr => tr.onclick = () => select(DATA.accounts.findIndex(a => a.slug === tr.dataset.slug), true));
 
 // enablement
@@ -283,8 +284,9 @@ document.getElementById("brief").innerHTML = E.brief.length ? E.brief.map(b => `
   <b>${esc(b.account)}</b> ${badge(b.phase)}${b.entry_point ? ` <span class="muted">${b.entry_point === DATA.as_of ? "window open now" : "window " + esc(b.entry_point)}</span>` : ""}
   ${b.why_now ? `<div style="font-size:13px;margin-top:6px"><b>Why now:</b> ${esc(b.why_now.headline)} <span class="muted">· ${esc(b.why_now.date)}</span> ${b.why_now.source.startsWith("http") ? `<a href="${esc(b.why_now.source)}" target="_blank" rel="noopener">source</a>` : ""}</div>` : ""}
   <div style="font-size:13px;margin-top:4px"><b>Who:</b> ${esc(b.target_role || "—")}${b.target_name ? " (" + esc(b.target_name) + ")" : ""} · <b>lead with</b> ${esc(b.lead_product || "—")}</div>
-  ${b.cares_about.length ? `<div class="muted" style="margin-top:4px"><b>Cares about:</b> ${b.cares_about.map(esc).join("; ")}</div>` : ""}
-  ${b.proof.length ? `<div class="muted" style="margin-top:4px"><b>Bring:</b> ${b.proof.map(esc).join("; ")}</div>` : ""}
+  ${b.teach ? `<div style="font-size:13px;margin-top:6px"><b>Teach (suggested):</b> ${esc(b.teach)}</div>` : ""}
+  ${b.cares_about.length ? `<div class="muted" style="margin-top:4px"><b>Tailor:</b> they care about ${b.cares_about.map(esc).join("; ")}${b.proof.length ? ". Bring: " + b.proof.map(esc).join("; ") : ""}</div>` : ""}
+  ${b.take_control ? `<div class="muted" style="margin-top:4px"><b>Take control:</b> ${esc(b.take_control)}</div>` : ""}
 </div>`).join("") : '<p class="muted">No accounts in Engage now or Accumulate this week.</p>';
 document.getElementById("coach").innerHTML = (E.coaching.length ? E.coaching : ["Log interactions to get coaching notes."]).map(c => `<li>${esc(c)}</li>`).join("");
 document.getElementById("objections").innerHTML = E.objections.length ? E.objections.map(o => `<li><span>${esc(o.date)}</span><span><span class="type">${esc(o.type)} · ${esc(o.account)} · ${esc(o.role || "account")}</span>${esc(o.note)}</span></li>`).join("") : '<li class="muted">None logged.</li>';
@@ -345,21 +347,21 @@ function select(i, scroll){
           <dt>Regional</dt><dd>${esc(a.hq_region)}${stamp("region")}</dd>
           <dt>Global</dt><dd>${esc(a.hq_global)}</dd>
           <dt>AI vendors in use</dt><dd>${esc(a.incumbent_ai || "None found in public sources")}${stamp("incumbent")}</dd>
-          <dt>Fit score</dt><dd>${a.fit} / 100</dd>
+          <dt>Fit score</dt><dd>${a.fit} / 100 <span class="chip warn">assumed</span> <span class="muted">model estimate</span></dd>
         </dl>
       </div>
       <div>
-        <h3>Timing dials</h3>
+        <h3>Timing dials <span class="chip warn">assumed</span></h3><p class="muted" style="margin:-4px 0 6px">Assumed outcome: the model's reading of the public signals, not a fact.</p>
         ${["momentum","pain","disruption","timing"].map(k => `<div class="dial"><div class="lbl"><span>${{momentum:"Momentum (growth & budget)",pain:"Pain (urgency)",disruption:"Disruption (too busy)",timing:"Timing index"}[k]}</span><span class="num">${Math.round(a[k])}</span></div><div class="track"><div class="fill" style="width:${a[k]}%"></div></div></div>`).join("")}
         <div style="margin-top:10px">${badge(a.phase)} <span class="muted">${esc(a.budget)}</span></div>
         ${a.public_view && (a.public_view.phase !== a.phase || Math.round(a.public_view.timing) !== Math.round(a.timing)) ? `<div class="note">Public research alone: <b>${esc(a.public_view.phase)}</b>, timing ${Math.round(a.public_view.timing)}. Internal inputs move it to <b>${esc(a.phase)}</b>, timing ${Math.round(a.timing)} <span class="tag int">internal</span></div>` : ""}
-        <div class="action"><b>Next step:</b> ${esc(a.action)}<br><b>Predicted entry point:</b> ${a.entry_point ?? "none within 240 days at current signals"}</div>
+        <div class="action"><b>Next step:</b> ${esc(a.action)}<br><b>Predicted entry point (assumed):</b> ${a.entry_point ?? "none within 240 days at current signals"}</div>
       </div>
     </div>
   </div>
 
   <div class="card pub">
-    <h2>Organisational fit: which products to lead with <span class="muted">· layer 1</span></h2>
+    <h2>Organisational fit: which products to lead with <span class="chip warn">assumed</span> <span class="muted">· layer 1 · fit scores are model estimates</span></h2>
     ${a.relationship && a.relationship.note ? `<p class="muted" style="margin:-4px 0 10px">Relationship: ${esc(a.relationship.note)} ${a.relationship.source ? `<a href="${esc(a.relationship.source)}" target="_blank" rel="noopener">source</a>` : ""}</p>` : ""}
     <div class="grid2">${(a.product_fit || []).map(f => `
       <div class="person">
@@ -390,7 +392,7 @@ function select(i, scroll){
       <div>
         <h3>CRM record</h3>
         ${a.crm ? `<dl class="kv"><dt>Stage</dt><dd>${esc(a.crm.stage)}</dd><dt>Amount</dt><dd>${a.crm.amount_aud ? "A$" + fmt(a.crm.amount_aud) : "—"}</dd><dt>Owners</dt><dd>${esc(a.crm.owner_sdr)} (SDR) · ${esc(a.crm.owner_ae)} (AE)</dd><dt>Next step</dt><dd>${esc(a.crm.next_step)} <span class="muted">· due ${esc(a.crm.next_step_due)}</span></dd><dt>Updated</dt><dd>${esc(a.crm.last_updated)}</dd><dt>Note</dt><dd class="muted">${esc(a.crm.note || "")}</dd></dl>` : '<p class="muted">No CRM record.</p>'}
-        <h3 style="margin-top:16px">Engagement</h3>
+        <h3 style="margin-top:16px">Engagement <span class="chip warn">assumed</span></h3>
         ${meter(a.engagement)}
         <p class="muted" style="margin:6px 0 0">Starts at 30 with no history; replies, meetings and referrals raise it, silence and objections lower it. Feeds buy likelihood.</p>
       </div>
@@ -401,6 +403,15 @@ function select(i, scroll){
     </div>
   </div>
 
+  ${a.meddpicc ? `<div class="card">
+    <h2>Qualification: MEDDPICC <span class="muted">· ${a.meddpicc.confirmed} of 8 confirmed</span></h2>
+    <p class="muted" style="margin:-4px 0 10px">Public research can only suggest an answer, so it is an assumption (<span class="tag pub">assumed</span>); only the customer, through the team's notes, can confirm one (<span class="tag int">confirmed</span>). Gaps on an open opportunity become AE tasks.</p>
+    <table>
+      <thead><tr><th></th><th>Letter</th><th>Status</th><th>Assumed from public research</th><th>Confirmed by the customer</th></tr></thead>
+      <tbody>${a.meddpicc.items.map(i => `<tr style="cursor:default"><td><b style="font-size:18px">${i.letter}</b></td><td><b>${esc(i.label)}</b><div class="muted">${esc(i.means)}</div></td><td>${i.status === "confirmed" ? '<span class="tag int">confirmed</span>' : i.status === "hypothesis" ? '<span class="tag pub">assumed</span>' : '<span class="chip warn">gap</span>'}</td><td style="font-size:13px">${esc(i.public || "—")}</td><td style="font-size:13px">${esc(i.internal || "—")}</td></tr>`).join("")}</tbody>
+    </table>
+  </div>` : ""}
+
   <div class="card pub">
     <h2>C-suite map <span class="tag pub">public</span> <span class="muted">· ${SAMPLE ? "sample interactions are never applied to named people" : "relevance is updated by internal touches where logged"}</span></h2>
     <div class="grid3">${a.stakeholders.map(p => `
@@ -410,14 +421,16 @@ function select(i, scroll){
         ${p.last_known ? `<div class="muted">Last public name: ${esc(p.last_known)}. Not confirmed as current.</div>` : ""}
         <div class="muted">${p.source ? `<a href="${esc(p.source)}" target="_blank" rel="noopener">source</a> · ` : "no public source · "}${p.source_published ? "published " + esc(p.source_published) : "undated page"} · checked ${esc(p.checked || DATA.as_of)}</div>
         ${p.do_not_contact ? '<div><span class="chip warn">do not contact</span></div>' : ""}
-        <div class="dial"><div class="lbl"><span>Relevance of the offer <span class="muted">(${p.learned_interest != null ? "learned from " + p.touches + " touches" : "estimate"})</span></span><span class="num">${Math.round((p.learned_interest ?? p.interest) * 100)}%${p.learned_interest != null && p.learned_interest !== p.interest ? ` <span class="muted">was ${Math.round(p.interest * 100)}%</span>` : ""}</span></div><div class="track"><div class="fill" style="width:${(p.learned_interest ?? p.interest) * 100}%"></div></div></div>
+        <div class="dial"><div class="lbl"><span>Assumed interest <span class="muted">(${p.learned_interest != null ? "model estimate, adjusted by " + p.touches + " touches" : "model estimate"})</span></span><span class="num">${Math.round((p.learned_interest ?? p.interest) * 100)}%${p.learned_interest != null && p.learned_interest !== p.interest ? ` <span class="muted">was ${Math.round(p.interest * 100)}%</span>` : ""}</span></div><div class="track"><div class="fill" style="width:${(p.learned_interest ?? p.interest) * 100}%"></div></div></div>
         <div class="chips">${Object.entries(p.activity).map(([k, v]) => `<span class="chip ${v === "high" ? "h" : ""}">${k.replace(/_/g, " ")}: ${v}</span>`).join("")}</div>
         <div class="muted">Publishes professionally via: <b>${esc((p.best_channel || "—").replace(/_/g, " "))}</b> <span class="muted">(estimate)</span></div>
         ${p.triggers.length ? `<div class="muted" style="margin-top:6px">Trigger: ${esc(p.triggers[0].headline)}</div>` : ""}
         ${p.fit ? `<div style="margin-top:8px;padding-top:8px;border-top:1px solid var(--grid);font-size:13px">
-          <div><b>Lead with:</b> ${esc(p.fit.lead_product || "—")}${p.fit.benefit ? ` <span class="muted">· ${esc(p.fit.benefit)}</span>` : ""}</div>
+          ${p.fit.teach ? `<div><b>Teach (suggested):</b> ${esc(p.fit.teach)}</div>` : ""}
+          <div style="margin-top:4px"><b>Tailor:</b> lead with ${esc(p.fit.lead_product || "—")}${p.fit.benefit ? ` <span class="muted">· ${esc(p.fit.benefit)}</span>` : ""}</div>
           <div class="muted" style="margin-top:4px"><b>Cares about:</b> ${p.fit.cares_about.map(esc).join("; ")}</div>
           <div class="muted" style="margin-top:4px"><b>Bring:</b> ${p.fit.proof_points.map(esc).join("; ")}</div>
+          ${p.fit.take_control ? `<div class="muted" style="margin-top:4px"><b>Take control:</b> ${esc(p.fit.take_control)}</div>` : ""}
         </div>` : ""}
       </div>`).join("")}</div>
   </div>

@@ -11,7 +11,7 @@
   personal Substack), family, location or private contact details.
 - Names come from official company sources (`confirmed`) or reputable trade press (`verify`).
   Anything not found is left blank and marked `assumption`. Never use data-broker profiles.
-- Relevance estimates (how well the offer fits a role's stated priorities, never a rating of the person), publishing channels and department splits are estimates and are labelled as such.
+- Every model output is labelled "assumed": phases, timing, buy likelihood, entry points, priorities, fit scores, "assumed interest" per executive (how well the offer fits a role's stated priorities, never a rating of the person), hours saved and MEDDPICC hypotheses. Publishing channels and department splits are estimates and labelled as such.
 - Every fact carries its source URL, the source's publication date (or "undated page") and the date it was last checked.
 - A name only from a source older than ~2 years is shown as "last public name", status `unconfirmed`, never as current.
 - "Talking style" of a stakeholder is inferred only from things they said

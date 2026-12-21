@@ -23,6 +23,13 @@ silence, "not now") and re-ranks accounts and the day's suggested tasks.
 
 ![Dashboard](docs/screenshot.png)
 
+**How it thinks:** the reasoning behind the tool (signal-based timing, the Challenger Sale, MEDDPICC, the
+learning loop and the trade-offs) is written up in **[docs/METHODOLOGY.md](docs/METHODOLOGY.md)**.
+
+**Facts vs model outputs:** sourced facts link to their source. Everything the model works out (phases, timing,
+buy likelihood, entry points, task priority, fit scores, assumed interest in each executive, hours saved,
+MEDDPICC hypotheses) is labelled **assumed** on the dashboard: an estimate to test, not a fact.
+
 ## The idea
 
 Traders buy before the price moves, when the indicators say a move is coming.
@@ -60,7 +67,7 @@ Everything sits on one page, and every card, task and number says where it came 
 The internal inputs on the published page are **fictional sample data** (`samples/internal/`), so a reviewer can
 see the full workflow: a CRM pipeline, logged replies and objections, SDR/AE owners and coaching. Sample rows use
 roles, never names, every note starts with `[SAMPLE]`, dates are relative so the demo never goes stale, and sample
-interactions are never applied to a named person's relevance.
+interactions are never applied to a named person's assumed interest.
 
 **Your real internal data stays private.** Put your CRM export in `private/crm.csv` and your interaction log in
 `private/interactions.csv` (or let the email connector fill it with outcomes only). `private/` is git-ignored. When
@@ -132,7 +139,7 @@ flowchart LR
 Each account has a generated `company.md` (ABN, employees, revenue, AU/regional/global HQ, signals) and
 `stakeholders.md` (named executives with a source link and a status: **confirmed** from the company's own pages,
 **verify** from recent trade press, **unconfirmed** when only an old mention exists (shown as "last public name"), **not published** when the company names no one), plus a hand-written `triggers.md` with Challenger ROI per executive.
-Company totals are reported figures with sources. Department splits are marked reported or estimate one by one; relevance estimates and publishing channels are estimates and labelled that way. Every fact shows its source, the source's publication date and the date it was checked.
+Company totals are reported figures with sources. Department splits are marked reported or estimate one by one; assumed interest per executive and publishing channels are model estimates and labelled that way. Every fact shows its source, the source's publication date and the date it was checked.
 
 ## What the phases mean
 
@@ -251,7 +258,7 @@ Each touch goes in the interaction log as one row: date, account, role, channel,
 | "Don't contact me" | `do_not_contact` | That person is removed from every queue |
 
 The engine also learns across the territory:
-- **Stakeholder interest** moves from the starting estimate towards what each executive's own responses show.
+- **Assumed interest** in each executive moves from the model's starting estimate towards what each executive's own responses show.
 - **Signal weights** shift: signal types that came before positive replies count for more on every account,
   types that came before silence count for less (between 0.6× and 1.5×, moving slowly so one reply can't swing it).
 - **Today's suggested tasks** ranks everything across accounts: `0.5 × task urgency + 0.3 × timing + 0.2 × buy likelihood`.

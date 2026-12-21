@@ -89,6 +89,24 @@ def product_fit(acc, departments, seller, day, rel):
     return sorted(out, key=lambda x: -x["score"])
 
 
+# Challenger defaults per role: the commercial insight to teach and the next step to take control with.
+# They are seller-neutral reframes, not facts; a seller catalog can override them per role ("teach", "take_control").
+CHALLENGER = {
+    "CEO": ("Most AI programmes stall at pilots because they're run as IT projects. The ones that move the P&L pick two or three workflows the CEO owns and measure them in the first 100 days.",
+            "Propose a 30-minute session to agree the two workflows and the 100-day measure, with the CFO in the room."),
+    "CFO": ("The real cost of the status quo isn't the licence you'd buy, it's the hours you keep paying for work a model could draft. Measure it in hours and payback, not seats.",
+            "Offer to build the payback model on one finance or operations team, using their own volumes, before any commercial discussion."),
+    "CIO / CTO": ("Shadow AI is already in the building. The choice isn't whether staff use AI but whether it runs on governed, identity-managed tools you can see.",
+                  "Propose a scoped technical pilot with SSO, logging and an agreed success measure, owned by the platform team."),
+    "Chief Digital Officer": ("Customer-facing AI wins are won or lost on the internal workflows behind them; fixing those first makes the front end credible.",
+                              "Suggest a joint workshop mapping one customer journey to the internal steps an agent could take on."),
+    "Chief Risk Officer": ("Banning AI moves the risk somewhere you can't see it. A governed rollout gives you the evidence trail a regulator will ask for.",
+                           "Offer the controls pack (certifications, data residency, audit logging) and a review session before any pilot is scoped."),
+    "CISO": ("Unmanaged AI use is a data-loss path today; an enterprise tool with no training on your data and admin controls closes it.",
+             "Offer a security review with the certifications and admin controls, ahead of the business case reaching their desk."),
+}
+
+
 def stakeholder_fit(person, fits, seller):
     role = seller.get("roles", {}).get(person["role"])
     if not role:
@@ -99,7 +117,9 @@ def stakeholder_fit(person, fits, seller):
     best = next((f for f in lead if f["score"] >= 40), None) or (max(lead, key=lambda f: f["score"]) if lead else (fits[0] if fits else None))
     return {"lead_product": best["name"] if best else None, "lead_product_id": best["id"] if best else None,
             "benefit": (best["benefits"][0] if best and best["benefits"] else None),
-            "cares_about": role.get("cares_about", []), "metric": role.get("metric"), "proof_points": role.get("proof_points", [])}
+            "cares_about": role.get("cares_about", []), "metric": role.get("metric"), "proof_points": role.get("proof_points", []),
+            "teach": role.get("teach") or CHALLENGER.get(person["role"], (None, None))[0],
+            "take_control": role.get("take_control") or CHALLENGER.get(person["role"], (None, None))[1]}
 
 
 def default_play(acc, fits, rel, seller):

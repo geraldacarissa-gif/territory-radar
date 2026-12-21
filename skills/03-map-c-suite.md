@@ -9,7 +9,7 @@ For each role:
 3. **Public professional activity by channel**, rated high / medium / low / unknown:
    LinkedIn posts, company news, talks and podcasts, a newsletter or blog published under their professional identity,
    GitHub (technical leaders, usually via the company org). Never personal accounts.
-4. **Relevance estimate (0–1, how well the offer fits the role's stated priorities; not a rating of the person):** start from the role prior (CIO/CTO 0.7, CFO 0.55, CEO 0.6, CRO 0.5),
+4. **Assumed interest, model estimate (0–1, how well the offer fits the role's stated priorities; not a rating of the person):** start from the role prior (CIO/CTO 0.7, CFO 0.55, CEO 0.6, CRO 0.5),
    then adjust ±0.1 per relevant signal (`ROLE_SIGNALS` in `engine/radar.py`) and for any public statement about AI.
 5. **Communication style (inferred, label it as such):** from how they speak in public. Do they lead with numbers,
    customers, risk or people? Short or narrative? This shapes how drafts are written.

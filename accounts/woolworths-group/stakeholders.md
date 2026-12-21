@@ -1,8 +1,8 @@
 # Woolworths Group · C-suite
 
-_Generated. confirmed = named on the company's own site; verify = named in trade press; unconfirmed = only an old public mention, shown as last known; not published = the company doesn't name anyone. Relevance is an estimate of how well the offer fits the role's stated priorities, not a rating of the person._
+_Generated. confirmed = named on the company's own site; verify = named in trade press; unconfirmed = only an old public mention, shown as last known; not published = the company doesn't name anyone. 'Assumed interest' is a model estimate of how well the offer fits the role's stated priorities, not a rating of the person or a measure of their actual interest._
 
-| Name | Title | Status | Relevance (estimate) | Source | Published | Checked |
+| Name | Title | Status | Assumed interest (model estimate) | Source | Published | Checked |
 |---|---|---|---|---|---|---|
 | Amanda Bardwell | CEO & MD | confirmed | 55% | [link](https://woolworthsgroup.com.au/au/en/who-we-are/our-leadership-team/management-board.html) | undated page | 2026-12-20 |
 | Stephen Harrison | Chief Financial Officer | confirmed | 55% | [link](https://woolworthsgroup.com.au/au/en/who-we-are/our-leadership-team/management-board.html) | undated page | 2026-12-20 |

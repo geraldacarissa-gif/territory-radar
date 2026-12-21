@@ -1,8 +1,8 @@
 # Macquarie Group Limited · C-suite
 
-_Generated. confirmed = named on the company's own site; verify = named in trade press; unconfirmed = only an old public mention, shown as last known; not published = the company doesn't name anyone. Relevance is an estimate of how well the offer fits the role's stated priorities, not a rating of the person._
+_Generated. confirmed = named on the company's own site; verify = named in trade press; unconfirmed = only an old public mention, shown as last known; not published = the company doesn't name anyone. 'Assumed interest' is a model estimate of how well the offer fits the role's stated priorities, not a rating of the person or a measure of their actual interest._
 
-| Name | Title | Status | Relevance (estimate) | Source | Published | Checked |
+| Name | Title | Status | Assumed interest (model estimate) | Source | Published | Checked |
 |---|---|---|---|---|---|---|
 | Greg Ward | Managing Director and Chief Executive Officer | confirmed | 86% | [link](https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03159226-2A1709335) | undated page | 2026-12-20 |
 | Frank Kwok | Chief Financial Officer and Head of Financial Management, People and Engagement | confirmed | 72% | [link](https://www.macquarie.com/us/en/about/company/executive-committee.html) | undated page | 2026-12-20 |

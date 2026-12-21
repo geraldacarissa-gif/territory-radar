@@ -1,8 +1,8 @@
 # Commonwealth Bank of Australia · C-suite
 
-_Generated. confirmed = named on the company's own site; verify = named in trade press; unconfirmed = only an old public mention, shown as last known; not published = the company doesn't name anyone. Relevance is an estimate of how well the offer fits the role's stated priorities, not a rating of the person._
+_Generated. confirmed = named on the company's own site; verify = named in trade press; unconfirmed = only an old public mention, shown as last known; not published = the company doesn't name anyone. 'Assumed interest' is a model estimate of how well the offer fits the role's stated priorities, not a rating of the person or a measure of their actual interest._
 
-| Name | Title | Status | Relevance (estimate) | Source | Published | Checked |
+| Name | Title | Status | Assumed interest (model estimate) | Source | Published | Checked |
 |---|---|---|---|---|---|---|
 | Matt Comyn | Managing Director & CEO | confirmed | 75% | [link](https://www.commbank.com.au/about-us/our-company/management.html) | undated page | 2026-12-20 |
 | Alan Docherty (to 28 Feb 2027), then Pablo Roa from 1 Mar 2027 | Group CFO | confirmed | 65% | [link](https://www.commbank.com.au/articles/newsroom/2026/12/cba-executive-leadership-team-update.html) | 2026-12-09 | 2026-12-20 |

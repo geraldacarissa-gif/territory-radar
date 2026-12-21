@@ -22,6 +22,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "engine"))
 import learning  # noqa: E402
 import seller as sellers  # noqa: E402
+import meddpicc  # noqa: E402
 
 # effect on (momentum, pain, disruption), half-life in days — mirrors context/signals.md
 SIGNALS = {
@@ -210,7 +211,7 @@ def score(acc, day, weights=None, rows=(), sell=None):
 
 
 AE_STAGES = {"Discovery", "Qualification", "Proposal", "Negotiation", "Closed Won"}
-AE_TASK_WORDS = ("recap", "pilot", "meeting brief", "Hand over", "opportunity")
+AE_TASK_WORDS = ("recap", "pilot", "meeting brief", "Hand over", "opportunity", "Qualify")
 
 
 def load_crm(path, accounts, day):
@@ -258,6 +259,7 @@ def build_tasks(results, day, crm=None, sample=False):
             if due <= 7:
                 own.append({"account": r["name"], "slug": r["slug"], "role": None, "source": "internal", "urgency": 90 if due < 0 else 72,
                             "task": c["next_step"], "why": f"CRM next step ({c.get('stage')}) {'overdue by ' + str(-due) + ' days' if due < 0 else 'due ' + c['next_step_due']}."})
+        own += meddpicc.gap_tasks(r, c, r["meddpicc"]) if r.get("meddpicc") else []
         if not view["snooze_until"]:
             busy_roles = {t["role"] for t in own}
             if r["phase"] in ("Engage now", "Accumulate"):
@@ -276,6 +278,7 @@ def build_tasks(results, day, crm=None, sample=False):
                     for p in r["stakeholders"]:
                         if p.get("name"):
                             t["task"] = t["task"].replace(f" ({p['name']})", "")
+                            t["why"] = t["why"].replace(f" ({p['name']})", "")
         for t in own:
             t["priority"] = round(0.5 * t["urgency"] + 0.3 * r["timing"] + 0.2 * r["buy_likelihood"], 1)
             t["owner"] = owner_for(t, c)
@@ -319,15 +322,18 @@ def enablement(results, rows, weights, day):
     brief = []
     for r in [x for x in results if x["phase"] in ("Engage now", "Accumulate")][:5]:
         fresh = [s for s in r["signals"] if not s.get("upcoming")]
-        sig = fresh[0] if fresh else None
         target = next((p for p in r["stakeholders"] if p["triggers"] and not p["do_not_contact"]), None) or \
             max((p for p in r["stakeholders"] if not p["do_not_contact"]), key=lambda p: p.get("learned_interest") or p["interest"], default=None)
+        # why now = the fresh signal that routed to this executive, else the latest public signal
+        sig = (target["triggers"][0] if target and target["triggers"] else None) or (fresh[0] if fresh else None)
         fit = (target or {}).get("fit") or {}
         brief.append({"account": r["name"], "slug": r["slug"], "phase": r["phase"], "entry_point": r["entry_point"],
                       "why_now": sig and {"headline": sig["headline"], "date": sig["date"], "source": sig["source"]},
                       "target_role": target and target["role"], "target_name": target and target.get("name"),
                       "lead_product": fit.get("lead_product") or (r["product_fit"][0]["name"] if r["product_fit"] else None),
-                      "cares_about": fit.get("cares_about", [])[:2], "proof": fit.get("proof_points", [])[:1], "play": r.get("play")})
+                      "cares_about": fit.get("cares_about", [])[:2], "proof": fit.get("proof_points", [])[:1], "play": r.get("play"),
+                      "teach": fit.get("teach"), "take_control": fit.get("take_control"),
+                      "meddpicc": r.get("meddpicc", {}).get("score")})
     return {"by_role": by_role, "by_channel": by_channel, "objections": objections, "coaching": coach, "brief": brief}
 
 
@@ -341,7 +347,9 @@ def brief_markdown(out):
         L += [f"## {b['account']} · {b['phase']}{win}",
               f"- Why now (public): {w['headline']} ({w['date']}, {w['source']})" if w else "- Why now: no fresh public signal",
               f"- Who: {b['target_role']}" + (f" ({b['target_name']})" if b["target_name"] else "") + f" · lead with {b['lead_product']}",
-              f"- They care about: {'; '.join(b['cares_about']) or '—'}", f"- Bring: {'; '.join(b['proof']) or '—'}",
+              f"- Teach (Challenger insight): {b['teach'] or '—'}",
+              f"- Tailor: they care about {'; '.join(b['cares_about']) or '—'}. Bring: {'; '.join(b['proof']) or '—'}",
+              f"- Take control: {b['take_control'] or '—'}",
               f"- Play: {b['play'] or '—'}", ""]
     L += ["## Coaching notes (internal)", ""] + [f"- {c}" for c in out["enablement"]["coaching"] or ["Log interactions to get coaching notes."]]
     return "\n".join(L) + "\n"
@@ -383,11 +391,11 @@ def write_profile(r):
          f"| Relationship with seller | {r['relationship']['relationship'].replace('_', ' ')}{(' · ' + r['relationship']['note']) if r['relationship'].get('note') else ''} |",
          "", f"**Play:** {r.get('play') or '—'}", "",
          "**Best-fit products:** " + "; ".join(f"{f['name']} ({f['score']})" for f in r["product_fit"][:3]), "",
-         f"**Phase (public research only):** {r['public_view']['phase']} · Timing {r['public_view']['timing']} · Buy likelihood {r['public_view']['buy_likelihood']} · Entry point {r['public_view']['entry_point'] or 'none within 240 days'}", "",
+         f"**Phase (assumed, model output from public research only):** {r['public_view']['phase']} · Timing {r['public_view']['timing']} · Buy likelihood {r['public_view']['buy_likelihood']} · Entry point {r['public_view']['entry_point'] or 'none within 240 days'}", "",
          "## Signals (event date · source · checked)", ""] + [f"- {s['date']} · {s['type'].replace('_', ' ')}{' (upcoming)' if s.get('upcoming') else ''}: {s['headline']} ([source]({s['source']})) · checked {s.get('checked', '—')}" for s in r["signals"]]
     (d / "company.md").write_text("\n".join(L) + "\n")
-    S = [f"# {r['name']} · C-suite", "", "_Generated. confirmed = named on the company's own site; verify = named in trade press; unconfirmed = only an old public mention, shown as last known; not published = the company doesn't name anyone. Relevance is an estimate of how well the offer fits the role's stated priorities, not a rating of the person._", "",
-         "| Name | Title | Status | Relevance (estimate) | Source | Published | Checked |", "|---|---|---|---|---|---|---|"]
+    S = [f"# {r['name']} · C-suite", "", "_Generated. confirmed = named on the company's own site; verify = named in trade press; unconfirmed = only an old public mention, shown as last known; not published = the company doesn't name anyone. 'Assumed interest' is a model estimate of how well the offer fits the role's stated priorities, not a rating of the person or a measure of their actual interest._", "",
+         "| Name | Title | Status | Assumed interest (model estimate) | Source | Published | Checked |", "|---|---|---|---|---|---|---|"]
     S += [f"| {p.get('name') or ('last known: ' + p['last_known'] if p.get('last_known') else '—')} | {p.get('title') or p['role']} | {p.get('name_status') or ''} | {int(p['interest']*100)}% | {('[link](' + p['source'] + ')') if p.get('source') else '—'} | {p.get('source_published') or 'undated page'} | {p.get('checked') or '—'} |" for p in r["stakeholders"]]
     (d / "stakeholders.md").write_text("\n".join(S) + "\n")
 
@@ -423,6 +431,7 @@ def main():
     results = sorted((score(x, day, weights, rows, sell) for x in data["accounts"]), key=lambda r: (-r["timing"], -r["buy_likelihood"]))
     for r in results:
         r["crm"] = crm.get(r["slug"])
+        r["meddpicc"] = meddpicc.qualify(r, r["crm"])
     if mode == "sample":
         for r in results:
             for p in r["stakeholders"]:
