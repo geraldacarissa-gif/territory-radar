@@ -224,8 +224,8 @@ account for OpenAI and an *expansion through the group* account for Anthropic.
 
 ## Daily refresh
 
-> **Status: paused.** The scheduled job is switched off (Actions → Territory radar shows *Disabled*) and the API key
-> has been removed, after one month's research and scans went past the planned budget. The dashboard on this page is
+> **Status: paused.** The scheduled job is switched off (Actions → Territory radar shows *Disabled*) and the OpenAI
+> key it used has been revoked, after one month's research and scans went past the planned budget. The dashboard on this page is
 > the last good build and is still dated and sourced. Nothing calls a paid API until the owner turns it back on.
 > See **Spend safety** below before you do.
 
@@ -250,7 +250,7 @@ provider checks usage with a delay. To make the tool stop when the money stops:
    (e.g. US$10) and turn **auto recharge off**. When the credit runs out, calls fail instead of billing you.
 2. **Project budget.** Put the key in its own project and set a monthly budget for it under **Settings → Limits**.
 3. **Keep a margin.** Usage is counted with a lag, so set the cap a little below what you are willing to spend.
-4. **Switch it back on deliberately.** Add the `OPENAI_API_KEY` secret again, then **Actions → Territory radar →
+4. **Switch it back on deliberately.** Create a new key and save it as the `OPENAI_API_KEY` secret, then **Actions → Territory radar →
    ⋯ → Enable workflow**. Run it once by hand (**Run workflow**) and check the spend before leaving the schedule on.
 
 Without a key the engine still works: `python engine/radar.py` re-scores every account from the data already in
