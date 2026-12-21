@@ -4,8 +4,8 @@ _Generated. confirmed = named on the company's own site; verify = named in trade
 
 | Name | Title | Status | Assumed interest (model estimate) | Source | Published | Checked |
 |---|---|---|---|---|---|---|
-| Richard Allen | Chief Executive Officer | confirmed | 82% | [link](https://www.fonterra.com/americas/en/about-us/governance-and-management/management-team.html) | undated page | 2026-12-20 |
-| Ronald Kumar | Chief Financial Officer | confirmed | 74% | [link](https://www.fonterra.com/americas/en/about-us/governance-and-management/management-team.html) | undated page | 2026-12-20 |
+| Richard Allen | Chief Executive Officer | confirmed | 82% | [link](https://www.fonterra.com/nz/en/our-stories/media/fonterra-names-richard-allen-as-new-ceo.html) | undated page | 2026-12-21 |
+| Ronald Kumar | Chief Financial Officer (from 7 Dec 2026) | confirmed | 74% | [link](https://www.fonterra.com/nz/en/our-stories/media/fonterra-appoints-chief-financial-officer-2026.html) | 2026-11-30 | 2026-12-21 |
 | Toby Granwal | Chief Information Officer | verify | 91% | [link](https://events.sap.com/sap-maxattention-summit-2026/en_us/speakers.html) | undated page | 2026-12-20 |
 | Catherine Buhler | Global Chief Information Security Officer | verify | 78% | [link](https://brightstar.co.nz/events/cybersecurity/) | undated page | 2026-12-20 |
 | Helius Guimaraes | Chief Data and AI Officer | verify | 95% | [link](https://www.databricks.com/customers/fonterra/ey) | undated page | 2026-12-20 |

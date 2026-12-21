@@ -1885,7 +1885,7 @@
           "title": "Chief Executive Officer, Australia Pacific",
           "name": "Jonathan Groves",
           "name_status": "confirmed",
-          "source": "https://www.qbe.com/au/about/our-company/leadership",
+          "source": "https://www.qbe.com/newsroom/news/qbe-appoints-jonathan-groves-ceo-auspac",
           "interest": 0.86,
           "activity": {
             "linkedin": "unknown",
@@ -1895,7 +1895,8 @@
             "github": "n/a"
           },
           "source_published": null,
-          "checked": "2026-12-20"
+          "checked": "2026-12-21",
+          "hand_checked": true
         },
         {
           "role": "CFO",
@@ -2671,7 +2672,8 @@
             "github": "n/a"
           },
           "source_published": null,
-          "checked": "2026-12-20"
+          "checked": "2026-12-21",
+          "hand_checked": true
         },
         {
           "role": "CIO / CTO",
@@ -2938,7 +2940,8 @@
             "github": "unknown"
           },
           "source_published": null,
-          "checked": "2026-12-20"
+          "checked": "2026-12-21",
+          "hand_checked": true
         },
         {
           "role": "Chief Digital Officer",
@@ -3161,7 +3164,7 @@
           "title": "Managing Director and Chief Executive Officer",
           "name": "Greg Ward",
           "name_status": "confirmed",
-          "source": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03159226-2A1709335",
+          "source": "https://macquarie.com/au/en/about/company/executive-committee.html",
           "interest": 0.86,
           "activity": {
             "linkedin": "unknown",
@@ -3171,14 +3174,15 @@
             "github": "n/a"
           },
           "source_published": null,
-          "checked": "2026-12-20"
+          "checked": "2026-12-21",
+          "hand_checked": true
         },
         {
           "role": "CFO",
           "title": "Chief Financial Officer and Head of Financial Management, People and Engagement",
           "name": "Frank Kwok",
           "name_status": "confirmed",
-          "source": "https://www.macquarie.com/us/en/about/company/executive-committee.html",
+          "source": "https://macquarie.com/au/en/about/company/executive-committee.html",
           "interest": 0.72,
           "activity": {
             "linkedin": "unknown",
@@ -3188,13 +3192,14 @@
             "github": "n/a"
           },
           "source_published": null,
-          "checked": "2026-12-20"
+          "checked": "2026-12-21",
+          "hand_checked": true
         },
         {
           "role": "CIO / CTO",
           "title": "Chief Technology Officer",
           "name": "David Tough",
-          "name_status": "confirmed",
+          "name_status": "verify",
           "source": "https://www.macquarie.com/assets/macq/investor/results-and-presentations/2026/macquarie-group-2026-operational-briefing-presentation.pdf",
           "interest": 0.9,
           "activity": {
@@ -3205,13 +3210,14 @@
             "github": "unknown"
           },
           "source_published": null,
-          "checked": "2026-12-20"
+          "checked": "2026-12-21",
+          "hand_checked": true
         },
         {
           "role": "CIO / CTO",
           "title": "Chief Information Officer, announced effective 1 April 2027",
           "name": "Tony Graham",
-          "name_status": "confirmed",
+          "name_status": "verify",
           "source": "https://www.macquarie.com/au/en/about/news/2026/macquarie-announces-retirement-of-stuart-green-and-nicole-sorbara-and-changes-to-executive-committee.html",
           "interest": 0.91,
           "activity": {
@@ -3222,7 +3228,8 @@
             "github": "unknown"
           },
           "source_published": null,
-          "checked": "2026-12-20"
+          "checked": "2026-12-21",
+          "hand_checked": true
         },
         {
           "role": "CISO",
@@ -3263,7 +3270,7 @@
           "title": "Chief Risk Officer and Head of Risk Management Group",
           "name": "Andrew Cassidy",
           "name_status": "confirmed",
-          "source": "https://www.macquarie.com/assets/macq/investor/results-and-presentations/2026/macquarie-group-fy26-annual-report.pdf",
+          "source": "https://macquarie.com/au/en/about/company/executive-committee.html",
           "interest": 0.82,
           "activity": {
             "linkedin": "unknown",
@@ -3273,7 +3280,8 @@
             "github": "n/a"
           },
           "source_published": null,
-          "checked": "2026-12-20"
+          "checked": "2026-12-21",
+          "hand_checked": true
         }
       ],
       "departments": [
@@ -3721,7 +3729,7 @@
           "title": "Executive General Manager, OneDigital",
           "name": "Leah Balter",
           "name_status": "confirmed",
-          "source": "https://www.wesfarmers.com.au/who-we-are/leadership-team",
+          "source": "https://www.wesfarmers.com.au/who-we-are/leadership-team/profile/leah-balter",
           "interest": 0.96,
           "activity": {
             "linkedin": "unknown",
@@ -3731,7 +3739,8 @@
             "github": "n/a"
           },
           "source_published": null,
-          "checked": "2026-12-20"
+          "checked": "2026-12-21",
+          "hand_checked": true
         },
         {
           "role": "CISO",
@@ -3954,10 +3963,10 @@
         },
         {
           "role": "CIO / CTO",
-          "title": "Chief Operations and Supply Chain Officer; interim Chief Technology Officer responsibilities from March 2026",
+          "title": "Chief Operating Officer; interim technology lead after CTO Mike Sackman's 2026 departure",
           "name": "Matt Swindells",
-          "name_status": "confirmed",
-          "source": "https://www.colesgroup.com.au/FormBuilder/_Resource/_module/ir5sKeTxxEOndzdh00hWJw/file/Annual_Report_2026.pdf",
+          "name_status": "verify",
+          "source": "https://www.itnews.com.au/news/coles-group-cto-is-leaving-after-a-year-624240",
           "interest": 0.95,
           "activity": {
             "linkedin": "unknown",
@@ -3967,7 +3976,8 @@
             "github": "n/a"
           },
           "source_published": null,
-          "checked": "2026-12-20"
+          "checked": "2026-12-21",
+          "hand_checked": true
         },
         {
           "role": "Chief Digital Officer",
@@ -4210,7 +4220,7 @@
           "title": "Group Executive Technology & Digital",
           "name": "Dr John Doulis",
           "name_status": "confirmed",
-          "source": "https://prod.ramsayhealth.com/en/about/board-and-management/",
+          "source": "https://www.ramsayhealth.com/en/about/john-doulis/",
           "interest": 0.9,
           "activity": {
             "linkedin": "unknown",
@@ -4220,14 +4230,15 @@
             "github": "unknown"
           },
           "source_published": null,
-          "checked": "2026-12-20"
+          "checked": "2026-12-21",
+          "hand_checked": true
         },
         {
           "role": "Chief Digital Officer",
           "title": "Group Executive Technology & Digital",
           "name": "Dr John Doulis",
           "name_status": "confirmed",
-          "source": "https://prod.ramsayhealth.com/en/about/board-and-management/",
+          "source": "https://www.ramsayhealth.com/en/about/john-doulis/",
           "interest": 0.92,
           "activity": {
             "linkedin": "unknown",
@@ -4237,7 +4248,8 @@
             "github": "unknown"
           },
           "source_published": null,
-          "checked": "2026-12-20"
+          "checked": "2026-12-21",
+          "hand_checked": true
         },
         {
           "role": "CISO",
@@ -4431,7 +4443,7 @@
           "role": "CIO / CTO",
           "title": "Global Chief Digital, Data and Information Officer",
           "name": "Matthias Hansen",
-          "name_status": "confirmed",
+          "name_status": "verify",
           "source": "https://investors.sonichealthcare.com/DownloadFile.axd?file=%2FReport%2FComNews%2F20261119%2F03163646.pdf",
           "interest": 0.93,
           "activity": {
@@ -4442,7 +4454,8 @@
             "github": "n/a"
           },
           "source_published": null,
-          "checked": "2026-12-20"
+          "checked": "2026-12-21",
+          "hand_checked": true
         },
         {
           "role": "CISO",
@@ -4625,10 +4638,10 @@
       "stakeholders": [
         {
           "role": "CEO",
-          "title": "CEO & President and Managing Director",
+          "title": "CEO & President and Managing Director (retiring 1 Jul 2027; Anthony Bishop, President EMEA, named successor on 17 Dec 2026)",
           "name": "Dig Howitt",
           "name_status": "confirmed",
-          "source": "https://assets.cochlear.com/api/public/content/cbe04604245a4f1a925647f1c7b881f6",
+          "source": "https://grafa.com/en/news/australia/cochlear-names-anthony-bishop-ceo-from-july-2027",
           "interest": 0.72,
           "activity": {
             "linkedin": "medium",
@@ -4637,8 +4650,9 @@
             "newsletter_blog": "low",
             "github": "n/a"
           },
-          "source_published": null,
-          "checked": "2026-12-20"
+          "source_published": "2026-12-17",
+          "checked": "2026-12-21",
+          "hand_checked": true
         },
         {
           "role": "CFO",
@@ -4881,7 +4895,7 @@
           "title": "Chief Executive Officer",
           "name": "Richard Allen",
           "name_status": "confirmed",
-          "source": "https://www.fonterra.com/americas/en/about-us/governance-and-management/management-team.html",
+          "source": "https://www.fonterra.com/nz/en/our-stories/media/fonterra-names-richard-allen-as-new-ceo.html",
           "interest": 0.82,
           "activity": {
             "linkedin": "unknown",
@@ -4891,14 +4905,15 @@
             "github": "n/a"
           },
           "source_published": null,
-          "checked": "2026-12-20"
+          "checked": "2026-12-21",
+          "hand_checked": true
         },
         {
           "role": "CFO",
-          "title": "Chief Financial Officer",
+          "title": "Chief Financial Officer (from 7 Dec 2026)",
           "name": "Ronald Kumar",
           "name_status": "confirmed",
-          "source": "https://www.fonterra.com/americas/en/about-us/governance-and-management/management-team.html",
+          "source": "https://www.fonterra.com/nz/en/our-stories/media/fonterra-appoints-chief-financial-officer-2026.html",
           "interest": 0.74,
           "activity": {
             "linkedin": "unknown",
@@ -4907,8 +4922,9 @@
             "newsletter_blog": "low",
             "github": "n/a"
           },
-          "source_published": null,
-          "checked": "2026-12-20"
+          "source_published": "2026-11-30",
+          "checked": "2026-12-21",
+          "hand_checked": true
         },
         {
           "role": "CIO / CTO",

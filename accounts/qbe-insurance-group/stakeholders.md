@@ -4,7 +4,7 @@ _Generated. confirmed = named on the company's own site; verify = named in trade
 
 | Name | Title | Status | Assumed interest (model estimate) | Source | Published | Checked |
 |---|---|---|---|---|---|---|
-| Jonathan Groves | Chief Executive Officer, Australia Pacific | confirmed | 86% | [link](https://www.qbe.com/au/about/our-company/leadership) | undated page | 2026-12-20 |
+| Jonathan Groves | Chief Executive Officer, Australia Pacific | confirmed | 86% | [link](https://www.qbe.com/newsroom/news/qbe-appoints-jonathan-groves-ceo-auspac) | undated page | 2026-12-21 |
 | Chris Esson | Chief Financial Officer | confirmed | 72% | [link](https://www.qbe.com/au/about/our-company/leadership) | undated page | 2026-12-20 |
 | Caroline Rockett | Chief Information Officer | confirmed | 92% | [link](https://www.qbe.com/au/about/our-company/leadership) | undated page | 2026-12-20 |
 | Ian Fantozzi | Group Executive, Technology and Operations | confirmed | 90% | [link](https://www.qbe.com/about-qbe/group-executive-committee) | undated page | 2026-12-20 |

@@ -141,7 +141,18 @@ qualification and open opportunities. That handover rule is the same one most en
   priority, fit scores, assumed interest, hours saved, MEDDPICC hypotheses) carries an **assumed** label, so a
   reader can always tell a sourced fact from an estimate.
 
-## 8. Trade-offs and limits
+## 8. Does the timing logic work? A first backtest
+
+`engine/backtest.py` takes every public AI vendor decision in the data (13 of them), rebuilds each account from
+only the news published before that date, and checks what the radar would have said in the 90 days before.
+The full table is in [BACKTEST.md](BACKTEST.md). The honest result: where the research had enough earlier news,
+the radar flagged every account (Engage now or Accumulate) ahead of its decision, with a median lead of about
+three months. But it also flags almost every well-covered account on an ordinary week, so the phase doesn't
+yet separate "about to buy" from "busy and newsworthy". That points to the next calibration step: make
+Accumulate harder to reach and rank within it, then re-test on the team's own wins and losses. Showing that
+limit is deliberate: a model you can't falsify isn't worth trusting.
+
+## 9. Trade-offs and limits
 
 - The timing weights are hand-set from sales experience, not trained on win/loss data. The learning loop is the
   path to calibrating them, and it needs a few months of real logged outcomes.

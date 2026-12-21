@@ -337,6 +337,55 @@ def enablement(results, rows, weights, day):
     return {"by_role": by_role, "by_channel": by_channel, "objections": objections, "coaching": coach, "brief": brief}
 
 
+def team_view(results, tasks, rows, day):
+    """The SDR manager's view: workload and activity per owner, and open windows nobody owns yet."""
+    owners = {}
+    def o(name, kind):
+        return owners.setdefault(name, {"owner": name, "kind": kind, "accounts": [], "tasks": 0, "urgent": 0, "overdue": 0,
+                                       "touches_14d": 0, "replies_14d": 0, "pipeline_aud": 0.0, "meddpicc_confirmed": []})
+    by_slug = {r["slug"]: r for r in results}
+    for r in results:
+        c = r.get("crm")
+        if not c:
+            continue
+        sdr, ae = o(c.get("owner_sdr") or "SDR", "SDR"), o(c.get("owner_ae") or "AE", "AE")
+        for x in (sdr, ae):
+            x["accounts"].append(r["name"])
+        ae["pipeline_aud"] += c.get("amount_aud") or 0
+        if c.get("amount_aud"):
+            ae["meddpicc_confirmed"].append(r["meddpicc"]["confirmed"])
+        if c.get("next_step_due") and c["next_step_due"] < day.isoformat():
+            (ae if c.get("stage") in AE_STAGES else sdr)["overdue"] += 1
+    for t in tasks:
+        if t.get("owner") in owners:
+            owners[t["owner"]]["tasks"] += 1
+            owners[t["owner"]]["urgent"] += t["priority"] >= 60
+    for x in rows:
+        c = (by_slug.get(x["account"]) or {}).get("crm")
+        if not c or (day - x["date"]).days > 14 or x.get("inferred"):
+            continue
+        sdr = owners.get(c.get("owner_sdr"))
+        if sdr and x["outcome"] == "outreach_sent":
+            sdr["touches_14d"] += 1
+        elif sdr and x["outcome"] in learning.POSITIVE | {"neutral_reply"}:
+            sdr["replies_14d"] += 1
+    team = sorted(owners.values(), key=lambda x: (x["kind"] != "SDR", x["owner"]))
+    for x in team:
+        m = x.pop("meddpicc_confirmed")
+        x["meddpicc_avg"] = round(sum(m) / len(m), 1) if m else None
+        x["accounts"] = len(x["accounts"])
+    unowned = [{"account": r["name"], "slug": r["slug"], "phase": r["phase"], "timing": r["timing"], "entry_point": r["entry_point"]}
+               for r in results if not r.get("crm") and r["phase"] in ("Engage now", "Accumulate")]
+    phases = {p: sum(r["phase"] == p for r in results) for p in ("Engage now", "Accumulate", "Nurture", "Hold")}
+    stages = {}
+    for r in results:
+        if r.get("crm"):
+            st = stages.setdefault(r["crm"]["stage"], {"stage": r["crm"]["stage"], "accounts": 0, "amount_aud": 0.0})
+            st["accounts"] += 1
+            st["amount_aud"] += r["crm"].get("amount_aud") or 0
+    return {"owners": team, "unowned_windows": unowned, "phases": phases, "stages": list(stages.values())}
+
+
 def brief_markdown(out):
     L = [f"# Weekly SDR brief · {out['as_of']}", "", f"Selling {out['seller'].get('name', '')}. Public facts carry their source; internal notes are marked.", ""]
     if out["internal"]["mode"] == "sample":
@@ -440,7 +489,8 @@ def main():
     out = {"as_of": day.isoformat(), "seller": sellers.summary(sell), "accounts": results, "tasks": tasks, "learned_weights": weights,
            "territory": territory_list(data["accounts"]),
            "internal": {"mode": mode, "interactions": len(rows), "crm_records": len(crm)},
-           "enablement": enablement(results, rows, weights, day)}
+           "enablement": enablement(results, rows, weights, day),
+           "team": team_view(results, tasks, rows, day)}
     out["interactions"] = {"mode": mode, "rows": len(rows)}  # kept for older readers
     # Real internal data never reaches GitHub Pages: a run that used private/ writes to private/ only.
     real = mode == "private"

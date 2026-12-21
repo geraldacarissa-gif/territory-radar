@@ -1743,7 +1743,7 @@
           "title": "Managing Director and Chief Executive Officer",
           "name": "Greg Ward",
           "name_status": "confirmed",
-          "source": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03159226-2A1709335",
+          "source": "https://macquarie.com/au/en/about/company/executive-committee.html",
           "interest": 0.86,
           "activity": {
             "linkedin": "unknown",
@@ -1753,7 +1753,8 @@
             "github": "n/a"
           },
           "source_published": null,
-          "checked": "2026-12-20",
+          "checked": "2026-12-21",
+          "hand_checked": true,
           "fit": {
             "lead_product": "ChatGPT Enterprise",
             "lead_product_id": "chatgpt-enterprise",
@@ -1825,7 +1826,7 @@
           "title": "Chief Financial Officer and Head of Financial Management, People and Engagement",
           "name": "Frank Kwok",
           "name_status": "confirmed",
-          "source": "https://www.macquarie.com/us/en/about/company/executive-committee.html",
+          "source": "https://macquarie.com/au/en/about/company/executive-committee.html",
           "interest": 0.72,
           "activity": {
             "linkedin": "unknown",
@@ -1835,7 +1836,8 @@
             "github": "n/a"
           },
           "source_published": null,
-          "checked": "2026-12-20",
+          "checked": "2026-12-21",
+          "hand_checked": true,
           "fit": {
             "lead_product": "ChatGPT Enterprise",
             "lead_product_id": "chatgpt-enterprise",
@@ -1885,7 +1887,7 @@
           "role": "CIO / CTO",
           "title": "Chief Technology Officer",
           "name": "David Tough",
-          "name_status": "confirmed",
+          "name_status": "verify",
           "source": "https://www.macquarie.com/assets/macq/investor/results-and-presentations/2026/macquarie-group-2026-operational-briefing-presentation.pdf",
           "interest": 0.9,
           "activity": {
@@ -1896,7 +1898,8 @@
             "github": "unknown"
           },
           "source_published": null,
-          "checked": "2026-12-20",
+          "checked": "2026-12-21",
+          "hand_checked": true,
           "fit": {
             "lead_product": "Codex",
             "lead_product_id": "codex",
@@ -1934,7 +1937,7 @@
           "role": "CIO / CTO",
           "title": "Chief Information Officer, announced effective 1 April 2027",
           "name": "Tony Graham",
-          "name_status": "confirmed",
+          "name_status": "verify",
           "source": "https://www.macquarie.com/au/en/about/news/2026/macquarie-announces-retirement-of-stuart-green-and-nicole-sorbara-and-changes-to-executive-committee.html",
           "interest": 0.91,
           "activity": {
@@ -1945,7 +1948,8 @@
             "github": "unknown"
           },
           "source_published": null,
-          "checked": "2026-12-20",
+          "checked": "2026-12-21",
+          "hand_checked": true,
           "fit": {
             "lead_product": "Codex",
             "lead_product_id": "codex",
@@ -2089,7 +2093,7 @@
           "title": "Chief Risk Officer and Head of Risk Management Group",
           "name": "Andrew Cassidy",
           "name_status": "confirmed",
-          "source": "https://www.macquarie.com/assets/macq/investor/results-and-presentations/2026/macquarie-group-fy26-annual-report.pdf",
+          "source": "https://macquarie.com/au/en/about/company/executive-committee.html",
           "interest": 0.82,
           "activity": {
             "linkedin": "unknown",
@@ -2099,7 +2103,8 @@
             "github": "n/a"
           },
           "source_published": null,
-          "checked": "2026-12-20",
+          "checked": "2026-12-21",
+          "hand_checked": true,
           "fit": {
             "lead_product": "ChatGPT Enterprise",
             "lead_product_id": "chatgpt-enterprise",
@@ -3318,10 +3323,10 @@
       "stakeholders": [
         {
           "role": "CEO",
-          "title": "CEO & President and Managing Director",
+          "title": "CEO & President and Managing Director (retiring 1 Jul 2027; Anthony Bishop, President EMEA, named successor on 17 Dec 2026)",
           "name": "Dig Howitt",
           "name_status": "confirmed",
-          "source": "https://assets.cochlear.com/api/public/content/cbe04604245a4f1a925647f1c7b881f6",
+          "source": "https://grafa.com/en/news/australia/cochlear-names-anthony-bishop-ceo-from-july-2027",
           "interest": 0.72,
           "activity": {
             "linkedin": "medium",
@@ -3330,8 +3335,9 @@
             "newsletter_blog": "low",
             "github": "n/a"
           },
-          "source_published": null,
-          "checked": "2026-12-20",
+          "source_published": "2026-12-17",
+          "checked": "2026-12-21",
+          "hand_checked": true,
           "fit": {
             "lead_product": "ChatGPT Enterprise",
             "lead_product_id": "chatgpt-enterprise",
@@ -4943,7 +4949,7 @@
           "title": "Group Executive Technology & Digital",
           "name": "Dr John Doulis",
           "name_status": "confirmed",
-          "source": "https://prod.ramsayhealth.com/en/about/board-and-management/",
+          "source": "https://www.ramsayhealth.com/en/about/john-doulis/",
           "interest": 0.9,
           "activity": {
             "linkedin": "unknown",
@@ -4953,7 +4959,8 @@
             "github": "unknown"
           },
           "source_published": null,
-          "checked": "2026-12-20",
+          "checked": "2026-12-21",
+          "hand_checked": true,
           "fit": {
             "lead_product": "Codex",
             "lead_product_id": "codex",
@@ -4999,7 +5006,7 @@
           "title": "Group Executive Technology & Digital",
           "name": "Dr John Doulis",
           "name_status": "confirmed",
-          "source": "https://prod.ramsayhealth.com/en/about/board-and-management/",
+          "source": "https://www.ramsayhealth.com/en/about/john-doulis/",
           "interest": 0.92,
           "activity": {
             "linkedin": "unknown",
@@ -5009,7 +5016,8 @@
             "github": "unknown"
           },
           "source_published": null,
-          "checked": "2026-12-20",
+          "checked": "2026-12-21",
+          "hand_checked": true,
           "fit": {
             "lead_product": "OpenAI API Platform",
             "lead_product_id": "api-platform",
@@ -5692,7 +5700,8 @@
             "github": "unknown"
           },
           "source_published": null,
-          "checked": "2026-12-20",
+          "checked": "2026-12-21",
+          "hand_checked": true,
           "fit": {
             "lead_product": "Codex",
             "lead_product_id": "codex",
@@ -7134,7 +7143,7 @@
           "title": "Chief Executive Officer",
           "name": "Richard Allen",
           "name_status": "confirmed",
-          "source": "https://www.fonterra.com/americas/en/about-us/governance-and-management/management-team.html",
+          "source": "https://www.fonterra.com/nz/en/our-stories/media/fonterra-names-richard-allen-as-new-ceo.html",
           "interest": 0.82,
           "activity": {
             "linkedin": "unknown",
@@ -7144,7 +7153,8 @@
             "github": "n/a"
           },
           "source_published": null,
-          "checked": "2026-12-20",
+          "checked": "2026-12-21",
+          "hand_checked": true,
           "fit": {
             "lead_product": "ChatGPT Enterprise",
             "lead_product_id": "chatgpt-enterprise",
@@ -7192,10 +7202,10 @@
         },
         {
           "role": "CFO",
-          "title": "Chief Financial Officer",
+          "title": "Chief Financial Officer (from 7 Dec 2026)",
           "name": "Ronald Kumar",
           "name_status": "confirmed",
-          "source": "https://www.fonterra.com/americas/en/about-us/governance-and-management/management-team.html",
+          "source": "https://www.fonterra.com/nz/en/our-stories/media/fonterra-appoints-chief-financial-officer-2026.html",
           "interest": 0.74,
           "activity": {
             "linkedin": "unknown",
@@ -7204,8 +7214,9 @@
             "newsletter_blog": "low",
             "github": "n/a"
           },
-          "source_published": null,
-          "checked": "2026-12-20",
+          "source_published": "2026-11-30",
+          "checked": "2026-12-21",
+          "hand_checked": true,
           "fit": {
             "lead_product": "ChatGPT Enterprise",
             "lead_product_id": "chatgpt-enterprise",
@@ -9330,7 +9341,7 @@
           "title": "Chief Executive Officer, Australia Pacific",
           "name": "Jonathan Groves",
           "name_status": "confirmed",
-          "source": "https://www.qbe.com/au/about/our-company/leadership",
+          "source": "https://www.qbe.com/newsroom/news/qbe-appoints-jonathan-groves-ceo-auspac",
           "interest": 0.86,
           "activity": {
             "linkedin": "unknown",
@@ -9340,7 +9351,8 @@
             "github": "n/a"
           },
           "source_published": null,
-          "checked": "2026-12-20",
+          "checked": "2026-12-21",
+          "hand_checked": true,
           "fit": {
             "lead_product": "ChatGPT Enterprise",
             "lead_product_id": "chatgpt-enterprise",
@@ -10001,7 +10013,8 @@
             "github": "n/a"
           },
           "source_published": null,
-          "checked": "2026-12-20",
+          "checked": "2026-12-21",
+          "hand_checked": true,
           "fit": {
             "lead_product": "ChatGPT Enterprise",
             "lead_product_id": "chatgpt-enterprise",
@@ -11257,7 +11270,7 @@
           "role": "CIO / CTO",
           "title": "Global Chief Digital, Data and Information Officer",
           "name": "Matthias Hansen",
-          "name_status": "confirmed",
+          "name_status": "verify",
           "source": "https://investors.sonichealthcare.com/DownloadFile.axd?file=%2FReport%2FComNews%2F20261119%2F03163646.pdf",
           "interest": 0.93,
           "activity": {
@@ -11268,7 +11281,8 @@
             "github": "n/a"
           },
           "source_published": null,
-          "checked": "2026-12-20",
+          "checked": "2026-12-21",
+          "hand_checked": true,
           "fit": {
             "lead_product": "Codex",
             "lead_product_id": "codex",
@@ -11841,10 +11855,10 @@
         },
         {
           "role": "CIO / CTO",
-          "title": "Chief Operations and Supply Chain Officer; interim Chief Technology Officer responsibilities from March 2026",
+          "title": "Chief Operating Officer; interim technology lead after CTO Mike Sackman's 2026 departure",
           "name": "Matt Swindells",
-          "name_status": "confirmed",
-          "source": "https://www.colesgroup.com.au/FormBuilder/_Resource/_module/ir5sKeTxxEOndzdh00hWJw/file/Annual_Report_2026.pdf",
+          "name_status": "verify",
+          "source": "https://www.itnews.com.au/news/coles-group-cto-is-leaving-after-a-year-624240",
           "interest": 0.95,
           "activity": {
             "linkedin": "unknown",
@@ -11854,7 +11868,8 @@
             "github": "n/a"
           },
           "source_published": null,
-          "checked": "2026-12-20",
+          "checked": "2026-12-21",
+          "hand_checked": true,
           "fit": {
             "lead_product": "Codex",
             "lead_product_id": "codex",
@@ -12590,7 +12605,7 @@
           "title": "Executive General Manager, OneDigital",
           "name": "Leah Balter",
           "name_status": "confirmed",
-          "source": "https://www.wesfarmers.com.au/who-we-are/leadership-team",
+          "source": "https://www.wesfarmers.com.au/who-we-are/leadership-team/profile/leah-balter",
           "interest": 0.96,
           "activity": {
             "linkedin": "unknown",
@@ -12600,7 +12615,8 @@
             "github": "n/a"
           },
           "source_published": null,
-          "checked": "2026-12-20",
+          "checked": "2026-12-21",
+          "hand_checked": true,
           "fit": {
             "lead_product": "OpenAI API Platform",
             "lead_product_id": "api-platform",
@@ -15201,6 +15217,170 @@
         "teach": "Most AI programmes stall at pilots because they're run as IT projects. The ones that move the P&L pick two or three workflows the CEO owns and measure them in the first 100 days.",
         "take_control": "Propose a 30-minute session to agree the two workflows and the 100-day measure, with the CFO in the room.",
         "meddpicc": 30
+      }
+    ]
+  },
+  "team": {
+    "owners": [
+      {
+        "owner": "SDR A",
+        "kind": "SDR",
+        "accounts": 2,
+        "tasks": 5,
+        "urgent": 0,
+        "overdue": 0,
+        "touches_14d": 0,
+        "replies_14d": 3,
+        "pipeline_aud": 0.0,
+        "meddpicc_avg": null
+      },
+      {
+        "owner": "SDR B",
+        "kind": "SDR",
+        "accounts": 2,
+        "tasks": 3,
+        "urgent": 1,
+        "overdue": 0,
+        "touches_14d": 1,
+        "replies_14d": 0,
+        "pipeline_aud": 0.0,
+        "meddpicc_avg": null
+      },
+      {
+        "owner": "SDR C",
+        "kind": "SDR",
+        "accounts": 1,
+        "tasks": 1,
+        "urgent": 0,
+        "overdue": 0,
+        "touches_14d": 1,
+        "replies_14d": 0,
+        "pipeline_aud": 0.0,
+        "meddpicc_avg": null
+      },
+      {
+        "owner": "AE 1",
+        "kind": "AE",
+        "accounts": 2,
+        "tasks": 7,
+        "urgent": 3,
+        "overdue": 0,
+        "touches_14d": 0,
+        "replies_14d": 0,
+        "pipeline_aud": 630000.0,
+        "meddpicc_avg": 3.5
+      },
+      {
+        "owner": "AE 2",
+        "kind": "AE",
+        "accounts": 3,
+        "tasks": 0,
+        "urgent": 0,
+        "overdue": 0,
+        "touches_14d": 0,
+        "replies_14d": 0,
+        "pipeline_aud": 0.0,
+        "meddpicc_avg": null
+      }
+    ],
+    "unowned_windows": [
+      {
+        "account": "Medibank Private Limited",
+        "slug": "medibank-private",
+        "phase": "Engage now",
+        "timing": 81.5,
+        "entry_point": "2026-12-20"
+      },
+      {
+        "account": "Insurance Australia Group Limited",
+        "slug": "insurance-australia-group",
+        "phase": "Engage now",
+        "timing": 76.8,
+        "entry_point": "2026-12-20"
+      },
+      {
+        "account": "Macquarie Group Limited",
+        "slug": "macquarie-group",
+        "phase": "Accumulate",
+        "timing": 74.0,
+        "entry_point": "2027-03-23"
+      },
+      {
+        "account": "Suncorp Group Limited",
+        "slug": "suncorp-group",
+        "phase": "Engage now",
+        "timing": 71.5,
+        "entry_point": "2026-12-20"
+      },
+      {
+        "account": "Cochlear Limited",
+        "slug": "cochlear",
+        "phase": "Accumulate",
+        "timing": 68.3,
+        "entry_point": "2027-01-31"
+      },
+      {
+        "account": "Telstra Group Limited",
+        "slug": "telstra-group",
+        "phase": "Accumulate",
+        "timing": 66.0,
+        "entry_point": "2027-01-01"
+      },
+      {
+        "account": "Ramsay Health Care Limited",
+        "slug": "ramsay-health-care",
+        "phase": "Accumulate",
+        "timing": 57.1,
+        "entry_point": "2027-02-06"
+      },
+      {
+        "account": "Fonterra Co-operative Group Limited",
+        "slug": "fonterra",
+        "phase": "Accumulate",
+        "timing": 49.7,
+        "entry_point": "2027-02-06"
+      },
+      {
+        "account": "QBE Insurance Group Limited",
+        "slug": "qbe-insurance-group",
+        "phase": "Accumulate",
+        "timing": 45.8,
+        "entry_point": null
+      },
+      {
+        "account": "Sonic Healthcare Limited",
+        "slug": "sonic-healthcare",
+        "phase": "Accumulate",
+        "timing": 42.2,
+        "entry_point": "2027-02-03"
+      }
+    ],
+    "phases": {
+      "Engage now": 3,
+      "Accumulate": 9,
+      "Nurture": 0,
+      "Hold": 8
+    },
+    "stages": [
+      {
+        "stage": "Discovery",
+        "accounts": 1,
+        "amount_aud": 450000.0
+      },
+      {
+        "stage": "Qualification",
+        "accounts": 1,
+        "amount_aud": 180000.0
+      },
+      {
+        "stage": "Prospecting",
+        "accounts": 2,
+        "amount_aud": 0.0
+      },
+      {
+        "stage": "Nurture",
+        "accounts": 1,
+        "amount_aud": 0.0
       }
     ]
   },

@@ -121,6 +121,23 @@ button{font:inherit;font-size:12px;background:var(--surface-1);color:var(--text-
     <p class="muted" style="margin:10px 0 0">From a CRM export (<code>account, stage, amount_aud, owner_sdr, owner_ae, next_step, next_step_due</code>). A next step due within 7 days becomes a task; an overdue one jumps to the top.</p>
   </div>
 
+  <div class="card">
+    <h2>Manager's view <span class="muted">· team workload, activity and coverage</span></h2>
+    <h3>Per person <span class="tag int">internal</span></h3>
+    <table><thead><tr><th>Owner</th><th>Accounts</th><th>Open tasks</th><th>Urgent</th><th>Overdue</th><th>Touches 14d</th><th>Replies 14d</th><th>Pipeline (A$)</th><th>MEDDPICC</th></tr></thead><tbody id="team"></tbody></table>
+    <p class="muted" style="margin:8px 0 16px">Urgent = task priority 60+ <span class="chip warn">assumed</span>. Overdue = CRM next step past its date. MEDDPICC = average letters confirmed on open deals.</p>
+    <div class="grid2">
+      <div>
+        <h3>Open windows nobody owns <span class="tag pub">public</span> <span class="chip warn">assumed</span></h3>
+        <ul class="sig" id="unowned"></ul>
+      </div>
+      <div>
+        <h3>Territory by phase <span class="chip warn">assumed</span></h3>
+        <div class="bars" id="phasebars"></div>
+      </div>
+    </div>
+  </div>
+
   <div class="card pub">
     <h2>Territory at a glance <span class="tag pub">PUBLIC RESEARCH</span> <span class="muted">· reported public figures</span></h2>
     <table>
@@ -277,6 +294,16 @@ document.getElementById("pipe").innerHTML = P.length ? P.map(a => { const c = a.
   return `<tr data-slug="${esc(a.slug)}"><td><b>${esc(a.name)}</b></td><td><span class="chip">${esc(c.stage)}</span></td><td class="num">${c.amount_aud ? fmt(c.amount_aud) : "—"}</td><td class="nw" title="letters confirmed by the customer">${a.meddpicc ? a.meddpicc.confirmed + " of 8" : "—"}</td><td class="nw">${esc(c.owner_sdr)}</td><td class="nw">${esc(c.owner_ae)}</td><td>${esc(c.next_step)}</td><td class="nw ${late ? "down" : ""}">${esc(c.next_step_due || "")}</td><td class="muted nw">${esc(c.last_updated || "")}</td></tr>`; }).join("")
   : '<tr><td colspan="9" class="muted">No CRM export loaded. Add private/crm.csv to see your pipeline here.</td></tr>';
 document.querySelectorAll("#pipe tr[data-slug]").forEach(tr => tr.onclick = () => select(DATA.accounts.findIndex(a => a.slug === tr.dataset.slug), true));
+
+// manager's view
+const TV = DATA.team || {owners: [], unowned_windows: [], phases: {}};
+document.getElementById("team").innerHTML = TV.owners.length ? TV.owners.map(o => `<tr style="cursor:default"><td class="nw"><b>${esc(o.owner)}</b> <span class="muted">${esc(o.kind)}</span></td><td class="num">${o.accounts}</td><td class="num">${o.tasks}</td><td class="num">${o.urgent}</td><td class="num ${o.overdue ? "down" : ""}">${o.overdue}</td><td class="num">${o.touches_14d}</td><td class="num">${o.replies_14d}</td><td class="num">${o.pipeline_aud ? fmt(o.pipeline_aud) : "—"}</td><td class="num">${o.meddpicc_avg != null ? o.meddpicc_avg + "/8" : "—"}</td></tr>`).join("")
+  : '<tr><td colspan="9" class="muted">No CRM owners loaded.</td></tr>';
+document.getElementById("unowned").innerHTML = TV.unowned_windows.length ? TV.unowned_windows.slice(0, 8).map(u => `<li data-slug="${esc(u.slug)}" style="cursor:pointer;grid-template-columns:130px 1fr"><span>${badge(u.phase)}</span><span><b>${esc(u.account)}</b> <span class="muted">· timing ${Math.round(u.timing)}${u.entry_point ? " · window " + (u.entry_point === DATA.as_of ? "open now" : esc(u.entry_point)) : ""}</span></span></li>`).join("") + (TV.unowned_windows.length > 8 ? `<li class="muted">and ${TV.unowned_windows.length - 8} more</li>` : "")
+  : '<li class="muted">Every account in Engage now or Accumulate has an owner.</li>';
+document.querySelectorAll("#unowned li[data-slug]").forEach(li => li.onclick = () => select(DATA.accounts.findIndex(a => a.slug === li.dataset.slug), true));
+const PT = Object.values(TV.phases || {}).reduce((a, b) => a + b, 0) || 1;
+document.getElementById("phasebars").innerHTML = Object.entries(TV.phases || {}).map(([k, v]) => `<div class="row" style="grid-template-columns:130px 1fr 60px"><span>${badge(k)}</span><div class="bar" style="width:${Math.max(v / PT * 100, 1)}%;background:${PH[k]}"></div><span class="num">${v}</span></div>`).join("");
 
 // enablement
 const E = DATA.enablement || {by_role: {}, by_channel: {}, objections: [], coaching: [], brief: []};

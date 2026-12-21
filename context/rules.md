@@ -30,6 +30,7 @@
 - On the dashboard, every item is tagged **public** (sourced research) or **internal** (CRM, email, notes).
 
 ## Learned exceptions
+- Automated research gets leadership changes wrong most often. Whenever a `new_exec` signal lands, re-check the CEO and CFO by hand. An announced successor is shown alongside the current executive, with dates (Cochlear, Dec 2026). A name found only on third-party directories is `verify`, never `confirmed` (Sonic, Macquarie CIO/CTO). See docs/DATA-CHECK.md.
 - AIG Australia: the ANZ entity is small (~341 staff) but the global parent is
   a heavy AI investor with an existing AI vendor. Treat it as a regional /
   complementary-use-case play, not a greenfield platform deal.

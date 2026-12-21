@@ -6,6 +6,6 @@ _Generated. confirmed = named on the company's own site; verify = named in trade
 |---|---|---|---|---|---|---|
 | Dr Jim Newcombe | CEO and Managing Director | confirmed | 86% | [link](https://investors.sonichealthcare.com/investors/?page=directors) | undated page | 2026-12-20 |
 | Christopher Wilks | CFO and Finance Director | confirmed | 72% | [link](https://investors.sonichealthcare.com/investors/?page=directors) | undated page | 2026-12-20 |
-| Matthias Hansen | Global Chief Digital, Data and Information Officer | confirmed | 93% | [link](https://investors.sonichealthcare.com/DownloadFile.axd?file=%2FReport%2FComNews%2F20261119%2F03163646.pdf) | undated page | 2026-12-20 |
+| Matthias Hansen | Global Chief Digital, Data and Information Officer | verify | 93% | [link](https://investors.sonichealthcare.com/DownloadFile.axd?file=%2FReport%2FComNews%2F20261119%2F03163646.pdf) | undated page | 2026-12-21 |
 | Morgan Storey | Chief Information Security Officer | verify | 88% | [link](https://www.zscaler.com/author/morganstorey) | undated page | 2026-12-20 |
 | — | Chief Risk Officer | not published | 48% | — | undated page | 2026-12-20 |

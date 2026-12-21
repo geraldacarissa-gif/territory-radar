@@ -24,7 +24,9 @@ silence, "not now") and re-ranks accounts and the day's suggested tasks.
 ![Dashboard](docs/screenshot.png)
 
 **How it thinks:** the reasoning behind the tool (signal-based timing, the Challenger Sale, MEDDPICC, the
-learning loop and the trade-offs) is written up in **[docs/METHODOLOGY.md](docs/METHODOLOGY.md)**.
+learning loop and the trade-offs) is written up in **[docs/METHODOLOGY.md](docs/METHODOLOGY.md)**. The timing logic is tested
+against real AI vendor decisions in **[docs/BACKTEST.md](docs/BACKTEST.md)** (with an honest reading of the result), and the
+automated research was checked by hand in **[docs/DATA-CHECK.md](docs/DATA-CHECK.md)**.
 
 **Facts vs model outputs:** sourced facts link to their source. Everything the model works out (phases, timing,
 buy likelihood, entry points, task priority, fit scores, assumed interest in each executive, hours saved,
@@ -86,7 +88,7 @@ those files exist, `python engine/radar.py` builds the same dashboard with your 
 |---|---|
 | **Account Executive** | Territory overview and phases, pipeline with next steps, meeting prep and pilot tasks routed to them, account plans with best-fit products and executive talking points |
 | **SDR** | A ranked daily task list with their name on it: trigger emails when a fresh signal lands, follow-ups on an untried channel, "switch stakeholder" after three unanswered touches |
-| **SDR manager / enablement** | Team enablement card: a weekly brief per account (why now, who, what to lead with, proof to bring, all sourced), coaching notes learned from outcomes, reply rates by executive and channel, the objection log, and a one-click Markdown copy of the brief (also saved as `docs/sdr-brief.md`) |
+| **SDR manager / enablement** | Manager's view: workload, urgent and overdue items, activity and pipeline per SDR and AE, and open buying windows nobody owns yet. Team enablement card: a weekly brief per account (why now, who, what to lead with, proof to bring, all sourced), coaching notes learned from outcomes, reply rates by executive and channel, the objection log, and a one-click Markdown copy of the brief (also saved as `docs/sdr-brief.md`) |
 
 ![Team enablement card](docs/screenshot-enablement.png)
 

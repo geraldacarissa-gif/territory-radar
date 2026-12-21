@@ -4,7 +4,7 @@ _Generated. confirmed = named on the company's own site; verify = named in trade
 
 | Name | Title | Status | Assumed interest (model estimate) | Source | Published | Checked |
 |---|---|---|---|---|---|---|
-| Dig Howitt | CEO & President and Managing Director | confirmed | 72% | [link](https://assets.cochlear.com/api/public/content/cbe04604245a4f1a925647f1c7b881f6) | undated page | 2026-12-20 |
+| Dig Howitt | CEO & President and Managing Director (retiring 1 Jul 2027; Anthony Bishop, President EMEA, named successor on 17 Dec 2026) | confirmed | 72% | [link](https://grafa.com/en/news/australia/cochlear-names-anthony-bishop-ceo-from-july-2027) | 2026-12-17 | 2026-12-21 |
 | Dr Sarah Thom | Chief Financial Officer | confirmed | 78% | [link](https://assets.cochlear.com/api/public/content/cbe04604245a4f1a925647f1c7b881f6) | undated page | 2026-12-20 |
 | Jan Janssen | Chief Technology Officer | confirmed | 86% | [link](https://assets.cochlear.com/api/public/content/cbe04604245a4f1a925647f1c7b881f6) | undated page | 2026-12-20 |
 | Karen O’Driscoll | Chief Information Officer | confirmed | 95% | [link](https://assets.cochlear.com/api/public/content/cbe04604245a4f1a925647f1c7b881f6) | undated page | 2026-12-20 |
