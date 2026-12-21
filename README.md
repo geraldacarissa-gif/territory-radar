@@ -2,6 +2,8 @@
 
 **When to start the conversation, not just who to call.**
 
+*Independent portfolio project. Not affiliated with or endorsed by OpenAI or any company shown here.*
+
 A working territory-management tool for Account Executives, SDRs and SDR managers: monitor a territory, spot
 the accounts most likely to buy and when, keep every open opportunity moving, and share what's working with the
 team. It is built as a portfolio project to show three things together: **using AI well** (layered context,
