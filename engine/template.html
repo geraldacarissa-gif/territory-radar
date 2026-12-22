@@ -10,7 +10,7 @@
 @media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])) .viz-root{color-scheme:dark;--bg:#111111;--surface-1:#191919;--border:#2c2c2c;--text-primary:#efefef;--text-secondary:#9c9c9c;--grid:#262626;--series-1:#338ced;--accent-soft:#1d2a3a;--internal:#a87cf0;--internal-soft:#2a2138}}
 :root[data-theme="dark"] .viz-root{color-scheme:dark;--bg:#111111;--surface-1:#191919;--border:#2c2c2c;--text-primary:#efefef;--text-secondary:#9c9c9c;--grid:#262626;--series-1:#338ced;--accent-soft:#1d2a3a;--internal:#a87cf0;--internal-soft:#2a2138}
 *{box-sizing:border-box}
-body{margin:0}
+body{margin:0;-webkit-text-size-adjust:100%}
 .viz-root{background:var(--bg);color:var(--text-primary);font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;min-height:100vh;padding:28px 20px 60px}
 .wrap{max-width:1180px;margin:0 auto}
 h1{font-size:26px;margin:0 0 4px;letter-spacing:-.01em}
@@ -73,6 +73,19 @@ button{font:inherit;font-size:12px;background:var(--surface-1);color:var(--text-
 @media(max-width:860px){.layers{grid-template-columns:1fr}}
 .layers>div{border-radius:10px;padding:12px 14px;font-size:13px}
 .arrow{color:var(--text-secondary);padding:0 4px}
+@media(max-width:640px){
+.viz-root{padding:18px 12px 48px}
+h1{font-size:22px}
+.card{padding:14px 12px;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.grid2>*,.grid3>*,.layers>*,.phases>*{min-width:0}
+table{min-width:760px}
+th,td{padding:8px 6px;font-size:13px}
+.meter{min-width:96px}
+.kv{grid-template-columns:110px 1fr}
+.bars .row{grid-template-columns:110px 1fr 60px!important;font-size:12px}
+ul.sig li{grid-template-columns:78px 1fr}
+input[type=search]{width:100%}
+}
 .up{color:var(--good);font-weight:600}.down{color:var(--serious);font-weight:600}
 </style>
 </head>
