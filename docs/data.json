@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "seller": {
     "id": "openai",
     "name": "OpenAI (example seller)",
@@ -163,7 +163,7 @@
           "id": "frontier",
           "name": "OpenAI Frontier",
           "category": "agents",
-          "score": 69.2,
+          "score": 69.1,
           "primary_use_case": "Enterprise platform to build, deploy and govern agents across company systems, with forward-deployed engineers (early access)",
           "benefits": [
             "Agents in production on systems of record, not just pilots",
@@ -180,7 +180,7 @@
           "id": "codex",
           "name": "Codex",
           "category": "coding",
-          "score": 59.9,
+          "score": 59.8,
           "primary_use_case": "Agentic software engineering: build features, fix bugs, modernise legacy code; job plug-ins extend it to analytics and other work",
           "benefits": [
             "Engineering throughput without adding headcount",
@@ -197,7 +197,7 @@
           "id": "api-platform",
           "name": "OpenAI API Platform",
           "category": "platform",
-          "score": 59.6,
+          "score": 59.5,
           "primary_use_case": "Models and agent tooling to build customer-facing and internal applications",
           "benefits": [
             "Automate high-volume, document-heavy processes",
@@ -212,25 +212,25 @@
         }
       ],
       "fit": 96,
-      "buy_likelihood": 70.3,
+      "buy_likelihood": 70.2,
       "engagement": 30.0,
-      "momentum": 86.8,
-      "pain": 66.7,
-      "disruption": 27.6,
+      "momentum": 86.7,
+      "pain": 66.5,
+      "disruption": 27.4,
       "timing": 81.5,
       "phase": "Engage now",
       "budget": "budget window opens 2027-02-01; regulator remediation window open",
       "timing_adj": 0.0,
-      "entry_point": "2026-12-22",
+      "entry_point": "2026-12-23",
       "action": "Outreach to the economic sponsor this week; book a value workshop.",
       "public_view": {
         "phase": "Engage now",
         "timing": 81.6,
-        "buy_likelihood": 70.4,
-        "entry_point": "2026-12-22",
-        "momentum": 87.0,
-        "pain": 66.6,
-        "disruption": 27.6
+        "buy_likelihood": 70.3,
+        "entry_point": "2026-12-23",
+        "momentum": 86.9,
+        "pain": 66.5,
+        "disruption": 27.4
       },
       "signals": [
         {
@@ -829,7 +829,7 @@
           "id": "api-platform",
           "name": "OpenAI API Platform",
           "category": "platform",
-          "score": 76.5,
+          "score": 76.4,
           "primary_use_case": "Models and agent tooling to build customer-facing and internal applications",
           "benefits": [
             "Automate high-volume, document-heavy processes",
@@ -861,25 +861,25 @@
         }
       ],
       "fit": 98,
-      "buy_likelihood": 77.1,
+      "buy_likelihood": 77.0,
       "engagement": 30.0,
-      "momentum": 78.4,
-      "pain": 61.7,
-      "disruption": 24.0,
-      "timing": 76.6,
+      "momentum": 78.2,
+      "pain": 61.4,
+      "disruption": 23.9,
+      "timing": 76.4,
       "phase": "Engage now",
       "budget": "budget window opens 2027-02-01; regulator remediation window open",
       "timing_adj": 0.0,
-      "entry_point": "2026-12-22",
+      "entry_point": "2026-12-23",
       "action": "Existing OpenAI customer: route through the account team as an expansion play. Outreach to the economic sponsor this week; book a value workshop.",
       "public_view": {
         "phase": "Engage now",
-        "timing": 78.2,
-        "buy_likelihood": 78.0,
-        "entry_point": "2026-12-22",
-        "momentum": 80.4,
-        "pain": 62.8,
-        "disruption": 24.0
+        "timing": 78.1,
+        "buy_likelihood": 77.9,
+        "entry_point": "2026-12-23",
+        "momentum": 80.2,
+        "pain": 62.6,
+        "disruption": 23.9
       },
       "signals": [
         {
@@ -1429,7 +1429,7 @@
           "source": "public",
           "task": "Draft a trigger email to the CIO / CTO",
           "why": "Fresh signal 2026-12-20: IAG was recruiting AI engineers for fraud agents, AI foundations and GenAI production systems.",
-          "priority": 75.9,
+          "priority": 75.8,
           "owner": "SDR"
         },
         {
@@ -1440,7 +1440,7 @@
           "source": "public",
           "task": "Draft a trigger email to the Chief Digital Officer",
           "why": "Fresh signal 2026-12-20: IAG was recruiting AI engineers for fraud agents, AI foundations and GenAI production systems.",
-          "priority": 75.9,
+          "priority": 75.8,
           "owner": "SDR"
         }
       ]
@@ -1513,7 +1513,7 @@
           "id": "frontier",
           "name": "OpenAI Frontier",
           "category": "agents",
-          "score": 81.9,
+          "score": 81.8,
           "primary_use_case": "Enterprise platform to build, deploy and govern agents across company systems, with forward-deployed engineers (early access)",
           "benefits": [
             "Agents in production on systems of record, not just pilots",
@@ -1564,23 +1564,23 @@
       "fit": 99,
       "buy_likelihood": 87.3,
       "engagement": 30.0,
-      "momentum": 92.8,
-      "pain": 85.9,
-      "disruption": 63.2,
+      "momentum": 92.7,
+      "pain": 85.8,
+      "disruption": 62.9,
       "timing": 73.1,
       "phase": "Accumulate",
       "budget": "budget window opens 2027-02-01; regulator remediation window open",
       "timing_adj": 0.0,
-      "entry_point": "2027-03-22",
-      "action": "Existing OpenAI customer: route through the account team as an expansion play. Window predicted to open 2027-03-22: prepare the business case and warm introductions before then. Warm up the technical champion and line up a referral. Re-check weekly.",
+      "entry_point": "2027-03-23",
+      "action": "Existing OpenAI customer: route through the account team as an expansion play. Window predicted to open 2027-03-23: prepare the business case and warm introductions before then. Warm up the technical champion and line up a referral. Re-check weekly.",
       "public_view": {
         "phase": "Accumulate",
         "timing": 72.7,
         "buy_likelihood": 87.1,
-        "entry_point": "2027-03-22",
-        "momentum": 92.6,
-        "pain": 85.3,
-        "disruption": 63.2
+        "entry_point": "2027-03-23",
+        "momentum": 92.5,
+        "pain": 85.2,
+        "disruption": 62.9
       },
       "signals": [
         {
@@ -2419,7 +2419,7 @@
           "id": "codex",
           "name": "Codex",
           "category": "coding",
-          "score": 63.8,
+          "score": 63.7,
           "primary_use_case": "Agentic software engineering: build features, fix bugs, modernise legacy code; job plug-ins extend it to analytics and other work",
           "benefits": [
             "Engineering throughput without adding headcount",
@@ -2434,25 +2434,25 @@
         }
       ],
       "fit": 96,
-      "buy_likelihood": 81.0,
+      "buy_likelihood": 80.9,
       "engagement": 30.0,
-      "momentum": 84.0,
-      "pain": 74.8,
-      "disruption": 31.7,
+      "momentum": 83.9,
+      "pain": 74.7,
+      "disruption": 31.5,
       "timing": 71.6,
       "phase": "Engage now",
       "budget": "budget window opens 2027-02-01",
       "timing_adj": 0.0,
-      "entry_point": "2026-12-22",
+      "entry_point": "2026-12-23",
       "action": "Existing OpenAI customer: route through the account team as an expansion play. Outreach to the economic sponsor this week; book a value workshop.",
       "public_view": {
         "phase": "Engage now",
-        "timing": 71.4,
+        "timing": 71.5,
         "buy_likelihood": 80.9,
-        "entry_point": "2026-12-22",
-        "momentum": 84.2,
-        "pain": 74.3,
-        "disruption": 31.7
+        "entry_point": "2026-12-23",
+        "momentum": 84.1,
+        "pain": 74.2,
+        "disruption": 31.5
       },
       "signals": [
         {
@@ -3068,7 +3068,7 @@
           "id": "api-platform",
           "name": "OpenAI API Platform",
           "category": "platform",
-          "score": 69.7,
+          "score": 69.6,
           "primary_use_case": "Models and agent tooling to build customer-facing and internal applications",
           "benefits": [
             "Automate high-volume, document-heavy processes",
@@ -3085,7 +3085,7 @@
           "id": "codex",
           "name": "Codex",
           "category": "coding",
-          "score": 63.0,
+          "score": 62.9,
           "primary_use_case": "Agentic software engineering: build features, fix bugs, modernise legacy code; job plug-ins extend it to analytics and other work",
           "benefits": [
             "Engineering throughput without adding headcount",
@@ -3100,25 +3100,25 @@
         }
       ],
       "fit": 97,
-      "buy_likelihood": 71.6,
+      "buy_likelihood": 71.5,
       "engagement": 30.0,
-      "momentum": 84.1,
-      "pain": 76.1,
-      "disruption": 54.6,
-      "timing": 68.5,
+      "momentum": 83.9,
+      "pain": 75.9,
+      "disruption": 54.2,
+      "timing": 68.6,
       "phase": "Accumulate",
       "budget": "budget window opens 2027-02-01; regulator remediation window open",
       "timing_adj": 0.0,
-      "entry_point": "2027-02-02",
-      "action": "Window predicted to open 2027-02-02: prepare the business case and warm introductions before then. Warm up the technical champion and line up a referral. Re-check weekly.",
+      "entry_point": "2027-01-31",
+      "action": "Window predicted to open 2027-01-31: prepare the business case and warm introductions before then. Warm up the technical champion and line up a referral. Re-check weekly.",
       "public_view": {
         "phase": "Accumulate",
         "timing": 68.8,
-        "buy_likelihood": 71.8,
-        "entry_point": "2027-02-02",
-        "momentum": 84.6,
-        "pain": 76.0,
-        "disruption": 54.6
+        "buy_likelihood": 71.7,
+        "entry_point": "2027-01-31",
+        "momentum": 84.4,
+        "pain": 75.9,
+        "disruption": 54.2
       },
       "signals": [
         {
@@ -3842,7 +3842,7 @@
           "id": "frontier",
           "name": "OpenAI Frontier",
           "category": "agents",
-          "score": 73.4,
+          "score": 73.3,
           "primary_use_case": "Enterprise platform to build, deploy and govern agents across company systems, with forward-deployed engineers (early access)",
           "benefits": [
             "Agents in production on systems of record, not just pilots",
@@ -3874,25 +3874,25 @@
         }
       ],
       "fit": 83,
-      "buy_likelihood": 61.9,
+      "buy_likelihood": 62.0,
       "engagement": 30.0,
-      "momentum": 69.9,
-      "pain": 76.7,
-      "disruption": 45.6,
-      "timing": 66.4,
+      "momentum": 69.8,
+      "pain": 77.8,
+      "disruption": 44.9,
+      "timing": 67.3,
       "phase": "Accumulate",
       "budget": "budget window opens 2027-02-01; regulator remediation window open",
       "timing_adj": 0.0,
-      "entry_point": "2026-12-31",
-      "action": "Window predicted to open 2026-12-31: prepare the business case and warm introductions before then. Warm up the technical champion and line up a referral. Re-check weekly.",
+      "entry_point": "2027-01-01",
+      "action": "Window predicted to open 2027-01-01: prepare the business case and warm introductions before then. Warm up the technical champion and line up a referral. Re-check weekly.",
       "public_view": {
         "phase": "Accumulate",
-        "timing": 66.4,
-        "buy_likelihood": 61.8,
-        "entry_point": "2026-12-31",
-        "momentum": 69.5,
-        "pain": 77.1,
-        "disruption": 45.6
+        "timing": 66.6,
+        "buy_likelihood": 61.7,
+        "entry_point": "2027-01-01",
+        "momentum": 69.3,
+        "pain": 76.9,
+        "disruption": 44.9
       },
       "signals": [
         {
@@ -4456,8 +4456,8 @@
           "urgency": 60,
           "source": "public",
           "task": "Line up a warm introduction and the business case",
-          "why": "Window predicted to open 2026-12-31.",
-          "priority": 62.3,
+          "why": "Window predicted to open 2027-01-01.",
+          "priority": 62.6,
           "owner": "SDR"
         },
         {
@@ -4468,7 +4468,7 @@
           "source": "public",
           "task": "Draft a trigger email to the CEO",
           "why": "Fresh signal 2026-12-18: Telstra and Ericsson advance autonomous 5G energy management.",
-          "priority": 59.8,
+          "priority": 60.1,
           "owner": "SDR"
         },
         {
@@ -4479,7 +4479,7 @@
           "source": "public",
           "task": "Draft a trigger email to the CIO / CTO",
           "why": "Fresh signal 2026-12-18: Telstra and Ericsson advance autonomous 5G energy management.",
-          "priority": 59.8,
+          "priority": 60.1,
           "owner": "SDR"
         },
         {
@@ -4490,7 +4490,7 @@
           "source": "public",
           "task": "Draft a trigger email to the CISO",
           "why": "Fresh signal 2026-12-20: Five-day Telstra mobile outage disrupted Harvey businesses before Sunday restoration.",
-          "priority": 59.8,
+          "priority": 60.1,
           "owner": "SDR"
         },
         {
@@ -4501,7 +4501,7 @@
           "source": "public",
           "task": "Draft a trigger email to the Chief Digital Officer",
           "why": "Fresh signal 2026-12-18: Telstra and Ericsson advance autonomous 5G energy management.",
-          "priority": 59.8,
+          "priority": 60.1,
           "owner": "SDR"
         },
         {
@@ -4512,7 +4512,7 @@
           "source": "public",
           "task": "Draft a trigger email to the Chief Risk Officer",
           "why": "Fresh signal 2026-12-20: Five-day Telstra mobile outage disrupted Harvey businesses before Sunday restoration.",
-          "priority": 59.8,
+          "priority": 60.1,
           "owner": "SDR"
         }
       ]
@@ -4562,7 +4562,7 @@
           "id": "chatgpt-enterprise",
           "name": "ChatGPT Enterprise",
           "category": "workspace",
-          "score": 80.1,
+          "score": 80.0,
           "primary_use_case": "Company-wide AI assistant for research, writing, analysis and agents, connected to company tools through plugins",
           "benefits": [
             "Hours back across every knowledge-work function",
@@ -4580,7 +4580,7 @@
           "id": "frontier",
           "name": "OpenAI Frontier",
           "category": "agents",
-          "score": 69.3,
+          "score": 69.1,
           "primary_use_case": "Enterprise platform to build, deploy and govern agents across company systems, with forward-deployed engineers (early access)",
           "benefits": [
             "Agents in production on systems of record, not just pilots",
@@ -4597,7 +4597,7 @@
           "id": "api-platform",
           "name": "OpenAI API Platform",
           "category": "platform",
-          "score": 67.4,
+          "score": 67.3,
           "primary_use_case": "Models and agent tooling to build customer-facing and internal applications",
           "benefits": [
             "Automate high-volume, document-heavy processes",
@@ -4629,25 +4629,25 @@
         }
       ],
       "fit": 93,
-      "buy_likelihood": 80.0,
+      "buy_likelihood": 79.9,
       "engagement": 30.0,
-      "momentum": 85.4,
-      "pain": 72.9,
-      "disruption": 55.2,
+      "momentum": 85.2,
+      "pain": 72.7,
+      "disruption": 54.9,
       "timing": 57.3,
       "phase": "Accumulate",
       "budget": "budget window opens 2027-02-01",
       "timing_adj": 0.0,
-      "entry_point": "2027-02-08",
-      "action": "Existing OpenAI customer: route through the account team as an expansion play. Window predicted to open 2027-02-08: prepare the business case and warm introductions before then. Warm up the technical champion and line up a referral. Re-check weekly.",
+      "entry_point": "2027-02-06",
+      "action": "Existing OpenAI customer: route through the account team as an expansion play. Window predicted to open 2027-02-06: prepare the business case and warm introductions before then. Warm up the technical champion and line up a referral. Re-check weekly.",
       "public_view": {
         "phase": "Accumulate",
-        "timing": 57.4,
-        "buy_likelihood": 80.1,
-        "entry_point": "2027-02-08",
-        "momentum": 85.7,
-        "pain": 72.7,
-        "disruption": 55.2
+        "timing": 57.3,
+        "buy_likelihood": 80.0,
+        "entry_point": "2027-02-06",
+        "momentum": 85.5,
+        "pain": 72.5,
+        "disruption": 54.9
       },
       "signals": [
         {
@@ -5335,25 +5335,25 @@
         }
       ],
       "fit": 98,
-      "buy_likelihood": 82.5,
+      "buy_likelihood": 82.6,
       "engagement": 30.0,
-      "momentum": 75.9,
-      "pain": 93.3,
-      "disruption": 84.8,
-      "timing": 54.5,
+      "momentum": 75.8,
+      "pain": 93.8,
+      "disruption": 84.3,
+      "timing": 55.0,
       "phase": "Hold",
       "budget": "budget window opens 2027-02-01; regulator remediation window open",
       "timing_adj": 0.0,
-      "entry_point": "2027-04-09",
-      "action": "Existing OpenAI customer: route through the account team as an expansion play. Window predicted to open 2027-04-09: prepare the business case and warm introductions before then. Pause outbound. Monitor only; the company is absorbing a disruption.",
+      "entry_point": "2027-04-10",
+      "action": "Existing OpenAI customer: route through the account team as an expansion play. Window predicted to open 2027-04-10: prepare the business case and warm introductions before then. Pause outbound. Monitor only; the company is absorbing a disruption.",
       "public_view": {
         "phase": "Hold",
-        "timing": 54.2,
+        "timing": 54.4,
         "buy_likelihood": 82.3,
-        "entry_point": "2027-04-09",
-        "momentum": 75.4,
-        "pain": 93.3,
-        "disruption": 84.8
+        "entry_point": "2027-04-10",
+        "momentum": 75.3,
+        "pain": 93.2,
+        "disruption": 84.3
       },
       "signals": [
         {
@@ -6062,7 +6062,7 @@
           "id": "chatgpt-enterprise",
           "name": "ChatGPT Enterprise",
           "category": "workspace",
-          "score": 73.9,
+          "score": 73.8,
           "primary_use_case": "Company-wide AI assistant for research, writing, analysis and agents, connected to company tools through plugins",
           "benefits": [
             "Hours back across every knowledge-work function",
@@ -6114,7 +6114,7 @@
           "id": "frontier",
           "name": "OpenAI Frontier",
           "category": "agents",
-          "score": 46.5,
+          "score": 46.4,
           "primary_use_case": "Enterprise platform to build, deploy and govern agents across company systems, with forward-deployed engineers (early access)",
           "benefits": [
             "Agents in production on systems of record, not just pilots",
@@ -6128,25 +6128,25 @@
         }
       ],
       "fit": 78,
-      "buy_likelihood": 62.1,
+      "buy_likelihood": 62.4,
       "engagement": 91.8,
-      "momentum": 57.9,
-      "pain": 76.7,
-      "disruption": 64.9,
-      "timing": 52.7,
+      "momentum": 57.8,
+      "pain": 78.5,
+      "disruption": 64.1,
+      "timing": 54.0,
       "phase": "Hold",
       "budget": "budget window opens 2027-02-01; interactions +14.4 timing",
       "timing_adj": 14.4,
-      "entry_point": "2027-02-02",
-      "action": "Window predicted to open 2027-02-02: prepare the business case and warm introductions before then. Pause outbound. Monitor only; the company is absorbing a disruption.",
+      "entry_point": "2027-02-03",
+      "action": "Window predicted to open 2027-02-03: prepare the business case and warm introductions before then. Pause outbound. Monitor only; the company is absorbing a disruption.",
       "public_view": {
         "phase": "Hold",
-        "timing": 38.4,
-        "buy_likelihood": 55.9,
-        "entry_point": "2027-02-05",
-        "momentum": 57.4,
-        "pain": 77.6,
-        "disruption": 64.9
+        "timing": 38.7,
+        "buy_likelihood": 55.8,
+        "entry_point": "2027-02-06",
+        "momentum": 57.2,
+        "pain": 77.3,
+        "disruption": 64.1
       },
       "signals": [
         {
@@ -6626,35 +6626,35 @@
       "draft_queue": [],
       "interactions": [
         {
-          "date": "2026-12-17",
+          "date": "2026-12-18",
           "type": "meeting booked",
           "with": "CIO / CTO",
           "channel": "meeting",
           "summary": "[SAMPLE] Discovery call booked with the AE"
         },
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "type": "positive reply",
           "with": "CIO / CTO",
           "channel": "referral",
           "summary": "[SAMPLE] Open to a 30-minute session; wants a security pack first"
         },
         {
-          "date": "2026-12-04",
+          "date": "2026-12-05",
           "type": "outreach sent",
           "with": "CIO / CTO",
           "channel": "email",
           "summary": "[SAMPLE] Trigger email on the efficiency programme"
         },
         {
-          "date": "2026-11-26",
+          "date": "2026-11-27",
           "type": "neutral reply",
           "with": "Chief Digital Officer",
           "channel": "linkedin",
           "summary": "[SAMPLE] Asked how other retailers measure agent deflection"
         },
         {
-          "date": "2026-11-22",
+          "date": "2026-11-23",
           "type": "outreach sent",
           "with": "Chief Digital Officer",
           "channel": "linkedin",
@@ -6668,8 +6668,8 @@
         "owner_sdr": "SDR A",
         "owner_ae": "AE 1",
         "next_step": "Send security pack and confirm discovery agenda",
-        "next_step_due": "2026-12-24",
-        "last_updated": "2026-12-17",
+        "next_step_due": "2026-12-25",
+        "last_updated": "2026-12-18",
         "note": "[SAMPLE] Sourced by SDR via referral",
         "m_metrics": "[SAMPLE] Support-office hours returned; target set in discovery",
         "m_economic_buyer": "",
@@ -6767,7 +6767,7 @@
           "why": "Meeting is booked.",
           "urgency": 80,
           "source": "internal",
-          "priority": 68.2,
+          "priority": 68.7,
           "owner": "AE 1"
         },
         {
@@ -6777,8 +6777,8 @@
           "source": "internal",
           "urgency": 72,
           "task": "Send security pack and confirm discovery agenda",
-          "why": "CRM next step (Discovery) due 2026-12-24.",
-          "priority": 64.2,
+          "why": "CRM next step (Discovery) due 2026-12-25.",
+          "priority": 64.7,
           "owner": "AE 1"
         },
         {
@@ -6789,7 +6789,7 @@
           "urgency": 62,
           "task": "Qualify: confirm the economic buyer",
           "why": "MEDDPICC gap on an open Discovery opportunity. Public hypothesis: Likely the CFO, based on deal size and role",
-          "priority": 59.2,
+          "priority": 59.7,
           "owner": "AE 1"
         },
         {
@@ -6800,7 +6800,7 @@
           "urgency": 59,
           "task": "Qualify: confirm the decision process",
           "why": "MEDDPICC gap on an open Discovery opportunity. Public hypothesis: Typical path (estimate): CIO / CTO pilot, then security and risk review, then a business case to the CFO; confirm who signs and by when",
-          "priority": 57.7,
+          "priority": 58.2,
           "owner": "AE 1"
         }
       ]
@@ -6850,7 +6850,7 @@
           "id": "frontier",
           "name": "OpenAI Frontier",
           "category": "agents",
-          "score": 80.6,
+          "score": 80.5,
           "primary_use_case": "Enterprise platform to build, deploy and govern agents across company systems, with forward-deployed engineers (early access)",
           "benefits": [
             "Agents in production on systems of record, not just pilots",
@@ -6902,7 +6902,7 @@
           "id": "codex",
           "name": "Codex",
           "category": "coding",
-          "score": 54.3,
+          "score": 54.2,
           "primary_use_case": "Agentic software engineering: build features, fix bugs, modernise legacy code; job plug-ins extend it to analytics and other work",
           "benefits": [
             "Engineering throughput without adding headcount",
@@ -6917,25 +6917,25 @@
         }
       ],
       "fit": 89,
-      "buy_likelihood": 75.8,
+      "buy_likelihood": 75.7,
       "engagement": 30.0,
-      "momentum": 84.2,
-      "pain": 60.9,
-      "disruption": 56.5,
+      "momentum": 84.0,
+      "pain": 60.7,
+      "disruption": 56.1,
       "timing": 49.9,
       "phase": "Accumulate",
       "budget": "budget window opens 2027-02-01",
       "timing_adj": 0.0,
-      "entry_point": "2027-02-08",
-      "action": "Existing OpenAI customer: route through the account team as an expansion play. Window predicted to open 2027-02-08: prepare the business case and warm introductions before then. Warm up the technical champion and line up a referral. Re-check weekly.",
+      "entry_point": "2027-02-06",
+      "action": "Existing OpenAI customer: route through the account team as an expansion play. Window predicted to open 2027-02-06: prepare the business case and warm introductions before then. Warm up the technical champion and line up a referral. Re-check weekly.",
       "public_view": {
         "phase": "Accumulate",
-        "timing": 49.0,
-        "buy_likelihood": 75.4,
-        "entry_point": "2027-02-08",
-        "momentum": 83.6,
-        "pain": 59.9,
-        "disruption": 56.5
+        "timing": 49.1,
+        "buy_likelihood": 75.3,
+        "entry_point": "2027-02-06",
+        "momentum": 83.4,
+        "pain": 59.8,
+        "disruption": 56.1
       },
       "signals": [
         {
@@ -7633,7 +7633,7 @@
           "id": "api-platform",
           "name": "OpenAI API Platform",
           "category": "platform",
-          "score": 73.1,
+          "score": 73.0,
           "primary_use_case": "Models and agent tooling to build customer-facing and internal applications",
           "benefits": [
             "Automate high-volume, document-heavy processes",
@@ -7650,7 +7650,7 @@
           "id": "codex",
           "name": "Codex",
           "category": "coding",
-          "score": 65.5,
+          "score": 65.4,
           "primary_use_case": "Agentic software engineering: build features, fix bugs, modernise legacy code; job plug-ins extend it to analytics and other work",
           "benefits": [
             "Engineering throughput without adding headcount",
@@ -7665,25 +7665,25 @@
         }
       ],
       "fit": 98,
-      "buy_likelihood": 71.5,
+      "buy_likelihood": 71.4,
       "engagement": 30.0,
-      "momentum": 73.3,
-      "pain": 92.7,
-      "disruption": 73.4,
-      "timing": 49.6,
+      "momentum": 73.2,
+      "pain": 92.6,
+      "disruption": 73.0,
+      "timing": 49.8,
       "phase": "Hold",
       "budget": "budget window opens 2027-02-01",
       "timing_adj": 0.0,
-      "entry_point": "2027-04-18",
-      "action": "Window predicted to open 2027-04-18: prepare the business case and warm introductions before then. Pause outbound. Monitor only; the company is absorbing a disruption.",
+      "entry_point": "2027-04-16",
+      "action": "Window predicted to open 2027-04-16: prepare the business case and warm introductions before then. Pause outbound. Monitor only; the company is absorbing a disruption.",
       "public_view": {
         "phase": "Hold",
-        "timing": 49.6,
+        "timing": 49.7,
         "buy_likelihood": 71.5,
-        "entry_point": "2027-04-18",
-        "momentum": 73.8,
-        "pain": 92.1,
-        "disruption": 73.4
+        "entry_point": "2027-04-16",
+        "momentum": 73.6,
+        "pain": 92.0,
+        "disruption": 73.0
       },
       "signals": [
         {
@@ -8218,785 +8218,6 @@
       "tasks": []
     },
     {
-      "slug": "aig-australia",
-      "name": "AIG Australia Limited",
-      "demo": false,
-      "vertical": "Financial services & insurance",
-      "abn": "93 004 727 753",
-      "abn_source": "https://abr.business.gov.au/ABN/View/93004727753",
-      "employees_anz": 341,
-      "employees_source": "IBISWorld enterprise profile (2024 figure): https://www.ibisworld.com/australia/company/aig-australia-limited/421980/",
-      "revenue_aud": 1205171000,
-      "revenue_note": "2024 total revenue (IBISWorld). AIG Australia is an unlisted subsidiary; group (NYSE: AIG) reports in USD",
-      "hq_australia": "Level 19, 2 Park Street, Sydney NSW 2000 (offices also in Melbourne, Perth, Brisbane)",
-      "hq_region": "Asia Pacific, led by Regional President Scott Leney (covers AU, NZ, SG, ID, MY, TH, KR, HK, TW, VN, PH)",
-      "hq_global": "American International Group, Inc., New York, USA",
-      "incumbent_ai": "AIG group uses Palantir and Anthropic for its AIG Assist underwriting tool (AIG Q1 2026 earnings call)",
-      "departments_note": "Total staff (341) is reported by IBISWorld; the split by department and the time-share inputs are estimates.",
-      "revenue_source": null,
-      "assumed": [
-        "departments"
-      ],
-      "play_source": null,
-      "sources": {
-        "abn": {
-          "url": "https://abr.business.gov.au/ABN/View/93004727753",
-          "published": null,
-          "checked": "2026-12-20"
-        },
-        "employees": {
-          "url": "https://www.ibisworld.com/australia/company/aig-australia-limited/421980/",
-          "published": "2024",
-          "checked": "2026-12-20"
-        },
-        "revenue": {
-          "url": "https://www.ibisworld.com/australia/company/aig-australia-limited/421980/",
-          "published": "2024",
-          "checked": "2026-12-20"
-        },
-        "hq": {
-          "url": "https://www.ibisworld.com/australia/company/aig-australia-limited/421980/",
-          "published": null,
-          "checked": "2026-12-20"
-        },
-        "region": {
-          "url": "https://www.insurancebusinessmag.com/au/news/breaking-news/aig-appoints-new-asiapacific-regional-president-560100.aspx",
-          "published": null,
-          "checked": "2026-12-20"
-        },
-        "incumbent": {
-          "url": "https://www.marketbeat.com/instant-alerts/american-international-group-q1-earnings-call-highlights-2026-05-01/",
-          "published": "2026-05-01",
-          "checked": "2026-12-20"
-        }
-      },
-      "play": "Complementary local use cases (complaints/IDR, broker service, finance) alongside group underwriting AI; champion-first via CIO/CTO.",
-      "existing_customer": false,
-      "relationship": {
-        "relationship": "competitor_incumbent",
-        "note": "AIG group uses Palantir and Anthropic for its AIG Assist underwriting tool (AIG Q1 2026 earnings call)",
-        "source": "https://www.marketbeat.com/instant-alerts/american-international-group-q1-earnings-call-highlights-2026-05-01/"
-      },
-      "product_fit": [
-        {
-          "id": "chatgpt-enterprise",
-          "name": "ChatGPT Enterprise",
-          "category": "workspace",
-          "score": 83.5,
-          "primary_use_case": "Company-wide AI assistant for research, writing, analysis and agents, connected to company tools through plugins",
-          "benefits": [
-            "Hours back across every knowledge-work function",
-            "Enterprise controls and data residency in Australia",
-            "One governed tool instead of shadow AI"
-          ],
-          "why": [
-            "serves Claims & complaints, Underwriting, Distribution & broker service",
-            "timely: new exec (2026-12-02)",
-            "the account already uses another AI vendor: position as complementary"
-          ],
-          "hours_in_scope": 49215,
-          "source": "https://openai.com/business/why-openai/enterprises/"
-        },
-        {
-          "id": "frontier",
-          "name": "OpenAI Frontier",
-          "category": "agents",
-          "score": 77.9,
-          "primary_use_case": "Enterprise platform to build, deploy and govern agents across company systems, with forward-deployed engineers (early access)",
-          "benefits": [
-            "Agents in production on systems of record, not just pilots",
-            "OpenAI engineers embedded to reach outcomes"
-          ],
-          "why": [
-            "serves Claims & complaints, Underwriting, Risk, compliance & legal",
-            "timely: new exec (2026-12-02)"
-          ],
-          "hours_in_scope": 37315,
-          "source": "https://www.techtarget.com/searchitoperations/news/366638800/OpenAI-Frontier-AI-agent-platform-targets-enterprises"
-        },
-        {
-          "id": "api-platform",
-          "name": "OpenAI API Platform",
-          "category": "platform",
-          "score": 65.8,
-          "primary_use_case": "Models and agent tooling to build customer-facing and internal applications",
-          "benefits": [
-            "Automate high-volume, document-heavy processes",
-            "Australian data residency for regulated workloads"
-          ],
-          "why": [
-            "serves Claims & complaints, Underwriting",
-            "timely: ai strategy (2026-04-01)"
-          ],
-          "hours_in_scope": 32725,
-          "source": "https://openai.com/business/why-openai/enterprises/"
-        },
-        {
-          "id": "codex",
-          "name": "Codex",
-          "category": "coding",
-          "score": 60.5,
-          "primary_use_case": "Agentic software engineering: build features, fix bugs, modernise legacy code; job plug-ins extend it to analytics and other work",
-          "benefits": [
-            "Engineering throughput without adding headcount",
-            "Faster legacy modernisation and integration work"
-          ],
-          "why": [
-            "serves Technology",
-            "timely: hiring (2026-12-19)"
-          ],
-          "hours_in_scope": 6800,
-          "source": "https://openai.com/index/next-phase-of-enterprise-ai"
-        }
-      ],
-      "fit": 78,
-      "buy_likelihood": 63.9,
-      "engagement": 58.2,
-      "momentum": 78.1,
-      "pain": 67.4,
-      "disruption": 50.8,
-      "timing": 46.6,
-      "phase": "Accumulate",
-      "budget": "next budget window 2027-09-01; interactions +0.4 timing",
-      "timing_adj": 0.4,
-      "entry_point": "2027-01-21",
-      "action": "Window predicted to open 2027-01-21: prepare the business case and warm introductions before then. Warm up the technical champion and line up a referral. Re-check weekly.",
-      "public_view": {
-        "phase": "Accumulate",
-        "timing": 46.5,
-        "buy_likelihood": 61.3,
-        "entry_point": "2027-01-21",
-        "momentum": 78.7,
-        "pain": 67.4,
-        "disruption": 50.8
-      },
-      "signals": [
-        {
-          "date": "2026-12-19",
-          "type": "hiring",
-          "headline": "AIG listed 176 U.S. openings, with new claims and underwriting roles posted",
-          "source": "https://donutapply.com/companies/aig/",
-          "checked": "2026-12-20",
-          "upcoming": false
-        },
-        {
-          "date": "2026-12-02",
-          "type": "new_exec",
-          "headline": "Rob Hands appointed CEO of AIG Australia (fourth Australian CEO in two years)",
-          "source": "https://www.reinsurancene.ws/aig-names-rob-hands-as-ceo-of-australia/",
-          "checked": "2026-12-20",
-          "upcoming": false
-        },
-        {
-          "date": "2026-11-26",
-          "type": "regulator_action",
-          "headline": "ASIC starts civil penalty proceedings over alleged complaints-handling failures",
-          "source": "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-294mr-asic-sues-aig-over-alleged-complaints-handling-failures-that-left-some-customers-waiting-months-for-answers",
-          "checked": "2026-12-20",
-          "upcoming": false
-        },
-        {
-          "date": "2026-11-05",
-          "type": "earnings_up",
-          "headline": "Parent Q3 2026 net income up 63% year on year to US$844m",
-          "source": "https://www.reinsurancene.ws/aig-names-rob-hands-as-ceo-of-australia/",
-          "checked": "2026-12-20",
-          "upcoming": false
-        },
-        {
-          "date": "2026-09-03",
-          "type": "hiring",
-          "headline": "Continued senior underwriting hires in Australia (e.g. professional indemnity, Melbourne)",
-          "source": "https://insuranceasianews.com/companies_category/aig/",
-          "checked": "2026-12-20",
-          "upcoming": false
-        },
-        {
-          "date": "2026-05-01",
-          "type": "ai_vendor_chosen",
-          "headline": "Parent scales AIG Assist with Palantir and Anthropic: ~30% more quotes, 55% faster quoting",
-          "source": "https://www.marketbeat.com/instant-alerts/american-international-group-q1-earnings-call-highlights-2026-05-01/",
-          "checked": "2026-12-20",
-          "upcoming": false
-        },
-        {
-          "date": "2026-04-01",
-          "type": "ai_strategy",
-          "headline": "Group CEO letter commits to accelerating AI, including agentic AI",
-          "source": "https://www.reinsurancene.ws/aig-ceo-doubles-down-on-ai-strategy-amid-complex-risk-landscape/",
-          "checked": "2026-12-20",
-          "upcoming": false
-        },
-        {
-          "date": "2026-03-03",
-          "type": "efficiency_target",
-          "headline": "Group targets expense ratio below 30% by 2027, using AI agents to cut underwriting cycle times",
-          "source": "https://finviz.com/news/327880/american-international-group-aig-posts-51-income-surge-in-q4-driven-by-strong-underwriting-results",
-          "checked": "2026-12-20",
-          "upcoming": false
-        }
-      ],
-      "departments": [
-        {
-          "name": "Claims & complaints",
-          "headcount": 70,
-          "use_case": "Complaint triage, response drafting and IDR tracking",
-          "task_share": 0.35,
-          "automatable": 0.4,
-          "basis": "estimate",
-          "basis_note": "Split of the reported 341 staff (IBISWorld, 2024) is an estimate",
-          "hours_saved": 16660,
-          "fte_equiv": 9.8
-        },
-        {
-          "name": "Underwriting",
-          "headcount": 90,
-          "use_case": "Submission intake and broker email summarisation",
-          "task_share": 0.3,
-          "automatable": 0.35,
-          "basis": "estimate",
-          "basis_note": "Split of the reported 341 staff (IBISWorld, 2024) is an estimate",
-          "hours_saved": 16065,
-          "fte_equiv": 9.4
-        },
-        {
-          "name": "Distribution & broker service",
-          "headcount": 50,
-          "use_case": "Broker query answers and quote follow-up",
-          "task_share": 0.25,
-          "automatable": 0.35,
-          "basis": "estimate",
-          "basis_note": "Split of the reported 341 staff (IBISWorld, 2024) is an estimate",
-          "hours_saved": 7438,
-          "fte_equiv": 4.4
-        },
-        {
-          "name": "Finance & actuarial",
-          "headcount": 35,
-          "use_case": "Reporting packs, reconciliations, variance commentary",
-          "task_share": 0.25,
-          "automatable": 0.3,
-          "basis": "estimate",
-          "basis_note": "Split of the reported 341 staff (IBISWorld, 2024) is an estimate",
-          "hours_saved": 4462,
-          "fte_equiv": 2.6
-        },
-        {
-          "name": "Risk, compliance & legal",
-          "headcount": 30,
-          "use_case": "Regulatory responses, policy Q&A, breach reporting",
-          "task_share": 0.3,
-          "automatable": 0.3,
-          "basis": "estimate",
-          "basis_note": "Split of the reported 341 staff (IBISWorld, 2024) is an estimate",
-          "hours_saved": 4590,
-          "fte_equiv": 2.7
-        },
-        {
-          "name": "Technology",
-          "headcount": 40,
-          "use_case": "Codex on legacy integrations and test coverage",
-          "task_share": 0.4,
-          "automatable": 0.25,
-          "basis": "estimate",
-          "basis_note": "Split of the reported 341 staff (IBISWorld, 2024) is an estimate",
-          "hours_saved": 6800,
-          "fte_equiv": 4.0
-        }
-      ],
-      "hours_saved_total": 56015,
-      "stakeholders": [
-        {
-          "role": "CEO",
-          "title": "Chief Executive Officer, AIG Australia",
-          "name": "Rob Hands",
-          "name_status": "confirmed",
-          "source": "https://www.reinsurancene.ws/aig-names-rob-hands-as-ceo-of-australia/",
-          "interest": 0.6,
-          "activity": {
-            "linkedin": "medium",
-            "company_news": "high",
-            "talks_podcasts": "low",
-            "newsletter_blog": "unknown",
-            "github": "n/a"
-          },
-          "source_published": "2026-12-02",
-          "checked": "2026-12-20",
-          "fit": {
-            "lead_product": "ChatGPT Enterprise",
-            "lead_product_id": "chatgpt-enterprise",
-            "benefit": "Hours back across every knowledge-work function",
-            "cares_about": [
-              "Visible wins in the first 100 days",
-              "Growth without adding headcount",
-              "Customer and regulator experience"
-            ],
-            "metric": "Revenue growth, cost-to-serve, customer outcomes",
-            "proof_points": [
-              "Public ANZ references such as Commonwealth Bank, Canva and Air New Zealand"
-            ],
-            "teach": "Most AI programmes stall at pilots because they're run as IT projects. The ones that move the P&L pick two or three workflows the CEO owns and measure them in the first 100 days.",
-            "take_control": "Propose a 30-minute session to agree the two workflows and the 100-day measure, with the CFO in the room."
-          },
-          "learned_interest": null,
-          "do_not_contact": false,
-          "touches": 0,
-          "activity_score": 40,
-          "best_channel": "company_news",
-          "triggers": [
-            {
-              "date": "2026-12-02",
-              "type": "new_exec",
-              "headline": "Rob Hands appointed CEO of AIG Australia (fourth Australian CEO in two years)",
-              "source": "https://www.reinsurancene.ws/aig-names-rob-hands-as-ceo-of-australia/",
-              "checked": "2026-12-20"
-            },
-            {
-              "date": "2026-11-26",
-              "type": "regulator_action",
-              "headline": "ASIC starts civil penalty proceedings over alleged complaints-handling failures",
-              "source": "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-294mr-asic-sues-aig-over-alleged-complaints-handling-failures-that-left-some-customers-waiting-months-for-answers",
-              "checked": "2026-12-20"
-            }
-          ]
-        },
-        {
-          "role": "CFO",
-          "title": "CFO, Australia",
-          "name": null,
-          "name_status": "unconfirmed",
-          "source": "https://www.insurancenews.com.au/corporate/aig-announces-new-cfo-australia",
-          "interest": 0.55,
-          "activity": {
-            "linkedin": "low",
-            "company_news": "low",
-            "talks_podcasts": "low",
-            "newsletter_blog": "unknown",
-            "github": "n/a"
-          },
-          "last_known": "Tibor Nagy (named AIG Australia CFO in Oct 2019)",
-          "source_published": "2019-10-14",
-          "checked": "2026-12-20",
-          "fit": {
-            "lead_product": "ChatGPT Enterprise",
-            "lead_product_id": "chatgpt-enterprise",
-            "benefit": "Hours back across every knowledge-work function",
-            "cares_about": [
-              "Cost-to-serve and expense ratio",
-              "Measurable payback inside the financial year",
-              "Avoiding remediation headcount"
-            ],
-            "metric": "Opex, payback period, FTE capacity released",
-            "proof_points": [
-              "Seat-based ChatGPT Enterprise plus usage-based API: start small, scale on proven value"
-            ],
-            "teach": "The real cost of the status quo isn't the licence you'd buy, it's the hours you keep paying for work a model could draft. Measure it in hours and payback, not seats.",
-            "take_control": "Offer to build the payback model on one finance or operations team, using their own volumes, before any commercial discussion."
-          },
-          "learned_interest": null,
-          "do_not_contact": false,
-          "touches": 0,
-          "activity_score": 20,
-          "best_channel": "linkedin",
-          "triggers": []
-        },
-        {
-          "role": "CIO / CTO",
-          "title": "EVP & Chief Information Officer, AIG group (AIG publishes no ANZ technology head)",
-          "name": "Roshan Navagamuwa",
-          "name_status": "confirmed",
-          "source": "https://www.aig.com/home/about/leadership-and-governance/roshan-navagamuwa",
-          "interest": 0.7,
-          "activity": {
-            "linkedin": "unknown",
-            "company_news": "unknown",
-            "talks_podcasts": "unknown",
-            "newsletter_blog": "unknown",
-            "github": "unknown"
-          },
-          "source_published": null,
-          "checked": "2026-12-20",
-          "fit": {
-            "lead_product": "Codex",
-            "lead_product_id": "codex",
-            "benefit": "Engineering throughput without adding headcount",
-            "cares_about": [
-              "Fits the existing stack and identity provider",
-              "Engineering throughput and legacy modernisation",
-              "No new shadow-AI sprawl"
-            ],
-            "metric": "Delivery velocity, platform consolidation, security posture",
-            "proof_points": [
-              "SSO, SCIM and admin controls",
-              "Available through cloud partners",
-              "Codex for legacy modernisation"
-            ],
-            "teach": "Shadow AI is already in the building. The choice isn't whether staff use AI but whether it runs on governed, identity-managed tools you can see.",
-            "take_control": "Propose a scoped technical pilot with SSO, logging and an agreed success measure, owned by the platform team."
-          },
-          "learned_interest": null,
-          "do_not_contact": false,
-          "touches": 0,
-          "activity_score": 0,
-          "best_channel": null,
-          "triggers": [
-            {
-              "date": "2026-12-19",
-              "type": "hiring",
-              "headline": "AIG listed 176 U.S. openings, with new claims and underwriting roles posted",
-              "source": "https://donutapply.com/companies/aig/",
-              "checked": "2026-12-20"
-            }
-          ]
-        },
-        {
-          "role": "Chief Risk Officer",
-          "title": "Chief Risk Officer, Australia",
-          "name": null,
-          "name_status": "unconfirmed",
-          "source": "https://insurancenews.com.au/the-professional/aig-names-new-risk-chief",
-          "interest": 0.5,
-          "activity": {
-            "linkedin": "low",
-            "company_news": "low",
-            "talks_podcasts": "low",
-            "newsletter_blog": "unknown",
-            "github": "n/a"
-          },
-          "last_known": "Antony Jarvis (named AIG Australia CRO in May 2020)",
-          "source_published": "2020-05-11",
-          "checked": "2026-12-20",
-          "fit": {
-            "lead_product": "ChatGPT Enterprise",
-            "lead_product_id": "chatgpt-enterprise",
-            "benefit": "Hours back across every knowledge-work function",
-            "cares_about": [
-              "Regulatory obligations and evidence for the regulator",
-              "Model risk and auditability",
-              "Remediation programs that actually close"
-            ],
-            "metric": "Open findings, complaint resolution times, control effectiveness",
-            "proof_points": [
-              "ISO/IEC 42001 AI management system",
-              "SOC 2 Type 2",
-              "Australian data residency"
-            ],
-            "teach": "Banning AI moves the risk somewhere you can't see it. A governed rollout gives you the evidence trail a regulator will ask for.",
-            "take_control": "Offer the controls pack (certifications, data residency, audit logging) and a review session before any pilot is scoped."
-          },
-          "learned_interest": null,
-          "do_not_contact": false,
-          "touches": 0,
-          "activity_score": 20,
-          "best_channel": "linkedin",
-          "triggers": [
-            {
-              "date": "2026-11-26",
-              "type": "regulator_action",
-              "headline": "ASIC starts civil penalty proceedings over alleged complaints-handling failures",
-              "source": "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-294mr-asic-sues-aig-over-alleged-complaints-handling-failures-that-left-some-customers-waiting-months-for-answers",
-              "checked": "2026-12-20"
-            }
-          ]
-        },
-        {
-          "role": "CISO",
-          "title": "Chief Information Security Officer (no ANZ or group CISO name published)",
-          "name": null,
-          "name_status": "not published",
-          "source": null,
-          "interest": 0.5,
-          "activity": {
-            "linkedin": "unknown",
-            "company_news": "low",
-            "talks_podcasts": "unknown",
-            "newsletter_blog": "unknown",
-            "github": "n/a"
-          },
-          "source_published": null,
-          "checked": "2026-12-20",
-          "fit": {
-            "lead_product": "ChatGPT Enterprise",
-            "lead_product_id": "chatgpt-enterprise",
-            "benefit": "Hours back across every knowledge-work function",
-            "cares_about": [
-              "Certified controls: ISO 27001, ISO 42001, SOC 2",
-              "Data residency and no training on company data",
-              "Identity (SSO/SCIM), audit logs and governing shadow AI",
-              "Faster security operations and code review"
-            ],
-            "metric": "Risk accepted vs mitigated, audit findings, time to remediate",
-            "proof_points": [
-              "ISO/IEC 27001:2022 with 27017/27018/27701",
-              "ISO/IEC 42001:2023",
-              "SOC 2 Type 2 and SOC 3, CSA STAR",
-              "Australian data residency for Enterprise and API"
-            ],
-            "teach": "Unmanaged AI use is a data-loss path today; an enterprise tool with no training on your data and admin controls closes it.",
-            "take_control": "Offer a security review with the certifications and admin controls, ahead of the business case reaching their desk."
-          },
-          "learned_interest": null,
-          "do_not_contact": false,
-          "touches": 0,
-          "activity_score": 7,
-          "best_channel": "company_news",
-          "triggers": [
-            {
-              "date": "2026-11-26",
-              "type": "regulator_action",
-              "headline": "ASIC starts civil penalty proceedings over alleged complaints-handling failures",
-              "source": "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-294mr-asic-sues-aig-over-alleged-complaints-handling-failures-that-left-some-customers-waiting-months-for-answers",
-              "checked": "2026-12-20"
-            }
-          ]
-        }
-      ],
-      "draft_queue": [
-        {
-          "role": "CEO",
-          "signal": "Rob Hands appointed CEO of AIG Australia (fourth Australian CEO in two years)",
-          "date": "2026-12-02"
-        },
-        {
-          "role": "CEO",
-          "signal": "ASIC starts civil penalty proceedings over alleged complaints-handling failures",
-          "date": "2026-11-26"
-        },
-        {
-          "role": "CIO / CTO",
-          "signal": "AIG listed 176 U.S. openings, with new claims and underwriting roles posted",
-          "date": "2026-12-19"
-        },
-        {
-          "role": "Chief Risk Officer",
-          "signal": "ASIC starts civil penalty proceedings over alleged complaints-handling failures",
-          "date": "2026-11-26"
-        },
-        {
-          "role": "CISO",
-          "signal": "ASIC starts civil penalty proceedings over alleged complaints-handling failures",
-          "date": "2026-11-26"
-        }
-      ],
-      "interactions": [
-        {
-          "date": "2026-12-08",
-          "type": "positive reply",
-          "with": "CIO / CTO",
-          "channel": "linkedin",
-          "summary": "[SAMPLE] Interested in a claims-notes pilot that sits beside the group tooling"
-        },
-        {
-          "date": "2026-12-02",
-          "type": "outreach sent",
-          "with": "CIO / CTO",
-          "channel": "linkedin",
-          "summary": "[SAMPLE] Complementary use case for claims operations"
-        },
-        {
-          "date": "2026-11-21",
-          "type": "objection incumbent",
-          "with": "Chief Risk Officer",
-          "channel": "email",
-          "summary": "[SAMPLE] Group already standardised on another vendor for underwriting"
-        },
-        {
-          "date": "2026-11-17",
-          "type": "outreach sent",
-          "with": "Chief Risk Officer",
-          "channel": "email",
-          "summary": "[SAMPLE] Regulatory remediation angle"
-        }
-      ],
-      "crm": {
-        "account": "AIG Australia Limited",
-        "stage": "Qualification",
-        "amount_aud": 180000.0,
-        "owner_sdr": "SDR A",
-        "owner_ae": "AE 1",
-        "next_step": "Scope a claims-notes pilot that complements group tooling",
-        "next_step_due": "2026-12-28",
-        "last_updated": "2026-12-08",
-        "note": "[SAMPLE] Incumbent objection logged at group level",
-        "m_metrics": "",
-        "m_economic_buyer": "",
-        "m_decision_criteria": "",
-        "m_decision_process": "",
-        "m_paper_process": "",
-        "m_pain": "[SAMPLE] Claims-notes backlog during complaints remediation",
-        "m_champion": "[SAMPLE] CIO / CTO replied positively to the claims-notes pilot idea",
-        "m_competition": "[SAMPLE] Group-standard underwriting vendor; pitch as complementary"
-      },
-      "meddpicc": {
-        "items": [
-          {
-            "key": "metrics",
-            "letter": "M",
-            "label": "Metrics",
-            "means": "The measurable outcome the buyer will judge the purchase on",
-            "public": "~56,015 hours a year across modelled functions (estimate); test against the buyer's own KPI",
-            "internal": null,
-            "status": "hypothesis"
-          },
-          {
-            "key": "economic_buyer",
-            "letter": "E",
-            "label": "Economic buyer",
-            "means": "The person who can release the budget",
-            "public": "Likely the CEO (Rob Hands), based on deal size and role",
-            "internal": null,
-            "status": "hypothesis"
-          },
-          {
-            "key": "decision_criteria",
-            "letter": "D",
-            "label": "Decision criteria",
-            "means": "What the options will be compared on",
-            "public": "Visible wins in the first 100 days; Cost-to-serve and expense ratio; Fits the existing stack and identity provider",
-            "internal": null,
-            "status": "hypothesis"
-          },
-          {
-            "key": "decision_process",
-            "letter": "D",
-            "label": "Decision process",
-            "means": "The steps and people between interest and a yes",
-            "public": "Typical path (estimate): CIO / CTO pilot, then security and risk review, then a business case to the CEO; confirm who signs and by when",
-            "internal": null,
-            "status": "hypothesis"
-          },
-          {
-            "key": "paper_process",
-            "letter": "P",
-            "label": "Paper process",
-            "means": "Procurement, legal, security review and contract path",
-            "public": "Expect a security and risk review led by the Chief Risk Officer; regulated industry",
-            "internal": null,
-            "status": "hypothesis"
-          },
-          {
-            "key": "pain",
-            "letter": "I",
-            "label": "Identify pain",
-            "means": "The business problem, and the cost of leaving it alone",
-            "public": "ASIC starts civil penalty proceedings over alleged complaints-handling failures (2026-11-26)",
-            "internal": "[SAMPLE] Claims-notes backlog during complaints remediation",
-            "status": "confirmed"
-          },
-          {
-            "key": "champion",
-            "letter": "C",
-            "label": "Champion",
-            "means": "An insider with influence who sells for you when you're not in the room",
-            "public": "Candidate: CIO / CTO (Roshan Navagamuwa), who owns the technology agenda",
-            "internal": "[SAMPLE] CIO / CTO replied positively to the claims-notes pilot idea",
-            "status": "confirmed"
-          },
-          {
-            "key": "competition",
-            "letter": "C",
-            "label": "Competition",
-            "means": "Who else is in the deal, including 'do nothing' and in-house builds",
-            "public": "AIG group uses Palantir and Anthropic for its AIG Assist underwriting tool (AIG Q1 2026 earnings call)",
-            "internal": "[SAMPLE] Group-standard underwriting vendor; pitch as complementary",
-            "status": "confirmed"
-          }
-        ],
-        "score": 56,
-        "confirmed": 3
-      },
-      "tasks": [
-        {
-          "account": "AIG Australia Limited",
-          "slug": "aig-australia",
-          "role": null,
-          "source": "internal",
-          "urgency": 72,
-          "task": "Scope a claims-notes pilot that complements group tooling",
-          "why": "CRM next step (Qualification) due 2026-12-28.",
-          "priority": 62.8,
-          "owner": "AE 1"
-        },
-        {
-          "account": "AIG Australia Limited",
-          "slug": "aig-australia",
-          "role": null,
-          "source": "internal",
-          "urgency": 62,
-          "task": "Qualify: confirm the economic buyer",
-          "why": "MEDDPICC gap on an open Qualification opportunity. Public hypothesis: Likely the CEO, based on deal size and role",
-          "priority": 57.8,
-          "owner": "AE 1"
-        },
-        {
-          "account": "AIG Australia Limited",
-          "slug": "aig-australia",
-          "role": null,
-          "urgency": 60,
-          "source": "public",
-          "task": "Line up a warm introduction and the business case",
-          "why": "Window predicted to open 2027-01-21.",
-          "priority": 56.8,
-          "owner": "SDR A"
-        },
-        {
-          "account": "AIG Australia Limited",
-          "slug": "aig-australia",
-          "role": null,
-          "source": "internal",
-          "urgency": 59,
-          "task": "Qualify: confirm the metrics",
-          "why": "MEDDPICC gap on an open Qualification opportunity. Public hypothesis: ~56,015 hours a year across modelled functions (estimate); test against the buyer's own KPI",
-          "priority": 56.3,
-          "owner": "AE 1"
-        },
-        {
-          "account": "AIG Australia Limited",
-          "slug": "aig-australia",
-          "role": "CEO",
-          "urgency": 55,
-          "source": "public",
-          "task": "Draft a trigger email to the CEO",
-          "why": "Fresh signal 2026-12-02: Rob Hands appointed CEO of AIG Australia (fourth Australian CEO in two years)",
-          "priority": 54.3,
-          "owner": "SDR A"
-        },
-        {
-          "account": "AIG Australia Limited",
-          "slug": "aig-australia",
-          "role": "CIO / CTO",
-          "urgency": 55,
-          "source": "public",
-          "task": "Draft a trigger email to the CIO / CTO",
-          "why": "Fresh signal 2026-12-19: AIG listed 176 U.S. openings, with new claims and underwriting roles posted",
-          "priority": 54.3,
-          "owner": "SDR A"
-        },
-        {
-          "account": "AIG Australia Limited",
-          "slug": "aig-australia",
-          "role": "Chief Risk Officer",
-          "urgency": 55,
-          "source": "public",
-          "task": "Draft a trigger email to the Chief Risk Officer",
-          "why": "Fresh signal 2026-11-26: ASIC starts civil penalty proceedings over alleged complaints-handling failures",
-          "priority": 54.3,
-          "owner": "SDR A"
-        },
-        {
-          "account": "AIG Australia Limited",
-          "slug": "aig-australia",
-          "role": "CISO",
-          "urgency": 55,
-          "source": "public",
-          "task": "Draft a trigger email to the CISO",
-          "why": "Fresh signal 2026-11-26: ASIC starts civil penalty proceedings over alleged complaints-handling failures",
-          "priority": 54.3,
-          "owner": "SDR A"
-        }
-      ]
-    },
-    {
       "slug": "national-australia-bank",
       "name": "National Australia Bank Limited",
       "demo": false,
@@ -9108,25 +8329,25 @@
         }
       ],
       "fit": 99,
-      "buy_likelihood": 82.3,
+      "buy_likelihood": 82.5,
       "engagement": 30.0,
-      "momentum": 79.2,
-      "pain": 84.5,
-      "disruption": 78.0,
-      "timing": 46.0,
+      "momentum": 79.1,
+      "pain": 85.6,
+      "disruption": 77.4,
+      "timing": 46.9,
       "phase": "Hold",
       "budget": "budget window opens 2027-02-01",
       "timing_adj": 0.0,
-      "entry_point": "2027-03-01",
-      "action": "Existing OpenAI customer: route through the account team as an expansion play. Window predicted to open 2027-03-01: prepare the business case and warm introductions before then. Pause outbound. Monitor only; the company is absorbing a disruption.",
+      "entry_point": "2027-03-02",
+      "action": "Existing OpenAI customer: route through the account team as an expansion play. Window predicted to open 2027-03-02: prepare the business case and warm introductions before then. Pause outbound. Monitor only; the company is absorbing a disruption.",
       "public_view": {
         "phase": "Hold",
-        "timing": 46.4,
-        "buy_likelihood": 82.5,
-        "entry_point": "2027-03-01",
-        "momentum": 79.5,
-        "pain": 84.9,
-        "disruption": 78.0
+        "timing": 46.6,
+        "buy_likelihood": 82.4,
+        "entry_point": "2027-03-02",
+        "momentum": 79.4,
+        "pain": 84.7,
+        "disruption": 77.4
       },
       "signals": [
         {
@@ -9633,6 +8854,785 @@
       "tasks": []
     },
     {
+      "slug": "aig-australia",
+      "name": "AIG Australia Limited",
+      "demo": false,
+      "vertical": "Financial services & insurance",
+      "abn": "93 004 727 753",
+      "abn_source": "https://abr.business.gov.au/ABN/View/93004727753",
+      "employees_anz": 341,
+      "employees_source": "IBISWorld enterprise profile (2024 figure): https://www.ibisworld.com/australia/company/aig-australia-limited/421980/",
+      "revenue_aud": 1205171000,
+      "revenue_note": "2024 total revenue (IBISWorld). AIG Australia is an unlisted subsidiary; group (NYSE: AIG) reports in USD",
+      "hq_australia": "Level 19, 2 Park Street, Sydney NSW 2000 (offices also in Melbourne, Perth, Brisbane)",
+      "hq_region": "Asia Pacific, led by Regional President Scott Leney (covers AU, NZ, SG, ID, MY, TH, KR, HK, TW, VN, PH)",
+      "hq_global": "American International Group, Inc., New York, USA",
+      "incumbent_ai": "AIG group uses Palantir and Anthropic for its AIG Assist underwriting tool (AIG Q1 2026 earnings call)",
+      "departments_note": "Total staff (341) is reported by IBISWorld; the split by department and the time-share inputs are estimates.",
+      "revenue_source": null,
+      "assumed": [
+        "departments"
+      ],
+      "play_source": null,
+      "sources": {
+        "abn": {
+          "url": "https://abr.business.gov.au/ABN/View/93004727753",
+          "published": null,
+          "checked": "2026-12-20"
+        },
+        "employees": {
+          "url": "https://www.ibisworld.com/australia/company/aig-australia-limited/421980/",
+          "published": "2024",
+          "checked": "2026-12-20"
+        },
+        "revenue": {
+          "url": "https://www.ibisworld.com/australia/company/aig-australia-limited/421980/",
+          "published": "2024",
+          "checked": "2026-12-20"
+        },
+        "hq": {
+          "url": "https://www.ibisworld.com/australia/company/aig-australia-limited/421980/",
+          "published": null,
+          "checked": "2026-12-20"
+        },
+        "region": {
+          "url": "https://www.insurancebusinessmag.com/au/news/breaking-news/aig-appoints-new-asiapacific-regional-president-560100.aspx",
+          "published": null,
+          "checked": "2026-12-20"
+        },
+        "incumbent": {
+          "url": "https://www.marketbeat.com/instant-alerts/american-international-group-q1-earnings-call-highlights-2026-05-01/",
+          "published": "2026-05-01",
+          "checked": "2026-12-20"
+        }
+      },
+      "play": "Complementary local use cases (complaints/IDR, broker service, finance) alongside group underwriting AI; champion-first via CIO/CTO.",
+      "existing_customer": false,
+      "relationship": {
+        "relationship": "competitor_incumbent",
+        "note": "AIG group uses Palantir and Anthropic for its AIG Assist underwriting tool (AIG Q1 2026 earnings call)",
+        "source": "https://www.marketbeat.com/instant-alerts/american-international-group-q1-earnings-call-highlights-2026-05-01/"
+      },
+      "product_fit": [
+        {
+          "id": "chatgpt-enterprise",
+          "name": "ChatGPT Enterprise",
+          "category": "workspace",
+          "score": 83.5,
+          "primary_use_case": "Company-wide AI assistant for research, writing, analysis and agents, connected to company tools through plugins",
+          "benefits": [
+            "Hours back across every knowledge-work function",
+            "Enterprise controls and data residency in Australia",
+            "One governed tool instead of shadow AI"
+          ],
+          "why": [
+            "serves Claims & complaints, Underwriting, Distribution & broker service",
+            "timely: new exec (2026-12-02)",
+            "the account already uses another AI vendor: position as complementary"
+          ],
+          "hours_in_scope": 49215,
+          "source": "https://openai.com/business/why-openai/enterprises/"
+        },
+        {
+          "id": "frontier",
+          "name": "OpenAI Frontier",
+          "category": "agents",
+          "score": 77.9,
+          "primary_use_case": "Enterprise platform to build, deploy and govern agents across company systems, with forward-deployed engineers (early access)",
+          "benefits": [
+            "Agents in production on systems of record, not just pilots",
+            "OpenAI engineers embedded to reach outcomes"
+          ],
+          "why": [
+            "serves Claims & complaints, Underwriting, Risk, compliance & legal",
+            "timely: new exec (2026-12-02)"
+          ],
+          "hours_in_scope": 37315,
+          "source": "https://www.techtarget.com/searchitoperations/news/366638800/OpenAI-Frontier-AI-agent-platform-targets-enterprises"
+        },
+        {
+          "id": "api-platform",
+          "name": "OpenAI API Platform",
+          "category": "platform",
+          "score": 65.7,
+          "primary_use_case": "Models and agent tooling to build customer-facing and internal applications",
+          "benefits": [
+            "Automate high-volume, document-heavy processes",
+            "Australian data residency for regulated workloads"
+          ],
+          "why": [
+            "serves Claims & complaints, Underwriting",
+            "timely: ai strategy (2026-04-01)"
+          ],
+          "hours_in_scope": 32725,
+          "source": "https://openai.com/business/why-openai/enterprises/"
+        },
+        {
+          "id": "codex",
+          "name": "Codex",
+          "category": "coding",
+          "score": 60.4,
+          "primary_use_case": "Agentic software engineering: build features, fix bugs, modernise legacy code; job plug-ins extend it to analytics and other work",
+          "benefits": [
+            "Engineering throughput without adding headcount",
+            "Faster legacy modernisation and integration work"
+          ],
+          "why": [
+            "serves Technology",
+            "timely: hiring (2026-12-19)"
+          ],
+          "hours_in_scope": 6800,
+          "source": "https://openai.com/index/next-phase-of-enterprise-ai"
+        }
+      ],
+      "fit": 78,
+      "buy_likelihood": 63.8,
+      "engagement": 58.2,
+      "momentum": 77.9,
+      "pain": 67.2,
+      "disruption": 50.4,
+      "timing": 46.6,
+      "phase": "Accumulate",
+      "budget": "next budget window 2027-09-01; interactions +0.4 timing",
+      "timing_adj": 0.4,
+      "entry_point": "2027-01-22",
+      "action": "Window predicted to open 2027-01-22: prepare the business case and warm introductions before then. Warm up the technical champion and line up a referral. Re-check weekly.",
+      "public_view": {
+        "phase": "Accumulate",
+        "timing": 46.5,
+        "buy_likelihood": 61.2,
+        "entry_point": "2027-01-22",
+        "momentum": 78.5,
+        "pain": 67.2,
+        "disruption": 50.4
+      },
+      "signals": [
+        {
+          "date": "2026-12-19",
+          "type": "hiring",
+          "headline": "AIG listed 176 U.S. openings, with new claims and underwriting roles posted",
+          "source": "https://donutapply.com/companies/aig/",
+          "checked": "2026-12-20",
+          "upcoming": false
+        },
+        {
+          "date": "2026-12-02",
+          "type": "new_exec",
+          "headline": "Rob Hands appointed CEO of AIG Australia (fourth Australian CEO in two years)",
+          "source": "https://www.reinsurancene.ws/aig-names-rob-hands-as-ceo-of-australia/",
+          "checked": "2026-12-20",
+          "upcoming": false
+        },
+        {
+          "date": "2026-11-26",
+          "type": "regulator_action",
+          "headline": "ASIC starts civil penalty proceedings over alleged complaints-handling failures",
+          "source": "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-294mr-asic-sues-aig-over-alleged-complaints-handling-failures-that-left-some-customers-waiting-months-for-answers",
+          "checked": "2026-12-20",
+          "upcoming": false
+        },
+        {
+          "date": "2026-11-05",
+          "type": "earnings_up",
+          "headline": "Parent Q3 2026 net income up 63% year on year to US$844m",
+          "source": "https://www.reinsurancene.ws/aig-names-rob-hands-as-ceo-of-australia/",
+          "checked": "2026-12-20",
+          "upcoming": false
+        },
+        {
+          "date": "2026-09-03",
+          "type": "hiring",
+          "headline": "Continued senior underwriting hires in Australia (e.g. professional indemnity, Melbourne)",
+          "source": "https://insuranceasianews.com/companies_category/aig/",
+          "checked": "2026-12-20",
+          "upcoming": false
+        },
+        {
+          "date": "2026-05-01",
+          "type": "ai_vendor_chosen",
+          "headline": "Parent scales AIG Assist with Palantir and Anthropic: ~30% more quotes, 55% faster quoting",
+          "source": "https://www.marketbeat.com/instant-alerts/american-international-group-q1-earnings-call-highlights-2026-05-01/",
+          "checked": "2026-12-20",
+          "upcoming": false
+        },
+        {
+          "date": "2026-04-01",
+          "type": "ai_strategy",
+          "headline": "Group CEO letter commits to accelerating AI, including agentic AI",
+          "source": "https://www.reinsurancene.ws/aig-ceo-doubles-down-on-ai-strategy-amid-complex-risk-landscape/",
+          "checked": "2026-12-20",
+          "upcoming": false
+        },
+        {
+          "date": "2026-03-03",
+          "type": "efficiency_target",
+          "headline": "Group targets expense ratio below 30% by 2027, using AI agents to cut underwriting cycle times",
+          "source": "https://finviz.com/news/327880/american-international-group-aig-posts-51-income-surge-in-q4-driven-by-strong-underwriting-results",
+          "checked": "2026-12-20",
+          "upcoming": false
+        }
+      ],
+      "departments": [
+        {
+          "name": "Claims & complaints",
+          "headcount": 70,
+          "use_case": "Complaint triage, response drafting and IDR tracking",
+          "task_share": 0.35,
+          "automatable": 0.4,
+          "basis": "estimate",
+          "basis_note": "Split of the reported 341 staff (IBISWorld, 2024) is an estimate",
+          "hours_saved": 16660,
+          "fte_equiv": 9.8
+        },
+        {
+          "name": "Underwriting",
+          "headcount": 90,
+          "use_case": "Submission intake and broker email summarisation",
+          "task_share": 0.3,
+          "automatable": 0.35,
+          "basis": "estimate",
+          "basis_note": "Split of the reported 341 staff (IBISWorld, 2024) is an estimate",
+          "hours_saved": 16065,
+          "fte_equiv": 9.4
+        },
+        {
+          "name": "Distribution & broker service",
+          "headcount": 50,
+          "use_case": "Broker query answers and quote follow-up",
+          "task_share": 0.25,
+          "automatable": 0.35,
+          "basis": "estimate",
+          "basis_note": "Split of the reported 341 staff (IBISWorld, 2024) is an estimate",
+          "hours_saved": 7438,
+          "fte_equiv": 4.4
+        },
+        {
+          "name": "Finance & actuarial",
+          "headcount": 35,
+          "use_case": "Reporting packs, reconciliations, variance commentary",
+          "task_share": 0.25,
+          "automatable": 0.3,
+          "basis": "estimate",
+          "basis_note": "Split of the reported 341 staff (IBISWorld, 2024) is an estimate",
+          "hours_saved": 4462,
+          "fte_equiv": 2.6
+        },
+        {
+          "name": "Risk, compliance & legal",
+          "headcount": 30,
+          "use_case": "Regulatory responses, policy Q&A, breach reporting",
+          "task_share": 0.3,
+          "automatable": 0.3,
+          "basis": "estimate",
+          "basis_note": "Split of the reported 341 staff (IBISWorld, 2024) is an estimate",
+          "hours_saved": 4590,
+          "fte_equiv": 2.7
+        },
+        {
+          "name": "Technology",
+          "headcount": 40,
+          "use_case": "Codex on legacy integrations and test coverage",
+          "task_share": 0.4,
+          "automatable": 0.25,
+          "basis": "estimate",
+          "basis_note": "Split of the reported 341 staff (IBISWorld, 2024) is an estimate",
+          "hours_saved": 6800,
+          "fte_equiv": 4.0
+        }
+      ],
+      "hours_saved_total": 56015,
+      "stakeholders": [
+        {
+          "role": "CEO",
+          "title": "Chief Executive Officer, AIG Australia",
+          "name": "Rob Hands",
+          "name_status": "confirmed",
+          "source": "https://www.reinsurancene.ws/aig-names-rob-hands-as-ceo-of-australia/",
+          "interest": 0.6,
+          "activity": {
+            "linkedin": "medium",
+            "company_news": "high",
+            "talks_podcasts": "low",
+            "newsletter_blog": "unknown",
+            "github": "n/a"
+          },
+          "source_published": "2026-12-02",
+          "checked": "2026-12-20",
+          "fit": {
+            "lead_product": "ChatGPT Enterprise",
+            "lead_product_id": "chatgpt-enterprise",
+            "benefit": "Hours back across every knowledge-work function",
+            "cares_about": [
+              "Visible wins in the first 100 days",
+              "Growth without adding headcount",
+              "Customer and regulator experience"
+            ],
+            "metric": "Revenue growth, cost-to-serve, customer outcomes",
+            "proof_points": [
+              "Public ANZ references such as Commonwealth Bank, Canva and Air New Zealand"
+            ],
+            "teach": "Most AI programmes stall at pilots because they're run as IT projects. The ones that move the P&L pick two or three workflows the CEO owns and measure them in the first 100 days.",
+            "take_control": "Propose a 30-minute session to agree the two workflows and the 100-day measure, with the CFO in the room."
+          },
+          "learned_interest": null,
+          "do_not_contact": false,
+          "touches": 0,
+          "activity_score": 40,
+          "best_channel": "company_news",
+          "triggers": [
+            {
+              "date": "2026-12-02",
+              "type": "new_exec",
+              "headline": "Rob Hands appointed CEO of AIG Australia (fourth Australian CEO in two years)",
+              "source": "https://www.reinsurancene.ws/aig-names-rob-hands-as-ceo-of-australia/",
+              "checked": "2026-12-20"
+            },
+            {
+              "date": "2026-11-26",
+              "type": "regulator_action",
+              "headline": "ASIC starts civil penalty proceedings over alleged complaints-handling failures",
+              "source": "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-294mr-asic-sues-aig-over-alleged-complaints-handling-failures-that-left-some-customers-waiting-months-for-answers",
+              "checked": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "role": "CFO",
+          "title": "CFO, Australia",
+          "name": null,
+          "name_status": "unconfirmed",
+          "source": "https://www.insurancenews.com.au/corporate/aig-announces-new-cfo-australia",
+          "interest": 0.55,
+          "activity": {
+            "linkedin": "low",
+            "company_news": "low",
+            "talks_podcasts": "low",
+            "newsletter_blog": "unknown",
+            "github": "n/a"
+          },
+          "last_known": "Tibor Nagy (named AIG Australia CFO in Oct 2019)",
+          "source_published": "2019-10-14",
+          "checked": "2026-12-20",
+          "fit": {
+            "lead_product": "ChatGPT Enterprise",
+            "lead_product_id": "chatgpt-enterprise",
+            "benefit": "Hours back across every knowledge-work function",
+            "cares_about": [
+              "Cost-to-serve and expense ratio",
+              "Measurable payback inside the financial year",
+              "Avoiding remediation headcount"
+            ],
+            "metric": "Opex, payback period, FTE capacity released",
+            "proof_points": [
+              "Seat-based ChatGPT Enterprise plus usage-based API: start small, scale on proven value"
+            ],
+            "teach": "The real cost of the status quo isn't the licence you'd buy, it's the hours you keep paying for work a model could draft. Measure it in hours and payback, not seats.",
+            "take_control": "Offer to build the payback model on one finance or operations team, using their own volumes, before any commercial discussion."
+          },
+          "learned_interest": null,
+          "do_not_contact": false,
+          "touches": 0,
+          "activity_score": 20,
+          "best_channel": "linkedin",
+          "triggers": []
+        },
+        {
+          "role": "CIO / CTO",
+          "title": "EVP & Chief Information Officer, AIG group (AIG publishes no ANZ technology head)",
+          "name": "Roshan Navagamuwa",
+          "name_status": "confirmed",
+          "source": "https://www.aig.com/home/about/leadership-and-governance/roshan-navagamuwa",
+          "interest": 0.7,
+          "activity": {
+            "linkedin": "unknown",
+            "company_news": "unknown",
+            "talks_podcasts": "unknown",
+            "newsletter_blog": "unknown",
+            "github": "unknown"
+          },
+          "source_published": null,
+          "checked": "2026-12-20",
+          "fit": {
+            "lead_product": "Codex",
+            "lead_product_id": "codex",
+            "benefit": "Engineering throughput without adding headcount",
+            "cares_about": [
+              "Fits the existing stack and identity provider",
+              "Engineering throughput and legacy modernisation",
+              "No new shadow-AI sprawl"
+            ],
+            "metric": "Delivery velocity, platform consolidation, security posture",
+            "proof_points": [
+              "SSO, SCIM and admin controls",
+              "Available through cloud partners",
+              "Codex for legacy modernisation"
+            ],
+            "teach": "Shadow AI is already in the building. The choice isn't whether staff use AI but whether it runs on governed, identity-managed tools you can see.",
+            "take_control": "Propose a scoped technical pilot with SSO, logging and an agreed success measure, owned by the platform team."
+          },
+          "learned_interest": null,
+          "do_not_contact": false,
+          "touches": 0,
+          "activity_score": 0,
+          "best_channel": null,
+          "triggers": [
+            {
+              "date": "2026-12-19",
+              "type": "hiring",
+              "headline": "AIG listed 176 U.S. openings, with new claims and underwriting roles posted",
+              "source": "https://donutapply.com/companies/aig/",
+              "checked": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "role": "Chief Risk Officer",
+          "title": "Chief Risk Officer, Australia",
+          "name": null,
+          "name_status": "unconfirmed",
+          "source": "https://insurancenews.com.au/the-professional/aig-names-new-risk-chief",
+          "interest": 0.5,
+          "activity": {
+            "linkedin": "low",
+            "company_news": "low",
+            "talks_podcasts": "low",
+            "newsletter_blog": "unknown",
+            "github": "n/a"
+          },
+          "last_known": "Antony Jarvis (named AIG Australia CRO in May 2020)",
+          "source_published": "2020-05-11",
+          "checked": "2026-12-20",
+          "fit": {
+            "lead_product": "ChatGPT Enterprise",
+            "lead_product_id": "chatgpt-enterprise",
+            "benefit": "Hours back across every knowledge-work function",
+            "cares_about": [
+              "Regulatory obligations and evidence for the regulator",
+              "Model risk and auditability",
+              "Remediation programs that actually close"
+            ],
+            "metric": "Open findings, complaint resolution times, control effectiveness",
+            "proof_points": [
+              "ISO/IEC 42001 AI management system",
+              "SOC 2 Type 2",
+              "Australian data residency"
+            ],
+            "teach": "Banning AI moves the risk somewhere you can't see it. A governed rollout gives you the evidence trail a regulator will ask for.",
+            "take_control": "Offer the controls pack (certifications, data residency, audit logging) and a review session before any pilot is scoped."
+          },
+          "learned_interest": null,
+          "do_not_contact": false,
+          "touches": 0,
+          "activity_score": 20,
+          "best_channel": "linkedin",
+          "triggers": [
+            {
+              "date": "2026-11-26",
+              "type": "regulator_action",
+              "headline": "ASIC starts civil penalty proceedings over alleged complaints-handling failures",
+              "source": "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-294mr-asic-sues-aig-over-alleged-complaints-handling-failures-that-left-some-customers-waiting-months-for-answers",
+              "checked": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "role": "CISO",
+          "title": "Chief Information Security Officer (no ANZ or group CISO name published)",
+          "name": null,
+          "name_status": "not published",
+          "source": null,
+          "interest": 0.5,
+          "activity": {
+            "linkedin": "unknown",
+            "company_news": "low",
+            "talks_podcasts": "unknown",
+            "newsletter_blog": "unknown",
+            "github": "n/a"
+          },
+          "source_published": null,
+          "checked": "2026-12-20",
+          "fit": {
+            "lead_product": "ChatGPT Enterprise",
+            "lead_product_id": "chatgpt-enterprise",
+            "benefit": "Hours back across every knowledge-work function",
+            "cares_about": [
+              "Certified controls: ISO 27001, ISO 42001, SOC 2",
+              "Data residency and no training on company data",
+              "Identity (SSO/SCIM), audit logs and governing shadow AI",
+              "Faster security operations and code review"
+            ],
+            "metric": "Risk accepted vs mitigated, audit findings, time to remediate",
+            "proof_points": [
+              "ISO/IEC 27001:2022 with 27017/27018/27701",
+              "ISO/IEC 42001:2023",
+              "SOC 2 Type 2 and SOC 3, CSA STAR",
+              "Australian data residency for Enterprise and API"
+            ],
+            "teach": "Unmanaged AI use is a data-loss path today; an enterprise tool with no training on your data and admin controls closes it.",
+            "take_control": "Offer a security review with the certifications and admin controls, ahead of the business case reaching their desk."
+          },
+          "learned_interest": null,
+          "do_not_contact": false,
+          "touches": 0,
+          "activity_score": 7,
+          "best_channel": "company_news",
+          "triggers": [
+            {
+              "date": "2026-11-26",
+              "type": "regulator_action",
+              "headline": "ASIC starts civil penalty proceedings over alleged complaints-handling failures",
+              "source": "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-294mr-asic-sues-aig-over-alleged-complaints-handling-failures-that-left-some-customers-waiting-months-for-answers",
+              "checked": "2026-12-20"
+            }
+          ]
+        }
+      ],
+      "draft_queue": [
+        {
+          "role": "CEO",
+          "signal": "Rob Hands appointed CEO of AIG Australia (fourth Australian CEO in two years)",
+          "date": "2026-12-02"
+        },
+        {
+          "role": "CEO",
+          "signal": "ASIC starts civil penalty proceedings over alleged complaints-handling failures",
+          "date": "2026-11-26"
+        },
+        {
+          "role": "CIO / CTO",
+          "signal": "AIG listed 176 U.S. openings, with new claims and underwriting roles posted",
+          "date": "2026-12-19"
+        },
+        {
+          "role": "Chief Risk Officer",
+          "signal": "ASIC starts civil penalty proceedings over alleged complaints-handling failures",
+          "date": "2026-11-26"
+        },
+        {
+          "role": "CISO",
+          "signal": "ASIC starts civil penalty proceedings over alleged complaints-handling failures",
+          "date": "2026-11-26"
+        }
+      ],
+      "interactions": [
+        {
+          "date": "2026-12-09",
+          "type": "positive reply",
+          "with": "CIO / CTO",
+          "channel": "linkedin",
+          "summary": "[SAMPLE] Interested in a claims-notes pilot that sits beside the group tooling"
+        },
+        {
+          "date": "2026-12-03",
+          "type": "outreach sent",
+          "with": "CIO / CTO",
+          "channel": "linkedin",
+          "summary": "[SAMPLE] Complementary use case for claims operations"
+        },
+        {
+          "date": "2026-11-22",
+          "type": "objection incumbent",
+          "with": "Chief Risk Officer",
+          "channel": "email",
+          "summary": "[SAMPLE] Group already standardised on another vendor for underwriting"
+        },
+        {
+          "date": "2026-11-18",
+          "type": "outreach sent",
+          "with": "Chief Risk Officer",
+          "channel": "email",
+          "summary": "[SAMPLE] Regulatory remediation angle"
+        }
+      ],
+      "crm": {
+        "account": "AIG Australia Limited",
+        "stage": "Qualification",
+        "amount_aud": 180000.0,
+        "owner_sdr": "SDR A",
+        "owner_ae": "AE 1",
+        "next_step": "Scope a claims-notes pilot that complements group tooling",
+        "next_step_due": "2026-12-29",
+        "last_updated": "2026-12-09",
+        "note": "[SAMPLE] Incumbent objection logged at group level",
+        "m_metrics": "",
+        "m_economic_buyer": "",
+        "m_decision_criteria": "",
+        "m_decision_process": "",
+        "m_paper_process": "",
+        "m_pain": "[SAMPLE] Claims-notes backlog during complaints remediation",
+        "m_champion": "[SAMPLE] CIO / CTO replied positively to the claims-notes pilot idea",
+        "m_competition": "[SAMPLE] Group-standard underwriting vendor; pitch as complementary"
+      },
+      "meddpicc": {
+        "items": [
+          {
+            "key": "metrics",
+            "letter": "M",
+            "label": "Metrics",
+            "means": "The measurable outcome the buyer will judge the purchase on",
+            "public": "~56,015 hours a year across modelled functions (estimate); test against the buyer's own KPI",
+            "internal": null,
+            "status": "hypothesis"
+          },
+          {
+            "key": "economic_buyer",
+            "letter": "E",
+            "label": "Economic buyer",
+            "means": "The person who can release the budget",
+            "public": "Likely the CEO (Rob Hands), based on deal size and role",
+            "internal": null,
+            "status": "hypothesis"
+          },
+          {
+            "key": "decision_criteria",
+            "letter": "D",
+            "label": "Decision criteria",
+            "means": "What the options will be compared on",
+            "public": "Visible wins in the first 100 days; Cost-to-serve and expense ratio; Fits the existing stack and identity provider",
+            "internal": null,
+            "status": "hypothesis"
+          },
+          {
+            "key": "decision_process",
+            "letter": "D",
+            "label": "Decision process",
+            "means": "The steps and people between interest and a yes",
+            "public": "Typical path (estimate): CIO / CTO pilot, then security and risk review, then a business case to the CEO; confirm who signs and by when",
+            "internal": null,
+            "status": "hypothesis"
+          },
+          {
+            "key": "paper_process",
+            "letter": "P",
+            "label": "Paper process",
+            "means": "Procurement, legal, security review and contract path",
+            "public": "Expect a security and risk review led by the Chief Risk Officer; regulated industry",
+            "internal": null,
+            "status": "hypothesis"
+          },
+          {
+            "key": "pain",
+            "letter": "I",
+            "label": "Identify pain",
+            "means": "The business problem, and the cost of leaving it alone",
+            "public": "ASIC starts civil penalty proceedings over alleged complaints-handling failures (2026-11-26)",
+            "internal": "[SAMPLE] Claims-notes backlog during complaints remediation",
+            "status": "confirmed"
+          },
+          {
+            "key": "champion",
+            "letter": "C",
+            "label": "Champion",
+            "means": "An insider with influence who sells for you when you're not in the room",
+            "public": "Candidate: CIO / CTO (Roshan Navagamuwa), who owns the technology agenda",
+            "internal": "[SAMPLE] CIO / CTO replied positively to the claims-notes pilot idea",
+            "status": "confirmed"
+          },
+          {
+            "key": "competition",
+            "letter": "C",
+            "label": "Competition",
+            "means": "Who else is in the deal, including 'do nothing' and in-house builds",
+            "public": "AIG group uses Palantir and Anthropic for its AIG Assist underwriting tool (AIG Q1 2026 earnings call)",
+            "internal": "[SAMPLE] Group-standard underwriting vendor; pitch as complementary",
+            "status": "confirmed"
+          }
+        ],
+        "score": 56,
+        "confirmed": 3
+      },
+      "tasks": [
+        {
+          "account": "AIG Australia Limited",
+          "slug": "aig-australia",
+          "role": null,
+          "source": "internal",
+          "urgency": 72,
+          "task": "Scope a claims-notes pilot that complements group tooling",
+          "why": "CRM next step (Qualification) due 2026-12-29.",
+          "priority": 62.7,
+          "owner": "AE 1"
+        },
+        {
+          "account": "AIG Australia Limited",
+          "slug": "aig-australia",
+          "role": null,
+          "source": "internal",
+          "urgency": 62,
+          "task": "Qualify: confirm the economic buyer",
+          "why": "MEDDPICC gap on an open Qualification opportunity. Public hypothesis: Likely the CEO, based on deal size and role",
+          "priority": 57.7,
+          "owner": "AE 1"
+        },
+        {
+          "account": "AIG Australia Limited",
+          "slug": "aig-australia",
+          "role": null,
+          "urgency": 60,
+          "source": "public",
+          "task": "Line up a warm introduction and the business case",
+          "why": "Window predicted to open 2027-01-22.",
+          "priority": 56.7,
+          "owner": "SDR A"
+        },
+        {
+          "account": "AIG Australia Limited",
+          "slug": "aig-australia",
+          "role": null,
+          "source": "internal",
+          "urgency": 59,
+          "task": "Qualify: confirm the metrics",
+          "why": "MEDDPICC gap on an open Qualification opportunity. Public hypothesis: ~56,015 hours a year across modelled functions (estimate); test against the buyer's own KPI",
+          "priority": 56.2,
+          "owner": "AE 1"
+        },
+        {
+          "account": "AIG Australia Limited",
+          "slug": "aig-australia",
+          "role": "CEO",
+          "urgency": 55,
+          "source": "public",
+          "task": "Draft a trigger email to the CEO",
+          "why": "Fresh signal 2026-12-02: Rob Hands appointed CEO of AIG Australia (fourth Australian CEO in two years)",
+          "priority": 54.2,
+          "owner": "SDR A"
+        },
+        {
+          "account": "AIG Australia Limited",
+          "slug": "aig-australia",
+          "role": "CIO / CTO",
+          "urgency": 55,
+          "source": "public",
+          "task": "Draft a trigger email to the CIO / CTO",
+          "why": "Fresh signal 2026-12-19: AIG listed 176 U.S. openings, with new claims and underwriting roles posted",
+          "priority": 54.2,
+          "owner": "SDR A"
+        },
+        {
+          "account": "AIG Australia Limited",
+          "slug": "aig-australia",
+          "role": "Chief Risk Officer",
+          "urgency": 55,
+          "source": "public",
+          "task": "Draft a trigger email to the Chief Risk Officer",
+          "why": "Fresh signal 2026-11-26: ASIC starts civil penalty proceedings over alleged complaints-handling failures",
+          "priority": 54.2,
+          "owner": "SDR A"
+        },
+        {
+          "account": "AIG Australia Limited",
+          "slug": "aig-australia",
+          "role": "CISO",
+          "urgency": 55,
+          "source": "public",
+          "task": "Draft a trigger email to the CISO",
+          "why": "Fresh signal 2026-11-26: ASIC starts civil penalty proceedings over alleged complaints-handling failures",
+          "priority": 54.2,
+          "owner": "SDR A"
+        }
+      ]
+    },
+    {
       "slug": "qbe-insurance-group",
       "name": "QBE Insurance Group Limited",
       "demo": false,
@@ -9677,7 +9677,7 @@
           "id": "frontier",
           "name": "OpenAI Frontier",
           "category": "agents",
-          "score": 89.0,
+          "score": 88.9,
           "primary_use_case": "Enterprise platform to build, deploy and govern agents across company systems, with forward-deployed engineers (early access)",
           "benefits": [
             "Agents in production on systems of record, not just pilots",
@@ -9694,7 +9694,7 @@
           "id": "chatgpt-enterprise",
           "name": "ChatGPT Enterprise",
           "category": "workspace",
-          "score": 87.5,
+          "score": 87.4,
           "primary_use_case": "Company-wide AI assistant for research, writing, analysis and agents, connected to company tools through plugins",
           "benefits": [
             "Hours back across every knowledge-work function",
@@ -9712,7 +9712,7 @@
           "id": "api-platform",
           "name": "OpenAI API Platform",
           "category": "platform",
-          "score": 80.6,
+          "score": 80.5,
           "primary_use_case": "Models and agent tooling to build customer-facing and internal applications",
           "benefits": [
             "Automate high-volume, document-heavy processes",
@@ -9729,7 +9729,7 @@
           "id": "chatgpt-business",
           "name": "ChatGPT Business",
           "category": "workspace",
-          "score": 51.0,
+          "score": 50.9,
           "primary_use_case": "Self-serve workspace for a team or division: a low-friction pilot before an enterprise rollout",
           "benefits": [
             "Start a pilot in days",
@@ -9743,12 +9743,12 @@
         }
       ],
       "fit": 96,
-      "buy_likelihood": 73.2,
+      "buy_likelihood": 73.1,
       "engagement": 30.0,
-      "momentum": 78.6,
-      "pain": 45.5,
-      "disruption": 33.5,
-      "timing": 45.9,
+      "momentum": 78.5,
+      "pain": 45.3,
+      "disruption": 33.1,
+      "timing": 46.0,
       "phase": "Accumulate",
       "budget": "next budget window 2027-09-01",
       "timing_adj": 0.0,
@@ -9756,12 +9756,12 @@
       "action": "Existing OpenAI customer: route through the account team as an expansion play. Warm up the technical champion and line up a referral. Re-check weekly.",
       "public_view": {
         "phase": "Accumulate",
-        "timing": 45.6,
-        "buy_likelihood": 73.1,
+        "timing": 45.8,
+        "buy_likelihood": 73.0,
         "entry_point": null,
-        "momentum": 78.5,
-        "pain": 45.1,
-        "disruption": 33.5
+        "momentum": 78.4,
+        "pain": 45.0,
+        "disruption": 33.1
       },
       "signals": [
         {
@@ -10300,7 +10300,7 @@
           "id": "chatgpt-business",
           "name": "ChatGPT Business",
           "category": "workspace",
-          "score": 66.2,
+          "score": 66.1,
           "primary_use_case": "Self-serve workspace for a team or division: a low-friction pilot before an enterprise rollout",
           "benefits": [
             "Start a pilot in days",
@@ -10349,12 +10349,12 @@
         }
       ],
       "fit": 57,
-      "buy_likelihood": 44.3,
+      "buy_likelihood": 44.2,
       "engagement": 40.3,
-      "momentum": 68.3,
-      "pain": 31.9,
-      "disruption": 12.2,
-      "timing": 43.0,
+      "momentum": 68.1,
+      "pain": 31.7,
+      "disruption": 12.1,
+      "timing": 42.8,
       "phase": "Accumulate",
       "budget": "next budget window 2027-09-01; interactions -3.2 timing",
       "timing_adj": -3.2,
@@ -10362,12 +10362,12 @@
       "action": "Warm up the technical champion and line up a referral. Re-check weekly.",
       "public_view": {
         "phase": "Accumulate",
-        "timing": 48.3,
-        "buy_likelihood": 44.4,
+        "timing": 48.2,
+        "buy_likelihood": 44.2,
         "entry_point": null,
-        "momentum": 70.3,
-        "pain": 34.0,
-        "disruption": 12.2
+        "momentum": 70.1,
+        "pain": 33.8,
+        "disruption": 12.1
       },
       "signals": [
         {
@@ -10692,28 +10692,28 @@
       ],
       "interactions": [
         {
-          "date": "2026-12-21",
+          "date": "2026-12-22",
           "type": "no response (inferred)",
           "with": "CIO / CTO",
           "channel": "linkedin",
           "summary": "[SAMPLE] Second touch"
         },
         {
-          "date": "2026-12-14",
+          "date": "2026-12-15",
           "type": "outreach sent",
           "with": "CIO / CTO",
           "channel": "linkedin",
           "summary": "[SAMPLE] Second touch"
         },
         {
-          "date": "2026-12-07",
+          "date": "2026-12-08",
           "type": "no response (inferred)",
           "with": "CIO / CTO",
           "channel": "email",
           "summary": "[SAMPLE] Integration-period productivity offer"
         },
         {
-          "date": "2026-11-30",
+          "date": "2026-12-01",
           "type": "outreach sent",
           "with": "CIO / CTO",
           "channel": "email",
@@ -10727,8 +10727,8 @@
         "owner_sdr": "SDR C",
         "owner_ae": "AE 2",
         "next_step": "Wait for integration to settle; monitor",
-        "next_step_due": "2027-01-11",
-        "last_updated": "2026-12-14",
+        "next_step_due": "2027-01-12",
+        "last_updated": "2026-12-15",
         "note": "[SAMPLE] Two touches no reply",
         "m_metrics": "",
         "m_economic_buyer": "",
@@ -10823,575 +10823,11 @@
           "slug": "mars-australia",
           "role": "CIO / CTO",
           "task": "Follow up via phone",
-          "why": "No reply 8 days after your linkedin touch on 2026-12-14.",
+          "why": "No reply 8 days after your linkedin touch on 2026-12-15.",
           "urgency": 65,
           "source": "internal",
-          "priority": 54.3,
+          "priority": 54.2,
           "owner": "SDR C"
-        }
-      ]
-    },
-    {
-      "slug": "sonic-healthcare",
-      "name": "Sonic Healthcare Limited",
-      "demo": false,
-      "vertical": "Life sciences",
-      "abn": "24 004 196 909",
-      "abn_source": "https://investors.sonichealthcare.com/FormBuilder/_Resource/_module/T8Ln_c4ibUqyFnnNe9zNRA/docs/Reports/AR/SHL_AnnualReport_2026.pdf",
-      "employees_anz": null,
-      "employees_source": "ANZ employee split not disclosed in FY2026 Annual Report; Sonic Healthcare reported 47,000 employees globally across nine countries and 11 markets.",
-      "revenue_aud": 10867370000,
-      "revenue_note": "FY2026 revenue from operations was A$10.86737 billion for the global group, year ended 30 June 2026; Australia external-customer revenue was A$3.720841 billion.",
-      "hq_australia": "Level 22, Grosvenor Place, 225 George Street, Sydney NSW 2000, Australia",
-      "hq_region": "Australian-listed parent with Australian pathology, radiology, clinical services and support functions; New Zealand is part of the wider Sonic Healthcare group footprint.",
-      "hq_global": "Sydney, New South Wales, Australia",
-      "incumbent_ai": "Publicly named AI/digital platforms include Harrison.ai / Franklin.ai for pathology AI, PathologyWatch digital pathology and AI algorithms, Zscaler zero-trust controls for AI usage, and Microsoft 365 Copilot / Copilot Studio preparation in job postings.",
-      "departments_note": "Departmental headcounts are illustrative splits, not reported figures.",
-      "revenue_source": "https://investors.sonichealthcare.com/FormBuilder/_Resource/_module/T8Ln_c4ibUqyFnnNe9zNRA/docs/Reports/AR/SHL_AnnualReport_2026.pdf",
-      "assumed": [
-        "departments",
-        "employees"
-      ],
-      "play_source": null,
-      "sources": {
-        "abn": {
-          "url": "https://investors.sonichealthcare.com/FormBuilder/_Resource/_module/T8Ln_c4ibUqyFnnNe9zNRA/docs/Reports/AR/SHL_AnnualReport_2026.pdf",
-          "published": null,
-          "checked": "2026-12-20"
-        },
-        "revenue": {
-          "url": "https://investors.sonichealthcare.com/FormBuilder/_Resource/_module/T8Ln_c4ibUqyFnnNe9zNRA/docs/Reports/AR/SHL_AnnualReport_2026.pdf",
-          "published": null,
-          "checked": "2026-12-20"
-        }
-      },
-      "play": "Treat Sonic Healthcare as a Strategic ANZ healthcare account: a Sydney-headquartered global diagnostics group already investing in AI, digital pathology and back-office transformation. Position OpenAI as a governed enterprise AI layer that complements Harrison.ai and Microsoft by landing PHI-safe research, knowledge, admin, contact-centre and software-engineering agents, with Codex for laboratory-information-system and ERP modernisation.",
-      "existing_customer": false,
-      "relationship": {
-        "relationship": "competitor_incumbent",
-        "note": "Publicly named AI/digital platforms include Harrison.ai / Franklin.ai for pathology AI, PathologyWatch digital pathology and AI algorithms, Zscaler zero-trust controls for AI usage, and Microsoft 365 Copilot / Copilot Studio preparation in job postings.",
-        "source": null
-      },
-      "product_fit": [
-        {
-          "id": "frontier",
-          "name": "OpenAI Frontier",
-          "category": "agents",
-          "score": 57.3,
-          "primary_use_case": "Enterprise platform to build, deploy and govern agents across company systems, with forward-deployed engineers (early access)",
-          "benefits": [
-            "Agents in production on systems of record, not just pilots",
-            "OpenAI engineers embedded to reach outcomes"
-          ],
-          "why": [
-            "serves Patient access, contact centre and administration (estimate)",
-            "timely: new exec (2026-11-19)"
-          ],
-          "hours_in_scope": 114920,
-          "source": "https://www.techtarget.com/searchitoperations/news/366638800/OpenAI-Frontier-AI-agent-platform-targets-enterprises"
-        },
-        {
-          "id": "chatgpt-enterprise",
-          "name": "ChatGPT Enterprise",
-          "category": "workspace",
-          "score": 51.5,
-          "primary_use_case": "Company-wide AI assistant for research, writing, analysis and agents, connected to company tools through plugins",
-          "benefits": [
-            "Hours back across every knowledge-work function",
-            "Enterprise controls and data residency in Australia",
-            "One governed tool instead of shadow AI"
-          ],
-          "why": [
-            "serves Sonic Clinical Services, GP and occupational-health operations (estimate), Finance, procurement, HR and corporate shared services (estimate)",
-            "timely: new exec (2026-11-19)",
-            "the account already uses another AI vendor: position as complementary"
-          ],
-          "hours_in_scope": 294984,
-          "source": "https://openai.com/business/why-openai/enterprises/"
-        },
-        {
-          "id": "api-platform",
-          "name": "OpenAI API Platform",
-          "category": "platform",
-          "score": 49.0,
-          "primary_use_case": "Models and agent tooling to build customer-facing and internal applications",
-          "benefits": [
-            "Automate high-volume, document-heavy processes",
-            "Australian data residency for regulated workloads"
-          ],
-          "why": [
-            "serves Patient access, contact centre and administration (estimate)",
-            "timely: ai strategy (2026-08-20)"
-          ],
-          "hours_in_scope": 114920,
-          "source": "https://openai.com/business/why-openai/enterprises/"
-        },
-        {
-          "id": "codex",
-          "name": "Codex",
-          "category": "coding",
-          "score": 48.2,
-          "primary_use_case": "Agentic software engineering: build features, fix bugs, modernise legacy code; job plug-ins extend it to analytics and other work",
-          "benefits": [
-            "Engineering throughput without adding headcount",
-            "Faster legacy modernisation and integration work"
-          ],
-          "why": [
-            "serves IT, digital, data and cyber (estimate)",
-            "timely: ai strategy (2026-08-20)"
-          ],
-          "hours_in_scope": 56304,
-          "source": "https://openai.com/index/next-phase-of-enterprise-ai"
-        }
-      ],
-      "fit": 96,
-      "buy_likelihood": 59.8,
-      "engagement": 30.0,
-      "momentum": 75.7,
-      "pain": 33.5,
-      "disruption": 38.5,
-      "timing": 42.3,
-      "phase": "Accumulate",
-      "budget": "budget window opens 2027-02-01",
-      "timing_adj": 0.0,
-      "entry_point": "2027-02-02",
-      "action": "Window predicted to open 2027-02-02: prepare the business case and warm introductions before then. Warm up the technical champion and line up a referral. Re-check weekly.",
-      "public_view": {
-        "phase": "Accumulate",
-        "timing": 42.1,
-        "buy_likelihood": 59.7,
-        "entry_point": "2027-02-02",
-        "momentum": 75.3,
-        "pain": 33.5,
-        "disruption": 38.5
-      },
-      "signals": [
-        {
-          "date": "2026-11-19",
-          "type": "growth_guidance",
-          "headline": "AGM reaffirmed FY2027 EBITDA guidance of A$1.95bn-A$2.03bn; Australian Pathology YTD organic growth 6%.",
-          "source": "https://investors.sonichealthcare.com/DownloadFile.axd?file=%2FReport%2FComNews%2F20261119%2F03163646.pdf",
-          "checked": "2026-12-20",
-          "upcoming": false
-        },
-        {
-          "date": "2026-11-19",
-          "type": "new_exec",
-          "headline": "New global leadership roles named Chief Digital, Data and Information Officer and Chief People Officer.",
-          "source": "https://investors.sonichealthcare.com/DownloadFile.axd?file=%2FReport%2FComNews%2F20261119%2F03163646.pdf",
-          "checked": "2026-12-20",
-          "upcoming": false
-        },
-        {
-          "date": "2026-08-20",
-          "type": "earnings_up",
-          "headline": "FY2026 revenue rose 13%; underlying net profit rose 17%; EBITDA guidance achieved.",
-          "source": "https://investors.sonichealthcare.com/DownloadFile.axd?file=%2FReport%2FComNews%2F20260820%2F03123459.pdf",
-          "checked": "2026-12-20",
-          "upcoming": false
-        },
-        {
-          "date": "2026-08-20",
-          "type": "ai_strategy",
-          "headline": "Digital and AI transformation began with global infrastructure modernisation and about A$30m annual investment for three years.",
-          "source": "https://investors.sonichealthcare.com/DownloadFile.axd?file=%2FReport%2FComNews%2F20260820%2F03123463.pdf",
-          "checked": "2026-12-20",
-          "upcoming": false
-        },
-        {
-          "date": "2026-08-20",
-          "type": "ma_integration",
-          "headline": "LADR integration proceeded successfully, with extensive sales, logistics, IT and finance integration and further synergies expected.",
-          "source": "https://investors.sonichealthcare.com/FormBuilder/_Resource/_module/T8Ln_c4ibUqyFnnNe9zNRA/docs/Reports/AR/SHL_AnnualReport_2026.pdf",
-          "checked": "2026-12-20",
-          "upcoming": false
-        },
-        {
-          "date": "2026-04-22",
-          "type": "ai_vendor_chosen",
-          "headline": "Zscaler case study says Sonic moved from unmanaged to secured AI usage using zero trust.",
-          "source": "https://www.zscaler.com/kr/blogs/customer-stories/sonic-healthcare-balances-ai-opportunities-and-cybersecurity-zero-trust",
-          "checked": "2026-12-20",
-          "upcoming": false
-        },
-        {
-          "date": "2026-02-19",
-          "type": "earnings_up",
-          "headline": "H1 revenue rose 17% and net profit 11%; FY2026 EBITDA guidance maintained.",
-          "source": "https://investors.sonichealthcare.com/DownloadFile.axd?file=%2FReport%2FComNews%2F20260219%2F03058289.pdf",
-          "checked": "2026-12-20",
-          "upcoming": false
-        }
-      ],
-      "departments": [
-        {
-          "name": "Australian Pathology labs and collection centres (estimate)",
-          "headcount": 9000,
-          "use_case": "Draft and review lab SOPs, referral guidance, specialist-test explanations and internal knowledge answers for scientists, pathologists and collection staff.",
-          "task_share": 0.42,
-          "automatable": 0.34,
-          "hours_saved": 2184840,
-          "fte_equiv": 1285.2
-        },
-        {
-          "name": "Radiology operations (estimate)",
-          "headcount": 2500,
-          "use_case": "Referral triage support, radiology workflow summaries, patient preparation instructions and report-quality assistance under clinician review.",
-          "task_share": 0.14,
-          "automatable": 0.28,
-          "hours_saved": 166600,
-          "fte_equiv": 98.0
-        },
-        {
-          "name": "Sonic Clinical Services, GP and occupational-health operations (estimate)",
-          "headcount": 2200,
-          "use_case": "Clinical-admin copilots for appointment preparation, policy Q&A, patient messaging drafts and occupational-health documentation.",
-          "task_share": 0.13,
-          "automatable": 0.36,
-          "hours_saved": 175032,
-          "fte_equiv": 103.0
-        },
-        {
-          "name": "Patient access, contact centre and administration (estimate)",
-          "headcount": 1300,
-          "use_case": "Agent assist for test information, location routing, billing questions, specimen collection instructions and escalation summaries.",
-          "task_share": 0.1,
-          "automatable": 0.52,
-          "hours_saved": 114920,
-          "fte_equiv": 67.6
-        },
-        {
-          "name": "IT, digital, data and cyber (estimate)",
-          "headcount": 800,
-          "use_case": "Codex for legacy LIS, ERP and integration work; secure RAG patterns; AI governance evaluations; incident and change-management summaries.",
-          "task_share": 0.09,
-          "automatable": 0.46,
-          "hours_saved": 56304,
-          "fte_equiv": 33.1
-        },
-        {
-          "name": "Finance, procurement, HR and corporate shared services (estimate)",
-          "headcount": 1200,
-          "use_case": "Back-office agents for procurement analysis, invoice exception narratives, policy Q&A, HR knowledge, board-pack drafting and transformation PMO reporting.",
-          "task_share": 0.12,
-          "automatable": 0.49,
-          "hours_saved": 119952,
-          "fte_equiv": 70.6
-        }
-      ],
-      "hours_saved_total": 2817648,
-      "stakeholders": [
-        {
-          "role": "CEO",
-          "title": "CEO and Managing Director",
-          "name": "Dr Jim Newcombe",
-          "name_status": "confirmed",
-          "source": "https://investors.sonichealthcare.com/investors/?page=directors",
-          "interest": 0.86,
-          "activity": {
-            "linkedin": "unknown",
-            "company_news": "high",
-            "talks_podcasts": "medium",
-            "newsletter_blog": "low",
-            "github": "n/a"
-          },
-          "source_published": null,
-          "checked": "2026-12-20",
-          "fit": {
-            "lead_product": "ChatGPT Enterprise",
-            "lead_product_id": "chatgpt-enterprise",
-            "benefit": "Hours back across every knowledge-work function",
-            "cares_about": [
-              "Visible wins in the first 100 days",
-              "Growth without adding headcount",
-              "Customer and regulator experience"
-            ],
-            "metric": "Revenue growth, cost-to-serve, customer outcomes",
-            "proof_points": [
-              "Public ANZ references such as Commonwealth Bank, Canva and Air New Zealand"
-            ],
-            "teach": "Most AI programmes stall at pilots because they're run as IT projects. The ones that move the P&L pick two or three workflows the CEO owns and measure them in the first 100 days.",
-            "take_control": "Propose a 30-minute session to agree the two workflows and the 100-day measure, with the CFO in the room."
-          },
-          "learned_interest": null,
-          "do_not_contact": false,
-          "touches": 0,
-          "activity_score": 40,
-          "best_channel": "company_news",
-          "triggers": [
-            {
-              "date": "2026-11-19",
-              "type": "new_exec",
-              "headline": "New global leadership roles named Chief Digital, Data and Information Officer and Chief People Officer.",
-              "source": "https://investors.sonichealthcare.com/DownloadFile.axd?file=%2FReport%2FComNews%2F20261119%2F03163646.pdf",
-              "checked": "2026-12-20"
-            }
-          ]
-        },
-        {
-          "role": "CFO",
-          "title": "CFO and Finance Director",
-          "name": "Christopher Wilks",
-          "name_status": "confirmed",
-          "source": "https://investors.sonichealthcare.com/investors/?page=directors",
-          "interest": 0.72,
-          "activity": {
-            "linkedin": "unknown",
-            "company_news": "medium",
-            "talks_podcasts": "low",
-            "newsletter_blog": "low",
-            "github": "n/a"
-          },
-          "source_published": null,
-          "checked": "2026-12-20",
-          "fit": {
-            "lead_product": "ChatGPT Enterprise",
-            "lead_product_id": "chatgpt-enterprise",
-            "benefit": "Hours back across every knowledge-work function",
-            "cares_about": [
-              "Cost-to-serve and expense ratio",
-              "Measurable payback inside the financial year",
-              "Avoiding remediation headcount"
-            ],
-            "metric": "Opex, payback period, FTE capacity released",
-            "proof_points": [
-              "Seat-based ChatGPT Enterprise plus usage-based API: start small, scale on proven value"
-            ],
-            "teach": "The real cost of the status quo isn't the licence you'd buy, it's the hours you keep paying for work a model could draft. Measure it in hours and payback, not seats.",
-            "take_control": "Offer to build the payback model on one finance or operations team, using their own volumes, before any commercial discussion."
-          },
-          "learned_interest": null,
-          "do_not_contact": false,
-          "touches": 0,
-          "activity_score": 27,
-          "best_channel": "company_news",
-          "triggers": []
-        },
-        {
-          "role": "CIO / CTO",
-          "title": "Global Chief Digital, Data and Information Officer",
-          "name": "Matthias Hansen",
-          "name_status": "verify",
-          "source": "https://investors.sonichealthcare.com/DownloadFile.axd?file=%2FReport%2FComNews%2F20261119%2F03163646.pdf",
-          "interest": 0.93,
-          "activity": {
-            "linkedin": "unknown",
-            "company_news": "medium",
-            "talks_podcasts": "low",
-            "newsletter_blog": "low",
-            "github": "n/a"
-          },
-          "source_published": null,
-          "checked": "2026-12-21",
-          "hand_checked": true,
-          "fit": {
-            "lead_product": "Codex",
-            "lead_product_id": "codex",
-            "benefit": "Engineering throughput without adding headcount",
-            "cares_about": [
-              "Fits the existing stack and identity provider",
-              "Engineering throughput and legacy modernisation",
-              "No new shadow-AI sprawl"
-            ],
-            "metric": "Delivery velocity, platform consolidation, security posture",
-            "proof_points": [
-              "SSO, SCIM and admin controls",
-              "Available through cloud partners",
-              "Codex for legacy modernisation"
-            ],
-            "teach": "Shadow AI is already in the building. The choice isn't whether staff use AI but whether it runs on governed, identity-managed tools you can see.",
-            "take_control": "Propose a scoped technical pilot with SSO, logging and an agreed success measure, owned by the platform team."
-          },
-          "learned_interest": null,
-          "do_not_contact": false,
-          "touches": 0,
-          "activity_score": 27,
-          "best_channel": "company_news",
-          "triggers": []
-        },
-        {
-          "role": "CISO",
-          "title": "Chief Information Security Officer",
-          "name": "Morgan Storey",
-          "name_status": "verify",
-          "source": "https://www.zscaler.com/author/morganstorey",
-          "interest": 0.88,
-          "activity": {
-            "linkedin": "medium",
-            "company_news": "low",
-            "talks_podcasts": "medium",
-            "newsletter_blog": "medium",
-            "github": "unknown"
-          },
-          "source_published": null,
-          "checked": "2026-12-20",
-          "fit": {
-            "lead_product": "ChatGPT Enterprise",
-            "lead_product_id": "chatgpt-enterprise",
-            "benefit": "Hours back across every knowledge-work function",
-            "cares_about": [
-              "Certified controls: ISO 27001, ISO 42001, SOC 2",
-              "Data residency and no training on company data",
-              "Identity (SSO/SCIM), audit logs and governing shadow AI",
-              "Faster security operations and code review"
-            ],
-            "metric": "Risk accepted vs mitigated, audit findings, time to remediate",
-            "proof_points": [
-              "ISO/IEC 27001:2022 with 27017/27018/27701",
-              "ISO/IEC 42001:2023",
-              "SOC 2 Type 2 and SOC 3, CSA STAR",
-              "Australian data residency for Enterprise and API"
-            ],
-            "teach": "Unmanaged AI use is a data-loss path today; an enterprise tool with no training on your data and admin controls closes it.",
-            "take_control": "Offer a security review with the certifications and admin controls, ahead of the business case reaching their desk."
-          },
-          "learned_interest": null,
-          "do_not_contact": false,
-          "touches": 0,
-          "activity_score": 47,
-          "best_channel": "linkedin",
-          "triggers": []
-        },
-        {
-          "role": "Chief Risk Officer",
-          "title": "Chief Risk Officer",
-          "name": null,
-          "name_status": "not published",
-          "source": null,
-          "interest": 0.48,
-          "activity": {
-            "linkedin": "unknown",
-            "company_news": "unknown",
-            "talks_podcasts": "unknown",
-            "newsletter_blog": "unknown",
-            "github": "n/a"
-          },
-          "source_published": null,
-          "checked": "2026-12-20",
-          "fit": {
-            "lead_product": "ChatGPT Enterprise",
-            "lead_product_id": "chatgpt-enterprise",
-            "benefit": "Hours back across every knowledge-work function",
-            "cares_about": [
-              "Regulatory obligations and evidence for the regulator",
-              "Model risk and auditability",
-              "Remediation programs that actually close"
-            ],
-            "metric": "Open findings, complaint resolution times, control effectiveness",
-            "proof_points": [
-              "ISO/IEC 42001 AI management system",
-              "SOC 2 Type 2",
-              "Australian data residency"
-            ],
-            "teach": "Banning AI moves the risk somewhere you can't see it. A governed rollout gives you the evidence trail a regulator will ask for.",
-            "take_control": "Offer the controls pack (certifications, data residency, audit logging) and a review session before any pilot is scoped."
-          },
-          "learned_interest": null,
-          "do_not_contact": false,
-          "touches": 0,
-          "activity_score": 0,
-          "best_channel": null,
-          "triggers": []
-        }
-      ],
-      "draft_queue": [
-        {
-          "role": "CEO",
-          "signal": "New global leadership roles named Chief Digital, Data and Information Officer and Chief People Officer.",
-          "date": "2026-11-19"
-        }
-      ],
-      "interactions": [],
-      "crm": null,
-      "meddpicc": {
-        "items": [
-          {
-            "key": "metrics",
-            "letter": "M",
-            "label": "Metrics",
-            "means": "The measurable outcome the buyer will judge the purchase on",
-            "public": "~2,817,648 hours a year across modelled functions (estimate); test against the buyer's own KPI",
-            "internal": null,
-            "status": "hypothesis"
-          },
-          {
-            "key": "economic_buyer",
-            "letter": "E",
-            "label": "Economic buyer",
-            "means": "The person who can release the budget",
-            "public": "Likely the CFO (Christopher Wilks), based on deal size and role",
-            "internal": null,
-            "status": "hypothesis"
-          },
-          {
-            "key": "decision_criteria",
-            "letter": "D",
-            "label": "Decision criteria",
-            "means": "What the options will be compared on",
-            "public": "Visible wins in the first 100 days; Cost-to-serve and expense ratio; Fits the existing stack and identity provider",
-            "internal": null,
-            "status": "hypothesis"
-          },
-          {
-            "key": "decision_process",
-            "letter": "D",
-            "label": "Decision process",
-            "means": "The steps and people between interest and a yes",
-            "public": "Typical path (estimate): CIO / CTO pilot, then security and risk review, then a business case to the CFO; confirm who signs and by when",
-            "internal": null,
-            "status": "hypothesis"
-          },
-          {
-            "key": "paper_process",
-            "letter": "P",
-            "label": "Paper process",
-            "means": "Procurement, legal, security review and contract path",
-            "public": "Expect a security review led by the CISO",
-            "internal": null,
-            "status": "hypothesis"
-          },
-          {
-            "key": "pain",
-            "letter": "I",
-            "label": "Identify pain",
-            "means": "The business problem, and the cost of leaving it alone",
-            "public": null,
-            "internal": null,
-            "status": "gap"
-          },
-          {
-            "key": "champion",
-            "letter": "C",
-            "label": "Champion",
-            "means": "An insider with influence who sells for you when you're not in the room",
-            "public": "Candidate: CIO / CTO (Matthias Hansen), who owns the technology agenda",
-            "internal": null,
-            "status": "hypothesis"
-          },
-          {
-            "key": "competition",
-            "letter": "C",
-            "label": "Competition",
-            "means": "Who else is in the deal, including 'do nothing' and in-house builds",
-            "public": "Publicly named AI/digital platforms include Harrison.ai / Franklin.ai for pathology AI, PathologyWatch digital pathology and AI algorithms, Zscaler zero-trust controls for AI usage, and Microsoft 365 Copilot / Copilot St",
-            "internal": null,
-            "status": "hypothesis"
-          }
-        ],
-        "score": 26,
-        "confirmed": 0
-      },
-      "tasks": [
-        {
-          "account": "Sonic Healthcare Limited",
-          "slug": "sonic-healthcare",
-          "role": "CEO",
-          "urgency": 55,
-          "source": "public",
-          "task": "Draft a trigger email to the CEO",
-          "why": "Fresh signal 2026-11-19: New global leadership roles named Chief Digital, Data and Information Officer and Chief People Officer.",
-          "priority": 52.1,
-          "owner": "SDR"
         }
       ]
     },
@@ -11457,7 +10893,7 @@
           "id": "chatgpt-enterprise",
           "name": "ChatGPT Enterprise",
           "category": "workspace",
-          "score": 64.4,
+          "score": 64.3,
           "primary_use_case": "Company-wide AI assistant for research, writing, analysis and agents, connected to company tools through plugins",
           "benefits": [
             "Hours back across every knowledge-work function",
@@ -11507,25 +10943,25 @@
         }
       ],
       "fit": 96,
-      "buy_likelihood": 77.0,
+      "buy_likelihood": 77.2,
       "engagement": 30.0,
-      "momentum": 66.3,
-      "pain": 85.9,
-      "disruption": 74.6,
-      "timing": 41.7,
+      "momentum": 66.1,
+      "pain": 87.4,
+      "disruption": 73.9,
+      "timing": 42.7,
       "phase": "Hold",
       "budget": "budget window opens 2027-02-01",
       "timing_adj": 0.0,
-      "entry_point": "2027-02-14",
-      "action": "Existing OpenAI customer: route through the account team as an expansion play. Window predicted to open 2027-02-14: prepare the business case and warm introductions before then. Pause outbound. Monitor only; the company is absorbing a disruption.",
+      "entry_point": "2027-02-15",
+      "action": "Existing OpenAI customer: route through the account team as an expansion play. Window predicted to open 2027-02-15: prepare the business case and warm introductions before then. Pause outbound. Monitor only; the company is absorbing a disruption.",
       "public_view": {
         "phase": "Hold",
-        "timing": 42.4,
-        "buy_likelihood": 77.4,
-        "entry_point": "2027-02-14",
-        "momentum": 67.0,
-        "pain": 86.7,
-        "disruption": 74.6
+        "timing": 42.7,
+        "buy_likelihood": 77.3,
+        "entry_point": "2027-02-15",
+        "momentum": 66.8,
+        "pain": 86.5,
+        "disruption": 73.9
       },
       "signals": [
         {
@@ -12106,6 +11542,570 @@
       "tasks": []
     },
     {
+      "slug": "sonic-healthcare",
+      "name": "Sonic Healthcare Limited",
+      "demo": false,
+      "vertical": "Life sciences",
+      "abn": "24 004 196 909",
+      "abn_source": "https://investors.sonichealthcare.com/FormBuilder/_Resource/_module/T8Ln_c4ibUqyFnnNe9zNRA/docs/Reports/AR/SHL_AnnualReport_2026.pdf",
+      "employees_anz": null,
+      "employees_source": "ANZ employee split not disclosed in FY2026 Annual Report; Sonic Healthcare reported 47,000 employees globally across nine countries and 11 markets.",
+      "revenue_aud": 10867370000,
+      "revenue_note": "FY2026 revenue from operations was A$10.86737 billion for the global group, year ended 30 June 2026; Australia external-customer revenue was A$3.720841 billion.",
+      "hq_australia": "Level 22, Grosvenor Place, 225 George Street, Sydney NSW 2000, Australia",
+      "hq_region": "Australian-listed parent with Australian pathology, radiology, clinical services and support functions; New Zealand is part of the wider Sonic Healthcare group footprint.",
+      "hq_global": "Sydney, New South Wales, Australia",
+      "incumbent_ai": "Publicly named AI/digital platforms include Harrison.ai / Franklin.ai for pathology AI, PathologyWatch digital pathology and AI algorithms, Zscaler zero-trust controls for AI usage, and Microsoft 365 Copilot / Copilot Studio preparation in job postings.",
+      "departments_note": "Departmental headcounts are illustrative splits, not reported figures.",
+      "revenue_source": "https://investors.sonichealthcare.com/FormBuilder/_Resource/_module/T8Ln_c4ibUqyFnnNe9zNRA/docs/Reports/AR/SHL_AnnualReport_2026.pdf",
+      "assumed": [
+        "departments",
+        "employees"
+      ],
+      "play_source": null,
+      "sources": {
+        "abn": {
+          "url": "https://investors.sonichealthcare.com/FormBuilder/_Resource/_module/T8Ln_c4ibUqyFnnNe9zNRA/docs/Reports/AR/SHL_AnnualReport_2026.pdf",
+          "published": null,
+          "checked": "2026-12-20"
+        },
+        "revenue": {
+          "url": "https://investors.sonichealthcare.com/FormBuilder/_Resource/_module/T8Ln_c4ibUqyFnnNe9zNRA/docs/Reports/AR/SHL_AnnualReport_2026.pdf",
+          "published": null,
+          "checked": "2026-12-20"
+        }
+      },
+      "play": "Treat Sonic Healthcare as a Strategic ANZ healthcare account: a Sydney-headquartered global diagnostics group already investing in AI, digital pathology and back-office transformation. Position OpenAI as a governed enterprise AI layer that complements Harrison.ai and Microsoft by landing PHI-safe research, knowledge, admin, contact-centre and software-engineering agents, with Codex for laboratory-information-system and ERP modernisation.",
+      "existing_customer": false,
+      "relationship": {
+        "relationship": "competitor_incumbent",
+        "note": "Publicly named AI/digital platforms include Harrison.ai / Franklin.ai for pathology AI, PathologyWatch digital pathology and AI algorithms, Zscaler zero-trust controls for AI usage, and Microsoft 365 Copilot / Copilot Studio preparation in job postings.",
+        "source": null
+      },
+      "product_fit": [
+        {
+          "id": "frontier",
+          "name": "OpenAI Frontier",
+          "category": "agents",
+          "score": 57.2,
+          "primary_use_case": "Enterprise platform to build, deploy and govern agents across company systems, with forward-deployed engineers (early access)",
+          "benefits": [
+            "Agents in production on systems of record, not just pilots",
+            "OpenAI engineers embedded to reach outcomes"
+          ],
+          "why": [
+            "serves Patient access, contact centre and administration (estimate)",
+            "timely: new exec (2026-11-19)"
+          ],
+          "hours_in_scope": 114920,
+          "source": "https://www.techtarget.com/searchitoperations/news/366638800/OpenAI-Frontier-AI-agent-platform-targets-enterprises"
+        },
+        {
+          "id": "chatgpt-enterprise",
+          "name": "ChatGPT Enterprise",
+          "category": "workspace",
+          "score": 51.4,
+          "primary_use_case": "Company-wide AI assistant for research, writing, analysis and agents, connected to company tools through plugins",
+          "benefits": [
+            "Hours back across every knowledge-work function",
+            "Enterprise controls and data residency in Australia",
+            "One governed tool instead of shadow AI"
+          ],
+          "why": [
+            "serves Sonic Clinical Services, GP and occupational-health operations (estimate), Finance, procurement, HR and corporate shared services (estimate)",
+            "timely: new exec (2026-11-19)",
+            "the account already uses another AI vendor: position as complementary"
+          ],
+          "hours_in_scope": 294984,
+          "source": "https://openai.com/business/why-openai/enterprises/"
+        },
+        {
+          "id": "api-platform",
+          "name": "OpenAI API Platform",
+          "category": "platform",
+          "score": 48.9,
+          "primary_use_case": "Models and agent tooling to build customer-facing and internal applications",
+          "benefits": [
+            "Automate high-volume, document-heavy processes",
+            "Australian data residency for regulated workloads"
+          ],
+          "why": [
+            "serves Patient access, contact centre and administration (estimate)",
+            "timely: ai strategy (2026-08-20)"
+          ],
+          "hours_in_scope": 114920,
+          "source": "https://openai.com/business/why-openai/enterprises/"
+        },
+        {
+          "id": "codex",
+          "name": "Codex",
+          "category": "coding",
+          "score": 48.1,
+          "primary_use_case": "Agentic software engineering: build features, fix bugs, modernise legacy code; job plug-ins extend it to analytics and other work",
+          "benefits": [
+            "Engineering throughput without adding headcount",
+            "Faster legacy modernisation and integration work"
+          ],
+          "why": [
+            "serves IT, digital, data and cyber (estimate)",
+            "timely: ai strategy (2026-08-20)"
+          ],
+          "hours_in_scope": 56304,
+          "source": "https://openai.com/index/next-phase-of-enterprise-ai"
+        }
+      ],
+      "fit": 96,
+      "buy_likelihood": 59.7,
+      "engagement": 30.0,
+      "momentum": 75.6,
+      "pain": 33.4,
+      "disruption": 38.1,
+      "timing": 42.4,
+      "phase": "Accumulate",
+      "budget": "budget window opens 2027-02-01",
+      "timing_adj": 0.0,
+      "entry_point": "2027-02-03",
+      "action": "Window predicted to open 2027-02-03: prepare the business case and warm introductions before then. Warm up the technical champion and line up a referral. Re-check weekly.",
+      "public_view": {
+        "phase": "Accumulate",
+        "timing": 42.2,
+        "buy_likelihood": 59.6,
+        "entry_point": "2027-02-03",
+        "momentum": 75.2,
+        "pain": 33.4,
+        "disruption": 38.1
+      },
+      "signals": [
+        {
+          "date": "2026-11-19",
+          "type": "growth_guidance",
+          "headline": "AGM reaffirmed FY2027 EBITDA guidance of A$1.95bn-A$2.03bn; Australian Pathology YTD organic growth 6%.",
+          "source": "https://investors.sonichealthcare.com/DownloadFile.axd?file=%2FReport%2FComNews%2F20261119%2F03163646.pdf",
+          "checked": "2026-12-20",
+          "upcoming": false
+        },
+        {
+          "date": "2026-11-19",
+          "type": "new_exec",
+          "headline": "New global leadership roles named Chief Digital, Data and Information Officer and Chief People Officer.",
+          "source": "https://investors.sonichealthcare.com/DownloadFile.axd?file=%2FReport%2FComNews%2F20261119%2F03163646.pdf",
+          "checked": "2026-12-20",
+          "upcoming": false
+        },
+        {
+          "date": "2026-08-20",
+          "type": "earnings_up",
+          "headline": "FY2026 revenue rose 13%; underlying net profit rose 17%; EBITDA guidance achieved.",
+          "source": "https://investors.sonichealthcare.com/DownloadFile.axd?file=%2FReport%2FComNews%2F20260820%2F03123459.pdf",
+          "checked": "2026-12-20",
+          "upcoming": false
+        },
+        {
+          "date": "2026-08-20",
+          "type": "ai_strategy",
+          "headline": "Digital and AI transformation began with global infrastructure modernisation and about A$30m annual investment for three years.",
+          "source": "https://investors.sonichealthcare.com/DownloadFile.axd?file=%2FReport%2FComNews%2F20260820%2F03123463.pdf",
+          "checked": "2026-12-20",
+          "upcoming": false
+        },
+        {
+          "date": "2026-08-20",
+          "type": "ma_integration",
+          "headline": "LADR integration proceeded successfully, with extensive sales, logistics, IT and finance integration and further synergies expected.",
+          "source": "https://investors.sonichealthcare.com/FormBuilder/_Resource/_module/T8Ln_c4ibUqyFnnNe9zNRA/docs/Reports/AR/SHL_AnnualReport_2026.pdf",
+          "checked": "2026-12-20",
+          "upcoming": false
+        },
+        {
+          "date": "2026-04-22",
+          "type": "ai_vendor_chosen",
+          "headline": "Zscaler case study says Sonic moved from unmanaged to secured AI usage using zero trust.",
+          "source": "https://www.zscaler.com/kr/blogs/customer-stories/sonic-healthcare-balances-ai-opportunities-and-cybersecurity-zero-trust",
+          "checked": "2026-12-20",
+          "upcoming": false
+        },
+        {
+          "date": "2026-02-19",
+          "type": "earnings_up",
+          "headline": "H1 revenue rose 17% and net profit 11%; FY2026 EBITDA guidance maintained.",
+          "source": "https://investors.sonichealthcare.com/DownloadFile.axd?file=%2FReport%2FComNews%2F20260219%2F03058289.pdf",
+          "checked": "2026-12-20",
+          "upcoming": false
+        }
+      ],
+      "departments": [
+        {
+          "name": "Australian Pathology labs and collection centres (estimate)",
+          "headcount": 9000,
+          "use_case": "Draft and review lab SOPs, referral guidance, specialist-test explanations and internal knowledge answers for scientists, pathologists and collection staff.",
+          "task_share": 0.42,
+          "automatable": 0.34,
+          "hours_saved": 2184840,
+          "fte_equiv": 1285.2
+        },
+        {
+          "name": "Radiology operations (estimate)",
+          "headcount": 2500,
+          "use_case": "Referral triage support, radiology workflow summaries, patient preparation instructions and report-quality assistance under clinician review.",
+          "task_share": 0.14,
+          "automatable": 0.28,
+          "hours_saved": 166600,
+          "fte_equiv": 98.0
+        },
+        {
+          "name": "Sonic Clinical Services, GP and occupational-health operations (estimate)",
+          "headcount": 2200,
+          "use_case": "Clinical-admin copilots for appointment preparation, policy Q&A, patient messaging drafts and occupational-health documentation.",
+          "task_share": 0.13,
+          "automatable": 0.36,
+          "hours_saved": 175032,
+          "fte_equiv": 103.0
+        },
+        {
+          "name": "Patient access, contact centre and administration (estimate)",
+          "headcount": 1300,
+          "use_case": "Agent assist for test information, location routing, billing questions, specimen collection instructions and escalation summaries.",
+          "task_share": 0.1,
+          "automatable": 0.52,
+          "hours_saved": 114920,
+          "fte_equiv": 67.6
+        },
+        {
+          "name": "IT, digital, data and cyber (estimate)",
+          "headcount": 800,
+          "use_case": "Codex for legacy LIS, ERP and integration work; secure RAG patterns; AI governance evaluations; incident and change-management summaries.",
+          "task_share": 0.09,
+          "automatable": 0.46,
+          "hours_saved": 56304,
+          "fte_equiv": 33.1
+        },
+        {
+          "name": "Finance, procurement, HR and corporate shared services (estimate)",
+          "headcount": 1200,
+          "use_case": "Back-office agents for procurement analysis, invoice exception narratives, policy Q&A, HR knowledge, board-pack drafting and transformation PMO reporting.",
+          "task_share": 0.12,
+          "automatable": 0.49,
+          "hours_saved": 119952,
+          "fte_equiv": 70.6
+        }
+      ],
+      "hours_saved_total": 2817648,
+      "stakeholders": [
+        {
+          "role": "CEO",
+          "title": "CEO and Managing Director",
+          "name": "Dr Jim Newcombe",
+          "name_status": "confirmed",
+          "source": "https://investors.sonichealthcare.com/investors/?page=directors",
+          "interest": 0.86,
+          "activity": {
+            "linkedin": "unknown",
+            "company_news": "high",
+            "talks_podcasts": "medium",
+            "newsletter_blog": "low",
+            "github": "n/a"
+          },
+          "source_published": null,
+          "checked": "2026-12-20",
+          "fit": {
+            "lead_product": "ChatGPT Enterprise",
+            "lead_product_id": "chatgpt-enterprise",
+            "benefit": "Hours back across every knowledge-work function",
+            "cares_about": [
+              "Visible wins in the first 100 days",
+              "Growth without adding headcount",
+              "Customer and regulator experience"
+            ],
+            "metric": "Revenue growth, cost-to-serve, customer outcomes",
+            "proof_points": [
+              "Public ANZ references such as Commonwealth Bank, Canva and Air New Zealand"
+            ],
+            "teach": "Most AI programmes stall at pilots because they're run as IT projects. The ones that move the P&L pick two or three workflows the CEO owns and measure them in the first 100 days.",
+            "take_control": "Propose a 30-minute session to agree the two workflows and the 100-day measure, with the CFO in the room."
+          },
+          "learned_interest": null,
+          "do_not_contact": false,
+          "touches": 0,
+          "activity_score": 40,
+          "best_channel": "company_news",
+          "triggers": [
+            {
+              "date": "2026-11-19",
+              "type": "new_exec",
+              "headline": "New global leadership roles named Chief Digital, Data and Information Officer and Chief People Officer.",
+              "source": "https://investors.sonichealthcare.com/DownloadFile.axd?file=%2FReport%2FComNews%2F20261119%2F03163646.pdf",
+              "checked": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "role": "CFO",
+          "title": "CFO and Finance Director",
+          "name": "Christopher Wilks",
+          "name_status": "confirmed",
+          "source": "https://investors.sonichealthcare.com/investors/?page=directors",
+          "interest": 0.72,
+          "activity": {
+            "linkedin": "unknown",
+            "company_news": "medium",
+            "talks_podcasts": "low",
+            "newsletter_blog": "low",
+            "github": "n/a"
+          },
+          "source_published": null,
+          "checked": "2026-12-20",
+          "fit": {
+            "lead_product": "ChatGPT Enterprise",
+            "lead_product_id": "chatgpt-enterprise",
+            "benefit": "Hours back across every knowledge-work function",
+            "cares_about": [
+              "Cost-to-serve and expense ratio",
+              "Measurable payback inside the financial year",
+              "Avoiding remediation headcount"
+            ],
+            "metric": "Opex, payback period, FTE capacity released",
+            "proof_points": [
+              "Seat-based ChatGPT Enterprise plus usage-based API: start small, scale on proven value"
+            ],
+            "teach": "The real cost of the status quo isn't the licence you'd buy, it's the hours you keep paying for work a model could draft. Measure it in hours and payback, not seats.",
+            "take_control": "Offer to build the payback model on one finance or operations team, using their own volumes, before any commercial discussion."
+          },
+          "learned_interest": null,
+          "do_not_contact": false,
+          "touches": 0,
+          "activity_score": 27,
+          "best_channel": "company_news",
+          "triggers": []
+        },
+        {
+          "role": "CIO / CTO",
+          "title": "Global Chief Digital, Data and Information Officer",
+          "name": "Matthias Hansen",
+          "name_status": "verify",
+          "source": "https://investors.sonichealthcare.com/DownloadFile.axd?file=%2FReport%2FComNews%2F20261119%2F03163646.pdf",
+          "interest": 0.93,
+          "activity": {
+            "linkedin": "unknown",
+            "company_news": "medium",
+            "talks_podcasts": "low",
+            "newsletter_blog": "low",
+            "github": "n/a"
+          },
+          "source_published": null,
+          "checked": "2026-12-21",
+          "hand_checked": true,
+          "fit": {
+            "lead_product": "Codex",
+            "lead_product_id": "codex",
+            "benefit": "Engineering throughput without adding headcount",
+            "cares_about": [
+              "Fits the existing stack and identity provider",
+              "Engineering throughput and legacy modernisation",
+              "No new shadow-AI sprawl"
+            ],
+            "metric": "Delivery velocity, platform consolidation, security posture",
+            "proof_points": [
+              "SSO, SCIM and admin controls",
+              "Available through cloud partners",
+              "Codex for legacy modernisation"
+            ],
+            "teach": "Shadow AI is already in the building. The choice isn't whether staff use AI but whether it runs on governed, identity-managed tools you can see.",
+            "take_control": "Propose a scoped technical pilot with SSO, logging and an agreed success measure, owned by the platform team."
+          },
+          "learned_interest": null,
+          "do_not_contact": false,
+          "touches": 0,
+          "activity_score": 27,
+          "best_channel": "company_news",
+          "triggers": []
+        },
+        {
+          "role": "CISO",
+          "title": "Chief Information Security Officer",
+          "name": "Morgan Storey",
+          "name_status": "verify",
+          "source": "https://www.zscaler.com/author/morganstorey",
+          "interest": 0.88,
+          "activity": {
+            "linkedin": "medium",
+            "company_news": "low",
+            "talks_podcasts": "medium",
+            "newsletter_blog": "medium",
+            "github": "unknown"
+          },
+          "source_published": null,
+          "checked": "2026-12-20",
+          "fit": {
+            "lead_product": "ChatGPT Enterprise",
+            "lead_product_id": "chatgpt-enterprise",
+            "benefit": "Hours back across every knowledge-work function",
+            "cares_about": [
+              "Certified controls: ISO 27001, ISO 42001, SOC 2",
+              "Data residency and no training on company data",
+              "Identity (SSO/SCIM), audit logs and governing shadow AI",
+              "Faster security operations and code review"
+            ],
+            "metric": "Risk accepted vs mitigated, audit findings, time to remediate",
+            "proof_points": [
+              "ISO/IEC 27001:2022 with 27017/27018/27701",
+              "ISO/IEC 42001:2023",
+              "SOC 2 Type 2 and SOC 3, CSA STAR",
+              "Australian data residency for Enterprise and API"
+            ],
+            "teach": "Unmanaged AI use is a data-loss path today; an enterprise tool with no training on your data and admin controls closes it.",
+            "take_control": "Offer a security review with the certifications and admin controls, ahead of the business case reaching their desk."
+          },
+          "learned_interest": null,
+          "do_not_contact": false,
+          "touches": 0,
+          "activity_score": 47,
+          "best_channel": "linkedin",
+          "triggers": []
+        },
+        {
+          "role": "Chief Risk Officer",
+          "title": "Chief Risk Officer",
+          "name": null,
+          "name_status": "not published",
+          "source": null,
+          "interest": 0.48,
+          "activity": {
+            "linkedin": "unknown",
+            "company_news": "unknown",
+            "talks_podcasts": "unknown",
+            "newsletter_blog": "unknown",
+            "github": "n/a"
+          },
+          "source_published": null,
+          "checked": "2026-12-20",
+          "fit": {
+            "lead_product": "ChatGPT Enterprise",
+            "lead_product_id": "chatgpt-enterprise",
+            "benefit": "Hours back across every knowledge-work function",
+            "cares_about": [
+              "Regulatory obligations and evidence for the regulator",
+              "Model risk and auditability",
+              "Remediation programs that actually close"
+            ],
+            "metric": "Open findings, complaint resolution times, control effectiveness",
+            "proof_points": [
+              "ISO/IEC 42001 AI management system",
+              "SOC 2 Type 2",
+              "Australian data residency"
+            ],
+            "teach": "Banning AI moves the risk somewhere you can't see it. A governed rollout gives you the evidence trail a regulator will ask for.",
+            "take_control": "Offer the controls pack (certifications, data residency, audit logging) and a review session before any pilot is scoped."
+          },
+          "learned_interest": null,
+          "do_not_contact": false,
+          "touches": 0,
+          "activity_score": 0,
+          "best_channel": null,
+          "triggers": []
+        }
+      ],
+      "draft_queue": [
+        {
+          "role": "CEO",
+          "signal": "New global leadership roles named Chief Digital, Data and Information Officer and Chief People Officer.",
+          "date": "2026-11-19"
+        }
+      ],
+      "interactions": [],
+      "crm": null,
+      "meddpicc": {
+        "items": [
+          {
+            "key": "metrics",
+            "letter": "M",
+            "label": "Metrics",
+            "means": "The measurable outcome the buyer will judge the purchase on",
+            "public": "~2,817,648 hours a year across modelled functions (estimate); test against the buyer's own KPI",
+            "internal": null,
+            "status": "hypothesis"
+          },
+          {
+            "key": "economic_buyer",
+            "letter": "E",
+            "label": "Economic buyer",
+            "means": "The person who can release the budget",
+            "public": "Likely the CFO (Christopher Wilks), based on deal size and role",
+            "internal": null,
+            "status": "hypothesis"
+          },
+          {
+            "key": "decision_criteria",
+            "letter": "D",
+            "label": "Decision criteria",
+            "means": "What the options will be compared on",
+            "public": "Visible wins in the first 100 days; Cost-to-serve and expense ratio; Fits the existing stack and identity provider",
+            "internal": null,
+            "status": "hypothesis"
+          },
+          {
+            "key": "decision_process",
+            "letter": "D",
+            "label": "Decision process",
+            "means": "The steps and people between interest and a yes",
+            "public": "Typical path (estimate): CIO / CTO pilot, then security and risk review, then a business case to the CFO; confirm who signs and by when",
+            "internal": null,
+            "status": "hypothesis"
+          },
+          {
+            "key": "paper_process",
+            "letter": "P",
+            "label": "Paper process",
+            "means": "Procurement, legal, security review and contract path",
+            "public": "Expect a security review led by the CISO",
+            "internal": null,
+            "status": "hypothesis"
+          },
+          {
+            "key": "pain",
+            "letter": "I",
+            "label": "Identify pain",
+            "means": "The business problem, and the cost of leaving it alone",
+            "public": null,
+            "internal": null,
+            "status": "gap"
+          },
+          {
+            "key": "champion",
+            "letter": "C",
+            "label": "Champion",
+            "means": "An insider with influence who sells for you when you're not in the room",
+            "public": "Candidate: CIO / CTO (Matthias Hansen), who owns the technology agenda",
+            "internal": null,
+            "status": "hypothesis"
+          },
+          {
+            "key": "competition",
+            "letter": "C",
+            "label": "Competition",
+            "means": "Who else is in the deal, including 'do nothing' and in-house builds",
+            "public": "Publicly named AI/digital platforms include Harrison.ai / Franklin.ai for pathology AI, PathologyWatch digital pathology and AI algorithms, Zscaler zero-trust controls for AI usage, and Microsoft 365 Copilot / Copilot St",
+            "internal": null,
+            "status": "hypothesis"
+          }
+        ],
+        "score": 26,
+        "confirmed": 0
+      },
+      "tasks": [
+        {
+          "account": "Sonic Healthcare Limited",
+          "slug": "sonic-healthcare",
+          "role": "CEO",
+          "urgency": 55,
+          "source": "public",
+          "task": "Draft a trigger email to the CEO",
+          "why": "Fresh signal 2026-11-19: New global leadership roles named Chief Digital, Data and Information Officer and Chief People Officer.",
+          "priority": 52.2,
+          "owner": "SDR"
+        }
+      ]
+    },
+    {
       "slug": "wesfarmers",
       "name": "Wesfarmers Limited",
       "demo": false,
@@ -12150,7 +12150,7 @@
           "id": "chatgpt-enterprise",
           "name": "ChatGPT Enterprise",
           "category": "workspace",
-          "score": 86.5,
+          "score": 86.4,
           "primary_use_case": "Company-wide AI assistant for research, writing, analysis and agents, connected to company tools through plugins",
           "benefits": [
             "Hours back across every knowledge-work function",
@@ -12216,12 +12216,12 @@
         }
       ],
       "fit": 93,
-      "buy_likelihood": 75.5,
+      "buy_likelihood": 75.9,
       "engagement": 30.0,
-      "momentum": 70.0,
-      "pain": 77.0,
-      "disruption": 76.4,
-      "timing": 38.2,
+      "momentum": 69.9,
+      "pain": 79.6,
+      "disruption": 75.7,
+      "timing": 39.8,
       "phase": "Hold",
       "budget": "budget window opens 2027-02-01",
       "timing_adj": 0.0,
@@ -12229,12 +12229,12 @@
       "action": "Existing OpenAI customer: route through the account team as an expansion play. Pause outbound. Monitor only; the company is absorbing a disruption.",
       "public_view": {
         "phase": "Hold",
-        "timing": 38.7,
-        "buy_likelihood": 75.6,
+        "timing": 38.9,
+        "buy_likelihood": 75.5,
         "entry_point": null,
-        "momentum": 69.6,
-        "pain": 78.5,
-        "disruption": 76.4
+        "momentum": 69.5,
+        "pain": 78.1,
+        "disruption": 75.7
       },
       "signals": [
         {
@@ -12841,7 +12841,7 @@
           "id": "api-platform",
           "name": "OpenAI API Platform",
           "category": "platform",
-          "score": 73.5,
+          "score": 73.3,
           "primary_use_case": "Models and agent tooling to build customer-facing and internal applications",
           "benefits": [
             "Automate high-volume, document-heavy processes",
@@ -12875,7 +12875,7 @@
           "id": "chatgpt-enterprise",
           "name": "ChatGPT Enterprise",
           "category": "workspace",
-          "score": 55.8,
+          "score": 55.7,
           "primary_use_case": "Company-wide AI assistant for research, writing, analysis and agents, connected to company tools through plugins",
           "benefits": [
             "Hours back across every knowledge-work function",
@@ -12893,7 +12893,7 @@
           "id": "codex",
           "name": "Codex",
           "category": "coding",
-          "score": 49.7,
+          "score": 49.6,
           "primary_use_case": "Agentic software engineering: build features, fix bugs, modernise legacy code; job plug-ins extend it to analytics and other work",
           "benefits": [
             "Engineering throughput without adding headcount",
@@ -12908,25 +12908,25 @@
         }
       ],
       "fit": 83,
-      "buy_likelihood": 61.7,
+      "buy_likelihood": 61.6,
       "engagement": 50.0,
-      "momentum": 47.1,
-      "pain": 55.7,
-      "disruption": 38.3,
+      "momentum": 46.9,
+      "pain": 55.5,
+      "disruption": 37.9,
       "timing": 37.8,
       "phase": "Hold",
-      "budget": "budget window opens 2027-02-01; customer asked to revisit on 2027-02-05",
+      "budget": "budget window opens 2027-02-01; customer asked to revisit on 2027-02-06",
       "timing_adj": 0.0,
-      "entry_point": "2027-03-25",
-      "action": "The customer asked you to come back on 2027-02-05. Pause outreach until then. ",
+      "entry_point": "2027-03-26",
+      "action": "The customer asked you to come back on 2027-02-06. Pause outreach until then. ",
       "public_view": {
         "phase": "Accumulate",
         "timing": 37.8,
-        "buy_likelihood": 59.7,
-        "entry_point": "2027-03-25",
-        "momentum": 47.1,
-        "pain": 55.7,
-        "disruption": 38.3
+        "buy_likelihood": 59.6,
+        "entry_point": "2027-03-26",
+        "momentum": 46.9,
+        "pain": 55.5,
+        "disruption": 37.9
       },
       "signals": [
         {
@@ -13268,14 +13268,14 @@
       "draft_queue": [],
       "interactions": [
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "type": "not now",
           "with": "CFO",
           "channel": "email",
           "summary": "[SAMPLE] Restructure in progress; come back after the new financial year plan"
         },
         {
-          "date": "2026-11-27",
+          "date": "2026-11-28",
           "type": "outreach sent",
           "with": "CFO",
           "channel": "email",
@@ -13289,8 +13289,8 @@
         "owner_sdr": "SDR B",
         "owner_ae": "AE 2",
         "next_step": "Re-engage after planning cycle",
-        "next_step_due": "2027-02-05",
-        "last_updated": "2026-12-01",
+        "next_step_due": "2027-02-06",
+        "last_updated": "2026-12-02",
         "note": "[SAMPLE] Customer asked to revisit",
         "m_metrics": "",
         "m_economic_buyer": "",
@@ -13446,7 +13446,7 @@
           "id": "frontier",
           "name": "OpenAI Frontier",
           "category": "agents",
-          "score": 84.2,
+          "score": 84.1,
           "primary_use_case": "Enterprise platform to build, deploy and govern agents across company systems, with forward-deployed engineers (early access)",
           "benefits": [
             "Agents in production on systems of record, not just pilots",
@@ -13498,7 +13498,7 @@
           "id": "codex",
           "name": "Codex",
           "category": "coding",
-          "score": 69.2,
+          "score": 69.1,
           "primary_use_case": "Agentic software engineering: build features, fix bugs, modernise legacy code; job plug-ins extend it to analytics and other work",
           "benefits": [
             "Engineering throughput without adding headcount",
@@ -13513,25 +13513,25 @@
         }
       ],
       "fit": 95,
-      "buy_likelihood": 76.5,
+      "buy_likelihood": 76.7,
       "engagement": 34.8,
-      "momentum": 71.0,
-      "pain": 74.7,
-      "disruption": 70.6,
-      "timing": 36.0,
+      "momentum": 70.8,
+      "pain": 75.7,
+      "disruption": 70.0,
+      "timing": 36.8,
       "phase": "Hold",
       "budget": "budget window opens 2027-02-01; interactions -5.0 timing",
       "timing_adj": -5.0,
-      "entry_point": "2027-02-20",
-      "action": "Existing OpenAI customer: route through the account team as an expansion play. Window predicted to open 2027-02-20: prepare the business case and warm introductions before then. Pause outbound. Monitor only; the company is absorbing a disruption.",
+      "entry_point": "2027-02-18",
+      "action": "Existing OpenAI customer: route through the account team as an expansion play. Window predicted to open 2027-02-18: prepare the business case and warm introductions before then. Pause outbound. Monitor only; the company is absorbing a disruption.",
       "public_view": {
         "phase": "Hold",
-        "timing": 41.0,
-        "buy_likelihood": 76.0,
-        "entry_point": "2027-02-20",
-        "momentum": 70.8,
-        "pain": 74.8,
-        "disruption": 70.6
+        "timing": 41.1,
+        "buy_likelihood": 75.9,
+        "entry_point": "2027-02-18",
+        "momentum": 70.6,
+        "pain": 74.5,
+        "disruption": 70.0
       },
       "signals": [
         {
@@ -13968,56 +13968,56 @@
       "draft_queue": [],
       "interactions": [
         {
-          "date": "2026-12-20",
+          "date": "2026-12-21",
           "type": "no response (inferred)",
           "with": "CISO",
           "channel": "email",
           "summary": "[SAMPLE] Data residency and certification summary"
         },
         {
-          "date": "2026-12-13",
+          "date": "2026-12-14",
           "type": "no response (inferred)",
           "with": "CFO",
           "channel": "phone",
           "summary": "[SAMPLE] Voicemail"
         },
         {
-          "date": "2026-12-13",
+          "date": "2026-12-14",
           "type": "outreach sent",
           "with": "CISO",
           "channel": "email",
           "summary": "[SAMPLE] Data residency and certification summary"
         },
         {
-          "date": "2026-12-06",
+          "date": "2026-12-07",
           "type": "outreach sent",
           "with": "CFO",
           "channel": "phone",
           "summary": "[SAMPLE] Voicemail"
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "type": "no response (inferred)",
           "with": "CFO",
           "channel": "email",
           "summary": "[SAMPLE] Follow-up with a peer-bank proof point"
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "type": "outreach sent",
           "with": "CFO",
           "channel": "email",
           "summary": "[SAMPLE] Follow-up with a peer-bank proof point"
         },
         {
-          "date": "2026-11-19",
+          "date": "2026-11-20",
           "type": "no response (inferred)",
           "with": "CFO",
           "channel": "email",
           "summary": "[SAMPLE] Productivity business case for finance teams"
         },
         {
-          "date": "2026-11-12",
+          "date": "2026-11-13",
           "type": "outreach sent",
           "with": "CFO",
           "channel": "email",
@@ -14031,8 +14031,8 @@
         "owner_sdr": "SDR B",
         "owner_ae": "AE 2",
         "next_step": "Switch from CFO to CISO track",
-        "next_step_due": "2026-12-25",
-        "last_updated": "2026-12-13",
+        "next_step_due": "2026-12-26",
+        "last_updated": "2026-12-14",
         "note": "[SAMPLE] No opportunity yet",
         "m_metrics": "",
         "m_economic_buyer": "",
@@ -14129,8 +14129,8 @@
           "source": "internal",
           "urgency": 72,
           "task": "Switch from CFO to CISO track",
-          "why": "CRM next step (Prospecting) due 2026-12-25.",
-          "priority": 62.1,
+          "why": "CRM next step (Prospecting) due 2026-12-26.",
+          "priority": 62.4,
           "owner": "SDR B"
         },
         {
@@ -14138,10 +14138,10 @@
           "slug": "commonwealth-bank-of-australia",
           "role": "CISO",
           "task": "Follow up via linkedin",
-          "why": "No reply 9 days after your email touch on 2026-12-13.",
+          "why": "No reply 9 days after your email touch on 2026-12-14.",
           "urgency": 65,
           "source": "internal",
-          "priority": 58.6,
+          "priority": 58.9,
           "owner": "SDR B"
         },
         {
@@ -14152,7 +14152,7 @@
           "why": "3 touches with no reply. The CIO / CTO has the highest learned interest.",
           "urgency": 55,
           "source": "internal",
-          "priority": 53.6,
+          "priority": 53.9,
           "owner": "SDR B"
         }
       ]
@@ -14189,7 +14189,7 @@
       "source": "public",
       "task": "Draft a trigger email to the CIO / CTO",
       "why": "Fresh signal 2026-12-20: IAG was recruiting AI engineers for fraud agents, AI foundations and GenAI production systems.",
-      "priority": 75.9,
+      "priority": 75.8,
       "owner": "SDR"
     },
     {
@@ -14200,7 +14200,7 @@
       "source": "public",
       "task": "Draft a trigger email to the Chief Digital Officer",
       "why": "Fresh signal 2026-12-20: IAG was recruiting AI engineers for fraud agents, AI foundations and GenAI production systems.",
-      "priority": 75.9,
+      "priority": 75.8,
       "owner": "SDR"
     },
     {
@@ -14244,7 +14244,7 @@
       "why": "Meeting is booked.",
       "urgency": 80,
       "source": "internal",
-      "priority": 68.2,
+      "priority": 68.7,
       "owner": "AE 1"
     },
     {
@@ -14320,8 +14320,8 @@
       "source": "internal",
       "urgency": 72,
       "task": "Send security pack and confirm discovery agenda",
-      "why": "CRM next step (Discovery) due 2026-12-24.",
-      "priority": 64.2,
+      "why": "CRM next step (Discovery) due 2026-12-25.",
+      "priority": 64.7,
       "owner": "AE 1"
     },
     {
@@ -14331,9 +14331,20 @@
       "source": "internal",
       "urgency": 72,
       "task": "Scope a claims-notes pilot that complements group tooling",
-      "why": "CRM next step (Qualification) due 2026-12-28.",
-      "priority": 62.8,
+      "why": "CRM next step (Qualification) due 2026-12-29.",
+      "priority": 62.7,
       "owner": "AE 1"
+    },
+    {
+      "account": "Telstra Group Limited",
+      "slug": "telstra-group",
+      "role": null,
+      "urgency": 60,
+      "source": "public",
+      "task": "Line up a warm introduction and the business case",
+      "why": "Window predicted to open 2027-01-01.",
+      "priority": 62.6,
+      "owner": "SDR"
     },
     {
       "account": "Cochlear Limited",
@@ -14380,25 +14391,14 @@
       "owner": "SDR"
     },
     {
-      "account": "Telstra Group Limited",
-      "slug": "telstra-group",
-      "role": null,
-      "urgency": 60,
-      "source": "public",
-      "task": "Line up a warm introduction and the business case",
-      "why": "Window predicted to open 2026-12-31.",
-      "priority": 62.3,
-      "owner": "SDR"
-    },
-    {
       "account": "Commonwealth Bank of Australia",
       "slug": "commonwealth-bank-of-australia",
       "role": null,
       "source": "internal",
       "urgency": 72,
       "task": "Switch from CFO to CISO track",
-      "why": "CRM next step (Prospecting) due 2026-12-25.",
-      "priority": 62.1,
+      "why": "CRM next step (Prospecting) due 2026-12-26.",
+      "priority": 62.4,
       "owner": "SDR B"
     },
     {
@@ -14464,7 +14464,7 @@
       "source": "public",
       "task": "Draft a trigger email to the CEO",
       "why": "Fresh signal 2026-12-18: Telstra and Ericsson advance autonomous 5G energy management.",
-      "priority": 59.8,
+      "priority": 60.1,
       "owner": "SDR"
     },
     {
@@ -14475,7 +14475,7 @@
       "source": "public",
       "task": "Draft a trigger email to the CIO / CTO",
       "why": "Fresh signal 2026-12-18: Telstra and Ericsson advance autonomous 5G energy management.",
-      "priority": 59.8,
+      "priority": 60.1,
       "owner": "SDR"
     },
     {
@@ -14486,7 +14486,7 @@
       "source": "public",
       "task": "Draft a trigger email to the CISO",
       "why": "Fresh signal 2026-12-20: Five-day Telstra mobile outage disrupted Harvey businesses before Sunday restoration.",
-      "priority": 59.8,
+      "priority": 60.1,
       "owner": "SDR"
     },
     {
@@ -14497,7 +14497,7 @@
       "source": "public",
       "task": "Draft a trigger email to the Chief Digital Officer",
       "why": "Fresh signal 2026-12-18: Telstra and Ericsson advance autonomous 5G energy management.",
-      "priority": 59.8,
+      "priority": 60.1,
       "owner": "SDR"
     },
     {
@@ -14508,7 +14508,7 @@
       "source": "public",
       "task": "Draft a trigger email to the Chief Risk Officer",
       "why": "Fresh signal 2026-12-20: Five-day Telstra mobile outage disrupted Harvey businesses before Sunday restoration.",
-      "priority": 59.8,
+      "priority": 60.1,
       "owner": "SDR"
     },
     {
@@ -14519,7 +14519,7 @@
       "urgency": 62,
       "task": "Qualify: confirm the economic buyer",
       "why": "MEDDPICC gap on an open Discovery opportunity. Public hypothesis: Likely the CFO, based on deal size and role",
-      "priority": 59.2,
+      "priority": 59.7,
       "owner": "AE 1"
     },
     {
@@ -14527,22 +14527,11 @@
       "slug": "commonwealth-bank-of-australia",
       "role": "CISO",
       "task": "Follow up via linkedin",
-      "why": "No reply 9 days after your email touch on 2026-12-13.",
+      "why": "No reply 9 days after your email touch on 2026-12-14.",
       "urgency": 65,
       "source": "internal",
-      "priority": 58.6,
+      "priority": 58.9,
       "owner": "SDR B"
-    },
-    {
-      "account": "AIG Australia Limited",
-      "slug": "aig-australia",
-      "role": null,
-      "source": "internal",
-      "urgency": 62,
-      "task": "Qualify: confirm the economic buyer",
-      "why": "MEDDPICC gap on an open Qualification opportunity. Public hypothesis: Likely the CEO, based on deal size and role",
-      "priority": 57.8,
-      "owner": "AE 1"
     },
     {
       "account": "Woolworths Group",
@@ -14552,6 +14541,17 @@
       "urgency": 59,
       "task": "Qualify: confirm the decision process",
       "why": "MEDDPICC gap on an open Discovery opportunity. Public hypothesis: Typical path (estimate): CIO / CTO pilot, then security and risk review, then a business case to the CFO; confirm who signs and by when",
+      "priority": 58.2,
+      "owner": "AE 1"
+    },
+    {
+      "account": "AIG Australia Limited",
+      "slug": "aig-australia",
+      "role": null,
+      "source": "internal",
+      "urgency": 62,
+      "task": "Qualify: confirm the economic buyer",
+      "why": "MEDDPICC gap on an open Qualification opportunity. Public hypothesis: Likely the CEO, based on deal size and role",
       "priority": 57.7,
       "owner": "AE 1"
     },
@@ -14617,8 +14617,8 @@
       "urgency": 60,
       "source": "public",
       "task": "Line up a warm introduction and the business case",
-      "why": "Window predicted to open 2027-01-21.",
-      "priority": 56.8,
+      "why": "Window predicted to open 2027-01-22.",
+      "priority": 56.7,
       "owner": "SDR A"
     },
     {
@@ -14629,7 +14629,7 @@
       "urgency": 59,
       "task": "Qualify: confirm the metrics",
       "why": "MEDDPICC gap on an open Qualification opportunity. Public hypothesis: ~56,015 hours a year across modelled functions (estimate); test against the buyer's own KPI",
-      "priority": 56.3,
+      "priority": 56.2,
       "owner": "AE 1"
     },
     {
@@ -14640,7 +14640,7 @@
       "source": "public",
       "task": "Draft a trigger email to the CEO",
       "why": "Fresh signal 2026-12-02: Rob Hands appointed CEO of AIG Australia (fourth Australian CEO in two years)",
-      "priority": 54.3,
+      "priority": 54.2,
       "owner": "SDR A"
     },
     {
@@ -14651,7 +14651,7 @@
       "source": "public",
       "task": "Draft a trigger email to the CIO / CTO",
       "why": "Fresh signal 2026-12-19: AIG listed 176 U.S. openings, with new claims and underwriting roles posted",
-      "priority": 54.3,
+      "priority": 54.2,
       "owner": "SDR A"
     },
     {
@@ -14662,7 +14662,7 @@
       "source": "public",
       "task": "Draft a trigger email to the Chief Risk Officer",
       "why": "Fresh signal 2026-11-26: ASIC starts civil penalty proceedings over alleged complaints-handling failures",
-      "priority": 54.3,
+      "priority": 54.2,
       "owner": "SDR A"
     },
     {
@@ -14673,7 +14673,7 @@
       "source": "public",
       "task": "Draft a trigger email to the CISO",
       "why": "Fresh signal 2026-11-26: ASIC starts civil penalty proceedings over alleged complaints-handling failures",
-      "priority": 54.3,
+      "priority": 54.2,
       "owner": "SDR A"
     },
     {
@@ -14681,10 +14681,10 @@
       "slug": "mars-australia",
       "role": "CIO / CTO",
       "task": "Follow up via phone",
-      "why": "No reply 8 days after your linkedin touch on 2026-12-14.",
+      "why": "No reply 8 days after your linkedin touch on 2026-12-15.",
       "urgency": 65,
       "source": "internal",
-      "priority": 54.3,
+      "priority": 54.2,
       "owner": "SDR C"
     },
     {
@@ -14695,7 +14695,7 @@
       "why": "3 touches with no reply. The CIO / CTO has the highest learned interest.",
       "urgency": 55,
       "source": "internal",
-      "priority": 53.6,
+      "priority": 53.9,
       "owner": "SDR B"
     },
     {
@@ -14706,7 +14706,7 @@
       "source": "public",
       "task": "Draft a trigger email to the CEO",
       "why": "Fresh signal 2026-11-19: New global leadership roles named Chief Digital, Data and Information Officer and Chief People Officer.",
-      "priority": 52.1,
+      "priority": 52.2,
       "owner": "SDR"
     }
   ],
@@ -14724,8 +14724,8 @@
       "evidence": 2
     },
     "incident": {
-      "weight": 0.95,
-      "evidence": 1
+      "weight": 1.05,
+      "evidence": 2
     },
     "hiring": {
       "weight": 0.9,
@@ -14974,14 +14974,14 @@
     },
     "objections": [
       {
-        "date": "2026-11-21",
+        "date": "2026-11-22",
         "account": "AIG Australia Limited",
         "role": "Chief Risk Officer",
         "type": "objection incumbent",
         "note": "[SAMPLE] Group already standardised on another vendor for underwriting"
       },
       {
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "account": "CSL Limited",
         "role": "CFO",
         "type": "not now",
@@ -14991,14 +14991,14 @@
     "coaching": [
       "Incumbent objections are coming up. Use the complementary talk track: a use case that sits beside existing tools, not a replacement.",
       "Respect 'not now' dates: the radar holds those accounts and queues a re-engagement task two weeks before.",
-      "Signals that came before replies: earnings up, regulator action. Prioritise accounts showing them."
+      "Signals that came before replies: earnings up, regulator action, incident. Prioritise accounts showing them."
     ],
     "brief": [
       {
         "account": "Medibank Private Limited",
         "slug": "medibank-private",
         "phase": "Engage now",
-        "entry_point": "2026-12-22",
+        "entry_point": "2026-12-23",
         "why_now": {
           "headline": "Medibank advertised AI Readiness and Enablement Lead for its Enterprise AI Hub.",
           "date": "2026-12-14",
@@ -15023,7 +15023,7 @@
         "account": "Insurance Australia Group Limited",
         "slug": "insurance-australia-group",
         "phase": "Engage now",
-        "entry_point": "2026-12-22",
+        "entry_point": "2026-12-23",
         "why_now": {
           "headline": "IAG was recruiting AI engineers for fraud agents, AI foundations and GenAI production systems.",
           "date": "2026-12-20",
@@ -15048,7 +15048,7 @@
         "account": "Macquarie Group Limited",
         "slug": "macquarie-group",
         "phase": "Accumulate",
-        "entry_point": "2027-03-22",
+        "entry_point": "2027-03-23",
         "why_now": {
           "headline": "Macquarie pilots AI-assisted cloud control plane to speed AWS feature onboarding",
           "date": "2026-12-18",
@@ -15073,7 +15073,7 @@
         "account": "Suncorp Group Limited",
         "slug": "suncorp-group",
         "phase": "Engage now",
-        "entry_point": "2026-12-22",
+        "entry_point": "2026-12-23",
         "why_now": {
           "headline": "ASIC investigation into Suncorp claims-handling culture confirmed after public allegations.",
           "date": "2026-12-15",
@@ -15098,7 +15098,7 @@
         "account": "Cochlear Limited",
         "slug": "cochlear",
         "phase": "Accumulate",
-        "entry_point": "2027-02-02",
+        "entry_point": "2027-01-31",
         "why_now": {
           "headline": "CIO presented secure core, data and AI platform, and edge technologies to scale AI safely.",
           "date": "2026-11-13",
@@ -15190,70 +15190,70 @@
         "slug": "medibank-private",
         "phase": "Engage now",
         "timing": 81.5,
-        "entry_point": "2026-12-22"
+        "entry_point": "2026-12-23"
       },
       {
         "account": "Insurance Australia Group Limited",
         "slug": "insurance-australia-group",
         "phase": "Engage now",
-        "timing": 76.6,
-        "entry_point": "2026-12-22"
+        "timing": 76.4,
+        "entry_point": "2026-12-23"
       },
       {
         "account": "Macquarie Group Limited",
         "slug": "macquarie-group",
         "phase": "Accumulate",
         "timing": 73.1,
-        "entry_point": "2027-03-22"
+        "entry_point": "2027-03-23"
       },
       {
         "account": "Suncorp Group Limited",
         "slug": "suncorp-group",
         "phase": "Engage now",
         "timing": 71.6,
-        "entry_point": "2026-12-22"
+        "entry_point": "2026-12-23"
       },
       {
         "account": "Cochlear Limited",
         "slug": "cochlear",
         "phase": "Accumulate",
-        "timing": 68.5,
-        "entry_point": "2027-02-02"
+        "timing": 68.6,
+        "entry_point": "2027-01-31"
       },
       {
         "account": "Telstra Group Limited",
         "slug": "telstra-group",
         "phase": "Accumulate",
-        "timing": 66.4,
-        "entry_point": "2026-12-31"
+        "timing": 67.3,
+        "entry_point": "2027-01-01"
       },
       {
         "account": "Ramsay Health Care Limited",
         "slug": "ramsay-health-care",
         "phase": "Accumulate",
         "timing": 57.3,
-        "entry_point": "2027-02-08"
+        "entry_point": "2027-02-06"
       },
       {
         "account": "Fonterra Co-operative Group Limited",
         "slug": "fonterra",
         "phase": "Accumulate",
         "timing": 49.9,
-        "entry_point": "2027-02-08"
+        "entry_point": "2027-02-06"
       },
       {
         "account": "QBE Insurance Group Limited",
         "slug": "qbe-insurance-group",
         "phase": "Accumulate",
-        "timing": 45.9,
+        "timing": 46.0,
         "entry_point": null
       },
       {
         "account": "Sonic Healthcare Limited",
         "slug": "sonic-healthcare",
         "phase": "Accumulate",
-        "timing": 42.3,
-        "entry_point": "2027-02-02"
+        "timing": 42.4,
+        "entry_point": "2027-02-03"
       }
     ],
     "phases": {
@@ -15289,5 +15289,5 @@
     "mode": "sample",
     "rows": 23
   },
-  "brief_md": "# Weekly SDR brief \u00b7 2026-12-22\n\nSelling OpenAI (example seller). Public facts carry their source; internal notes are marked.\n\n> Internal inputs in this brief are SAMPLE data (fictional), included to show the workflow.\n\n## Medibank Private Limited \u00b7 Engage now \u00b7 window open now\n- Why now (public): Medibank advertised AI Readiness and Enablement Lead for its Enterprise AI Hub. (2026-12-14, https://jobs.medibank.com.au/job/DOCKLANDS-AI-Readiness-and-Enablement-Lead-VIC-3008/1371636966/)\n- Who: CIO / CTO (Felicia Trewin) \u00b7 lead with Codex\n- Teach (Challenger insight): Shadow AI is already in the building. The choice isn't whether staff use AI but whether it runs on governed, identity-managed tools you can see.\n- Tailor: they care about Fits the existing stack and identity provider; Engineering throughput and legacy modernisation. Bring: SSO, SCIM and admin controls\n- Take control: Propose a scoped technical pilot with SSO, logging and an agreed success measure, owned by the platform team.\n- Play: Approach as a regulated insurance-and-health account that is already scaling governed AI: lead with secure agentic workflows for claims, service, clinical documentation review, complaints and regulatory evidence, plus Codex for legacy platform modernisation. Position OpenAI as a complementary frontier-model and developer-platform layer that can coexist with Microsoft/Salesforce incumbents under Medibank\u2019s AI governance, risk and security controls.\n\n## Insurance Australia Group Limited \u00b7 Engage now \u00b7 window open now\n- Why now (public): IAG was recruiting AI engineers for fraud agents, AI foundations and GenAI production systems. (2026-12-20, https://careers.iag.com.au/global/en/job/IAUIAGGLOBAL51163EXTERNALENGLOBAL)\n- Who: CIO / CTO (Neil Morgan) \u00b7 lead with Codex\n- Teach (Challenger insight): Shadow AI is already in the building. The choice isn't whether staff use AI but whether it runs on governed, identity-managed tools you can see.\n- Tailor: they care about Fits the existing stack and identity provider; Engineering throughput and legacy modernisation. Bring: SSO, SCIM and admin controls\n- Take control: Propose a scoped technical pilot with SSO, logging and an agreed success measure, owned by the platform team.\n- Play: Treat IAG as an existing strategic OpenAI account, not greenfield outbound. Expand from Presence claims voice agents into governed enterprise agents for severe-weather claims surge, fraud operations, underwriting intake and Codex-assisted modernization across core insurance platforms.\n\n## Macquarie Group Limited \u00b7 Accumulate \u00b7 window 2027-03-22\n- Why now (public): Macquarie pilots AI-assisted cloud control plane to speed AWS feature onboarding (2026-12-18, https://www.itnews.com.au/news/macquarie-group-cuts-aws-feature-onboarding-from-over-two-months-to-a-day-631183)\n- Who: CEO (Greg Ward) \u00b7 lead with ChatGPT Enterprise\n- Teach (Challenger insight): Most AI programmes stall at pilots because they're run as IT projects. The ones that move the P&L pick two or three workflows the CEO owns and measure them in the first 100 days.\n- Tailor: they care about Visible wins in the first 100 days; Growth without adding headcount. Bring: Public ANZ references such as Commonwealth Bank, Canva and Air New Zealand\n- Take control: Propose a 30-minute session to agree the two workflows and the 100-day measure, with the CFO in the room.\n- Play: Treat Macquarie as a strategic, highly-regulated expansion account rather than a greenfield AI education sale. Lead with governed agentic workflows that complement Gemini and cloud-native AI: Codex for legacy and risk-controlled engineering, Frontier agents for risk/compliance operations, and API-based specialist agents where model diversity, evals, auditability and latency matter.\n\n## Suncorp Group Limited \u00b7 Engage now \u00b7 window open now\n- Why now (public): ASIC investigation into Suncorp claims-handling culture confirmed after public allegations. (2026-12-15, https://www.insurancenews.com.au/regulatory-government/asic-confirms-suncorp-probe-after-culture-allegations)\n- Who: CEO (Steve Johnston) \u00b7 lead with ChatGPT Enterprise\n- Teach (Challenger insight): Most AI programmes stall at pilots because they're run as IT projects. The ones that move the P&L pick two or three workflows the CEO owns and measure them in the first 100 days.\n- Tailor: they care about Visible wins in the first 100 days; Growth without adding headcount. Bring: Public ANZ references such as Commonwealth Bank, Canva and Air New Zealand\n- Take control: Propose a 30-minute session to agree the two workflows and the 100-day measure, with the CFO in the room.\n- Play: Approach as a regulated, AI-mature insurer where the opening is not a generic Microsoft replacement but governed frontier-agent expansion in claims, complaints, underwriting and customer operations. Lead with safe agent orchestration, Codex for legacy/core modernisation, and measurable productivity uplift against Suncorp\u2019s stated AI-enabled operational transformation agenda.\n\n## Cochlear Limited \u00b7 Accumulate \u00b7 window 2027-02-02\n- Why now (public): CIO presented secure core, data and AI platform, and edge technologies to scale AI safely. (2026-11-13, https://announcements.asx.com.au/asxpdf/20261113/pdf/076k8mwlwnyss9.pdf)\n- Who: CEO (Dig Howitt) \u00b7 lead with ChatGPT Enterprise\n- Teach (Challenger insight): Most AI programmes stall at pilots because they're run as IT projects. The ones that move the P&L pick two or three workflows the CEO owns and measure them in the first 100 days.\n- Tailor: they care about Visible wins in the first 100 days; Growth without adding headcount. Bring: Public ANZ references such as Commonwealth Bank, Canva and Air New Zealand\n- Take control: Propose a 30-minute session to agree the two workflows and the 100-day measure, with the CFO in the room.\n- Play: Approach as a strategic, highly regulated AI expansion account rather than greenfield: Cochlear has already chosen an AWS/Anthropic/GitHub-centred AI stack and is moving from platform build to scaled agents. Lead with Codex for regulated software/R&D productivity, frontier-agent evaluation for customer-service and reimbursement workflows, and governance patterns that fit its existing walled-garden model.\n\n## Coaching notes (internal)\n\n- Incumbent objections are coming up. Use the complementary talk track: a use case that sits beside existing tools, not a replacement.\n- Respect 'not now' dates: the radar holds those accounts and queues a re-engagement task two weeks before.\n- Signals that came before replies: earnings up, regulator action. Prioritise accounts showing them.\n"
+  "brief_md": "# Weekly SDR brief \u00b7 2026-12-23\n\nSelling OpenAI (example seller). Public facts carry their source; internal notes are marked.\n\n> Internal inputs in this brief are SAMPLE data (fictional), included to show the workflow.\n\n## Medibank Private Limited \u00b7 Engage now \u00b7 window open now\n- Why now (public): Medibank advertised AI Readiness and Enablement Lead for its Enterprise AI Hub. (2026-12-14, https://jobs.medibank.com.au/job/DOCKLANDS-AI-Readiness-and-Enablement-Lead-VIC-3008/1371636966/)\n- Who: CIO / CTO (Felicia Trewin) \u00b7 lead with Codex\n- Teach (Challenger insight): Shadow AI is already in the building. The choice isn't whether staff use AI but whether it runs on governed, identity-managed tools you can see.\n- Tailor: they care about Fits the existing stack and identity provider; Engineering throughput and legacy modernisation. Bring: SSO, SCIM and admin controls\n- Take control: Propose a scoped technical pilot with SSO, logging and an agreed success measure, owned by the platform team.\n- Play: Approach as a regulated insurance-and-health account that is already scaling governed AI: lead with secure agentic workflows for claims, service, clinical documentation review, complaints and regulatory evidence, plus Codex for legacy platform modernisation. Position OpenAI as a complementary frontier-model and developer-platform layer that can coexist with Microsoft/Salesforce incumbents under Medibank\u2019s AI governance, risk and security controls.\n\n## Insurance Australia Group Limited \u00b7 Engage now \u00b7 window open now\n- Why now (public): IAG was recruiting AI engineers for fraud agents, AI foundations and GenAI production systems. (2026-12-20, https://careers.iag.com.au/global/en/job/IAUIAGGLOBAL51163EXTERNALENGLOBAL)\n- Who: CIO / CTO (Neil Morgan) \u00b7 lead with Codex\n- Teach (Challenger insight): Shadow AI is already in the building. The choice isn't whether staff use AI but whether it runs on governed, identity-managed tools you can see.\n- Tailor: they care about Fits the existing stack and identity provider; Engineering throughput and legacy modernisation. Bring: SSO, SCIM and admin controls\n- Take control: Propose a scoped technical pilot with SSO, logging and an agreed success measure, owned by the platform team.\n- Play: Treat IAG as an existing strategic OpenAI account, not greenfield outbound. Expand from Presence claims voice agents into governed enterprise agents for severe-weather claims surge, fraud operations, underwriting intake and Codex-assisted modernization across core insurance platforms.\n\n## Macquarie Group Limited \u00b7 Accumulate \u00b7 window 2027-03-23\n- Why now (public): Macquarie pilots AI-assisted cloud control plane to speed AWS feature onboarding (2026-12-18, https://www.itnews.com.au/news/macquarie-group-cuts-aws-feature-onboarding-from-over-two-months-to-a-day-631183)\n- Who: CEO (Greg Ward) \u00b7 lead with ChatGPT Enterprise\n- Teach (Challenger insight): Most AI programmes stall at pilots because they're run as IT projects. The ones that move the P&L pick two or three workflows the CEO owns and measure them in the first 100 days.\n- Tailor: they care about Visible wins in the first 100 days; Growth without adding headcount. Bring: Public ANZ references such as Commonwealth Bank, Canva and Air New Zealand\n- Take control: Propose a 30-minute session to agree the two workflows and the 100-day measure, with the CFO in the room.\n- Play: Treat Macquarie as a strategic, highly-regulated expansion account rather than a greenfield AI education sale. Lead with governed agentic workflows that complement Gemini and cloud-native AI: Codex for legacy and risk-controlled engineering, Frontier agents for risk/compliance operations, and API-based specialist agents where model diversity, evals, auditability and latency matter.\n\n## Suncorp Group Limited \u00b7 Engage now \u00b7 window open now\n- Why now (public): ASIC investigation into Suncorp claims-handling culture confirmed after public allegations. (2026-12-15, https://www.insurancenews.com.au/regulatory-government/asic-confirms-suncorp-probe-after-culture-allegations)\n- Who: CEO (Steve Johnston) \u00b7 lead with ChatGPT Enterprise\n- Teach (Challenger insight): Most AI programmes stall at pilots because they're run as IT projects. The ones that move the P&L pick two or three workflows the CEO owns and measure them in the first 100 days.\n- Tailor: they care about Visible wins in the first 100 days; Growth without adding headcount. Bring: Public ANZ references such as Commonwealth Bank, Canva and Air New Zealand\n- Take control: Propose a 30-minute session to agree the two workflows and the 100-day measure, with the CFO in the room.\n- Play: Approach as a regulated, AI-mature insurer where the opening is not a generic Microsoft replacement but governed frontier-agent expansion in claims, complaints, underwriting and customer operations. Lead with safe agent orchestration, Codex for legacy/core modernisation, and measurable productivity uplift against Suncorp\u2019s stated AI-enabled operational transformation agenda.\n\n## Cochlear Limited \u00b7 Accumulate \u00b7 window 2027-01-31\n- Why now (public): CIO presented secure core, data and AI platform, and edge technologies to scale AI safely. (2026-11-13, https://announcements.asx.com.au/asxpdf/20261113/pdf/076k8mwlwnyss9.pdf)\n- Who: CEO (Dig Howitt) \u00b7 lead with ChatGPT Enterprise\n- Teach (Challenger insight): Most AI programmes stall at pilots because they're run as IT projects. The ones that move the P&L pick two or three workflows the CEO owns and measure them in the first 100 days.\n- Tailor: they care about Visible wins in the first 100 days; Growth without adding headcount. Bring: Public ANZ references such as Commonwealth Bank, Canva and Air New Zealand\n- Take control: Propose a 30-minute session to agree the two workflows and the 100-day measure, with the CFO in the room.\n- Play: Approach as a strategic, highly regulated AI expansion account rather than greenfield: Cochlear has already chosen an AWS/Anthropic/GitHub-centred AI stack and is moving from platform build to scaled agents. Lead with Codex for regulated software/R&D productivity, frontier-agent evaluation for customer-service and reimbursement workflows, and governance patterns that fit its existing walled-garden model.\n\n## Coaching notes (internal)\n\n- Incumbent objections are coming up. Use the complementary talk track: a use case that sits beside existing tools, not a replacement.\n- Respect 'not now' dates: the radar holds those accounts and queues a re-engagement task two weeks before.\n- Signals that came before replies: earnings up, regulator action, incident. Prioritise accounts showing them.\n"
 }
