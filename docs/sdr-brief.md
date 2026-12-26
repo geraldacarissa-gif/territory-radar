@@ -1,4 +1,4 @@
-# Weekly SDR brief · 2026-12-25
+# Weekly SDR brief · 2026-12-26
 
 Selling OpenAI (example seller). Public facts carry their source; internal notes are marked.
 
@@ -20,7 +20,7 @@ Selling OpenAI (example seller). Public facts carry their source; internal notes
 - Take control: Propose a scoped technical pilot with SSO, logging and an agreed success measure, owned by the platform team.
 - Play: Treat IAG as an existing strategic OpenAI account, not greenfield outbound. Expand from Presence claims voice agents into governed enterprise agents for severe-weather claims surge, fraud operations, underwriting intake and Codex-assisted modernization across core insurance platforms.
 
-## Macquarie Group Limited · Accumulate · window 2027-03-22
+## Macquarie Group Limited · Accumulate · window 2027-03-23
 - Why now (public): Macquarie pilots AI-assisted cloud control plane to speed AWS feature onboarding (2026-12-18, https://www.itnews.com.au/news/macquarie-group-cuts-aws-feature-onboarding-from-over-two-months-to-a-day-631183)
 - Who: CEO (Greg Ward) · lead with ChatGPT Enterprise
 - Teach (Challenger insight): Most AI programmes stall at pilots because they're run as IT projects. The ones that move the P&L pick two or three workflows the CEO owns and measure them in the first 100 days.
@@ -36,7 +36,7 @@ Selling OpenAI (example seller). Public facts carry their source; internal notes
 - Take control: Propose a 30-minute session to agree the two workflows and the 100-day measure, with the CFO in the room.
 - Play: Approach as a regulated, AI-mature insurer where the opening is not a generic Microsoft replacement but governed frontier-agent expansion in claims, complaints, underwriting and customer operations. Lead with safe agent orchestration, Codex for legacy/core modernisation, and measurable productivity uplift against Suncorp’s stated AI-enabled operational transformation agenda.
 
-## Cochlear Limited · Accumulate · window 2027-02-02
+## Cochlear Limited · Accumulate · window 2027-01-31
 - Why now (public): CIO presented secure core, data and AI platform, and edge technologies to scale AI safely. (2026-11-13, https://announcements.asx.com.au/asxpdf/20261113/pdf/076k8mwlwnyss9.pdf)
 - Who: CEO (Dig Howitt) · lead with ChatGPT Enterprise
 - Teach (Challenger insight): Most AI programmes stall at pilots because they're run as IT projects. The ones that move the P&L pick two or three workflows the CEO owns and measure them in the first 100 days.
